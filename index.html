@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edu Congo - Apprendre, Partager, Reussir - Brazzaville</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff8e6;color:#222}
+header{background:linear-gradient(90deg,#0b7a43,#ffb200,#ff6b00);color:white;padding:30px 15px;text-align:center}
+header h1{margin:0;font-size:38px}
+header p{margin:8px 0 0;font-size:19px;font-weight:bold}
+nav{background:#0b7a43;padding:14px;text-align:center;position:sticky;top:0;z-index:10}
+nav a{margin:4px;display:inline-block;text-decoration:none;font-weight:bold;font-size:16px;background:#ffb200;color:#222;padding:9px 16px;border-radius:20px}
+nav a:hover{background:white}
+.hero{background:white;margin:20px;padding:30px;border-radius:20px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.15);border-top:8px solid #0b7a43}
+.hero h2{font-size:30px;color:#0b7a43;margin:0}
+.hero p{font-size:18px;line-height:1.6}
+.btn{display:inline-block;background:#ff6b00;color:white;padding:14px 28px;text-decoration:none;border-radius:30px;font-size:18px;font-weight:bold;margin:6px;box-shadow:0 4px 10px rgba(0,0,0,0.2);border:0;cursor:pointer}
+.btn-green{background:#0b7a43}
+.btn-blue{background:#1976d2}
+.btn-yellow{background:#ffb200;color:#222}
+.btn-red{background:#d32f2f}
+.section{margin:20px;padding:25px;border-radius:20px;background:white;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+.section h2{color:#0b7a43;text-align:center;font-size:26px}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.card{background:#fff8e6;padding:20px;border-radius:15px;width:270px;text-align:center;border:2px solid #ffb200}
+.card h3{color:#ff6b00;font-size:22px}
+.cours-box{background:#f1f8e9;border:2px solid #0b7a43;border-radius:15px;padding:20px;margin:15px 0}
+.cours-box h3{color:#0b7a43;font-size:22px;margin-top:0}
+.live-box{background:#222;color:white;border-radius:15px;padding:20px;text-align:center;border:4px solid #d32f2f}
+.live-dot{display:inline-block;background:#d32f2f;color:white;padding:5px 15px;border-radius:20px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:2px solid #0b7a43;border-radius:10px;font-size:16px}
+label{font-weight:bold}
+.pdg{background:linear-gradient(135deg,#0b7a43,#ffb200);color:white;padding:30px;text-align:center;border-radius:20px;margin:20px}
+.pdg h2{margin:0;font-size:28px}
+footer{background:#222;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>Edu Congo</h1>
+<p>Apprendre, Partager, Reussir - Brazzaville</p>
+</header>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#live">LIVE</a>
+<a href="#cours">Cours</a>
+<a href="#maths">Maths</a>
+<a href="#svt">SVT</a>
+<a href="#physique">Physique</a>
+<a href="#publier">Publier un Cours</a>
+<a href="#profs">Professeurs</a>
+<a href="#pdg">PDG</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="hero" id="accueil">
+<h2>Bienvenue sur Edu Congo !</h2>
+<p>Des cours pour les eleves de la 6e a la Terminale.<br>Apprends facilement, ou que tu sois a Brazzaville.</p>
+<a class="btn btn-red" href="#live">ENTRER DANS LE LIVE</a>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScblc3OYN6g0SWU3Mk2MB9KFBJQ88w4jE0UONupPVPPlhDEGQ/viewform?usp=publish-editor" target="_blank">S'inscrire ici</a>
+<a class="btn btn-green" href="#cours">Voir les Cours</a>
+</div>
+<div class="section" id="live">
+<h2>COURS EN DIRECT - LIVE</h2>
+<div class="live-box">
+<span class="live-dot">EN DIRECT</span>
+<h3 style="font-size:24px;">Le Live Edu Congo</h3>
+<p style="font-size:18px;line-height:1.6;">Ici, le professeur fait le cours en direct.<br>Les eleves regardent, ecoutent et posent des questions.</p>
+<p><b>Prochain Live :</b> Maths - Les Fonctions - Samedi 10h00</p>
+<a class="btn btn-red" href="#" onclick="alert('Le Live va commencer ici. Le professeur va mettre le lien YouTube / WhatsApp ici.');return false;">Rejoindre le Live</a>
+<a class="btn btn-blue" href="#" onclick="alert('Bientot : Revoir les anciens Lives');return false;">Voir les Anciens Lives</a>
+<p style="font-size:14px;">Pour le professeur : Mets ton lien YouTube Live ou WhatsApp ici avant le cours.</p>
+</div>
+</div>
+<div class="section" id="cours">
+<h2>Nos Cours - Clique sur un cours</h2>
+<div class="cards">
+<div class="card"><h3>Maths</h3><p>Exercices et explications faciles.</p><a class="btn btn-green" href="#maths">Ouvrir Maths</a></div>
+<div class="card"><h3>SVT</h3><p>Sciences de la Vie et de la Terre.</p><a class="btn btn-green" href="#svt">Ouvrir SVT</a></div>
+<div class="card"><h3>Sciences Physiques</h3><p>Physique-Chimie avec exemples.</p><a class="btn btn-green" href="#physique">Ouvrir Physique</a></div>
+<div class="card"><h3>Francais</h3><p>Grammaire, lecture, dissertation.</p><a class="btn btn-green" href="#francais">Ouvrir Francais</a></div>
+<div class="card"><h3>Anglais</h3><p>Parler et ecrire en anglais.</p><a class="btn btn-green" href="#anglais">Ouvrir Anglais</a></div>
+</div>
+</div>
+<div class="section" id="maths">
+<h2>Cours de Maths</h2>
+<div class="cours-box">
+<h3>6e - 5e : Nombres, Fractions, Geometrie</h3>
+<p>Lecon 1 : Les fractions - Lecon 2 : Les angles</p>
+<a class="btn btn-blue" href="#" onclick="alert('Bientot : PDF Maths 6e');return false;">Telecharger PDF</a>
+<a class="btn" href="#" onclick="alert('Bientot : Video Maths');return false;">Voir Video</a>
+<a class="btn btn-yellow" href="#" onclick="alert('Bientot : Images Maths');return false;">Voir Images</a>
+</div>
+<div class="cours-box">
+<h3>3e - 2nde - Terminale : Fonctions, Equations</h3>
+<p>Lecon : Les fonctions - Les equations - Les probabilites</p>
+<a class="btn btn-blue" href="#" onclick="alert('Bientot : PDF Maths Terminale');return false;">Telecharger PDF</a>
+<a class="btn" href="#" onclick="alert('Bientot : Video Maths Terminale');return false;">Voir Video</a>
+</div>
+</div>
+<div class="section" id="svt">
+<h2>Cours de SVT</h2>
+<div class="cours-box">
+<h3>La Cellule - Le Corps Humain - Les Plantes</h3>
+<p>Lecon 1 : La cellule - Lecon 2 : La respiration - Lecon 3 : La photosynthese</p>
+<a class="btn btn-blue" href="#" onclick="alert('Bientot : PDF SVT');return false;">Telecharger PDF</a>
+<a class="btn" href="#" onclick="alert('Bientot : Video SVT');return false;">Voir Video</a>
+<a class="btn btn-yellow" href="#" onclick="alert('Bientot : Images SVT');return false;">Voir Images</a>
+</div>
+</div>
+<div class="section" id="physique">
+<h2>Sciences Physiques</h2>
+<div class="cours-box">
+<h3>Electricite - Lumiere - Chimie</h3>
+<p>Lecon 1 : L'electricite - Lecon 2 : La lumiere - Lecon 3 : Les melanges</p>
+<a class="btn btn-blue" href="#" onclick="alert('Bientot : PDF Physique');return false;">Telecharger PDF</a>
+<a class="btn" href="#" onclick="alert('Bientot : Video Physique');return false;">Voir Video</a>
+<a class="btn btn-yellow" href="#" onclick="alert('Bientot : Images Physique');return false;">Voir Images</a>
+</div>
+</div>
+<div class="section" id="francais">
+<h2>Francais</h2>
+<p style="text-align:center;">Grammaire, Dictee, Dissertation. <a class="btn btn-blue" href="#" onclick="alert('Bientot : PDF Francais');return false;">Telecharger PDF</a></p>
+</div>
+<div class="section" id="anglais">
+<h2>Anglais</h2>
+<p style="text-align:center;">Vocabulaire, Conversation. <a class="btn btn-blue" href="#" onclick="alert('Bientot : PDF Anglais');return false;">Telecharger PDF</a></p>
+</div>
+<div class="section" id="publier">
+<h2>Publier un Cours - Pour les Professeurs</h2>
+<p style="text-align:center;">Tu es professeur ? Remplis ici pour publier ton cours sur Edu Congo.<br>Le PDG va voir ton cours et le publier.</p>
+<form onsubmit="alert('Merci Professeur ! Ton cours a ete envoye au PDG. Il va le publier bientot.');return false;">
+<label>Ton Nom Complet</label>
+<input type="text" placeholder="Ex : M. KOUASSI Jean" required>
+<label>Ton Numero WhatsApp</label>
+<input type="tel" placeholder="Ex : 06 123 45 67" required>
+<label>Matiere</label>
+<select required>
+<option value="">Choisir la matiere</option>
+<option>Maths</option>
+<option>SVT</option>
+<option>Sciences Physiques</option>
+<option>Francais</option>
+<option>Anglais</option>
+</select>
+<label>Classe</label>
+<select required>
+<option value="">Choisir la classe</option>
+<option>6e</option>
+<option>5e</option>
+<option>4e</option>
+<option>3e</option>
+<option>2nde</option>
+<option>1ere</option>
+<option>Terminale</option>
+</select>
+<label>Titre du Cours</label>
+<input type="text" placeholder="Ex : Les fractions en 6e" required>
+<label>Lien du Cours (PDF / Video / Images)</label>
+<input type="text" placeholder="Colle ici le lien Google Drive / YouTube">
+<label>Ton Cours - Ecris le resume</label>
+<textarea rows="4" placeholder="Ecris ici ton cours ou le resume..."></textarea>
+<center><button class="btn btn-green" type="submit">ENVOYER MON COURS AU PDG</button></center>
+</form>
+<p style="text-align:center;font-size:14px;">Tu peux aussi envoyer ton PDF sur WhatsApp au PDG.</p>
+</div>
+<div class="section" id="profs">
+<h2>Nos Professeurs</h2>
+<p style="text-align:center;font-size:18px;">Des professeurs de Brazzaville, patients et experimentes.<br>Maths - SVT - Physique - Francais - Anglais</p>
+<center><a class="btn btn-green" href="https://docs.google.com/forms/d/e/1FAIpQLScblc3OYN6g0SWU3Mk2MB9KFBJQ88w4jE0UONupPVPPlhDEGQ/viewform?usp=publish-editor" target="_blank">Devenir Prof / S'inscrire</a></center>
+</div>
+<div class="pdg" id="pdg">
+<h2>Mot du PDG</h2>
+<h3 style="font-size:26px;">BANGALA Brialy Christivy</h3>
+<p>President Directeur General de Edu Congo<br><br>Mon reve, c'est que chaque enfant du Congo puisse apprendre, reussir et realiser ses reves. Edu Congo est la pour vous.</p>
+</div>
+<div class="section" style="text-align:center;background:#e8f5e9;">
+<h2>Liste des Inscrits</h2>
+<p>Pour voir tous les eleves inscrits : Nom, WhatsApp, Classe.<br>Seul le PDG peut voir cette liste.</p>
+<a class="btn btn-green" href="https://docs.google.com/forms/" target="_blank">Voir la Liste des Inscrits</a>
+<p style="font-size:14px;">Ca ouvre Google Forms. Clique sur Inscription Edu Congo, puis en haut sur Reponses.</p>
+</div>
+<div class="section" id="contact">
+<h2>Contact</h2>
+<p style="text-align:center;font-size:18px;">Brazzaville - Congo<br>Inscris-toi d'abord, on te contacte sur WhatsApp apres.</p>
+<center><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScblc3OYN6g0SWU3Mk2MB9KFBJQ88w4jE0UONupPVPPlhDEGQ/viewform?usp=publish-editor" target="_blank">S'inscrire ici</a></center>
+</div>
+<footer>
+<p>2026 Edu Congo - Brazzaville</p>
+<p>PDG : BANGALA Brialy Christivy | Apprendre, Partager, Reussir</p>
+</footer>
+</body>
+</html>
