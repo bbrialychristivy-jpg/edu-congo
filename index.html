@@ -1,238 +1,110 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brazza Market 🇨🇬 - Tout en 1 à Brazzaville</title><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script><style>*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}body{background:#fff9ec;color:#222}header{background:#07351f;color:#fff;padding:14px;position:sticky;top:0;z-index:50}.top{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}.logo{font-size:24px;font-weight:900}.logo span{color:#ffc21a}.hero{max-width:1100px;margin:16px auto 0;padding:0 14px}.hero-in{background:linear-gradient(135deg,#07351f,#0b6b3a 55%,#ff6b00 115%);color:#fff;border-radius:26px;padding:28px 22px}.hero-in h1{font-size:34px;line-height:1.1}.hero-in h1 span{color:#ffc21a}.hero-in p{margin-top:10px;opacity:.92;line-height:1.6}.wrap{max-width:1100px;margin:auto;padding:16px 14px 80px}.card{background:#fff;border-radius:22px;padding:18px;margin-bottom:16px;box-shadow:0 10px 30px rgba(0,0,0,.07);border:1px solid #f2e3b8}.card h2{font-size:22px;color:#07351f}.sub{color:#666;margin-top:6px;line-height:1.6}.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.pill{padding:10px 14px;border-radius:999px;border:2px solid #eee;background:#fff;font-weight:800;cursor:pointer}.pill.active{background:#07351f;color:#fff;border-color:#07351f}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.prod{background:#fff;border:1px solid #f0dfa8;border-radius:20px;padding:14px}.prod-emoji{font-size:38px}.prod h3{font-size:16px;margin-top:6px}.prod p{font-size:13px;color:#666;margin-top:5px;line-height:1.5}.prix{font-size:19px;font-weight:900;margin-top:8px}.btn{background:#07351f;color:#fff;border:0;padding:12px 16px;border-radius:12px;font-weight:800;cursor:pointer;width:100%;margin-top:8px}.btn-or{background:#ffc21a;color:#111}.btn-green{background:#16a34a}.btn-small{width:auto;padding:8px 13px;border-radius:999px;font-size:13px}.btn-grey{background:#888}label{font-weight:800;display:block;margin-top:12px;font-size:14px}input,select,textarea{width:100%;padding:12px;border:2px solid #eee;border-radius:12px;margin-top:5px;font-size:15px}.cat-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}.cat{background:#fff;border:2px solid #f2e3b8;border-radius:18px;padding:14px 8px;text-align:center;cursor:pointer}.cat.active{background:#07351f;color:#fff;border-color:#07351f}.cat div{font-size:28px}.cat b{font-size:12px}.panier{background:#07351f;color:#fff;border-radius:20px;padding:18px;margin-top:14px}.panier h3{color:#ffc21a}.paybox{background:#07351f;color:#fff;border-radius:18px;padding:18px;margin-top:14px}.paybox ol{margin:10px 0 0 18px;line-height:1.9}.numbox{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.numcard{background:#fff;color:#111;border-radius:16px;padding:16px;text-align:center}.numcard b{font-size:22px}.success{background:#e6ffe9;border:2px solid #16a34a;padding:11px;border-radius:12px;margin-top:10px;display:none;font-weight:700}.navfix{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:#07351f;padding:6px;border-radius:999px;display:flex;gap:4px;z-index:99}.navfix a{color:#fff;text-decoration:none;padding:9px 13px;border-radius:999px;font-weight:800;font-size:13px}.navfix a.on{background:#ff6b00}footer{text-align:center;padding:20px;color:#888;font-size:13px}@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}.cat-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:500px){.grid{grid-template-columns:1fr}.hero-in h1{font-size:28px}}</style></head><body>
-<header><div class="top"><div class="logo">BRAZZA <span>MARKET</span> 🇨🇬</div><nav style="display:flex;gap:6px;flex-wrap:wrap"><a href="#market" style="color:#fff;text-decoration:none;background:rgba(255,255,255,.12);padding:8px 13px;border-radius:999px;font-weight:800;font-size:13px">🛒 Market</a><a href="#panier" style="color:#fff;text-decoration:none;background:rgba(255,255,255,.12);padding:8px 13px;border-radius:999px;font-weight:800;font-size:13px">🧺 Panier (<span id="nbPanierTop">0</span>)</a><a href="#payer" style="color:#fff;text-decoration:none;background:rgba(255,255,255,.12);padding:8px 13px;border-radius:999px;font-weight:800;font-size:13px">📱 Payer</a></nav></div></header>
-<div class="hero"><div class="hero-in"><h1>Tout Brazzaville, <span>sur un seul site.</span></h1><p>Nourriture, Beauté, Habits, Téléphones, Cours BEPC / BAC, Chambres, Services. Tu commandes, tu paies par Mobile Money, on te livre ou on te met en relation.</p><p style="margin-top:12px"><b>Paiement :</b> Airtel Money 050631187 • MTN MoMo 061541973</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="btn btn-or" style="width:auto" onclick="document.getElementById('market').scrollIntoView({behavior:'smooth'})">🛒 Voir le Market</button><button class="btn" style="width:auto;background:#fff;color:#111" onclick="document.getElementById('panier').scrollIntoView({behavior:'smooth'})">🧺 Voir mon panier</button></div></div></div>
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gagne Direct - Bons Cours Gratuits - Formations & École</title>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456" crossorigin="anonymous"></script>
+<style>*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}body{background:#fff9ec;color:#222}header{background:#07351f;color:#fff;padding:14px;position:sticky;top:0;z-index:50}.top{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}.logo{font-size:24px;font-weight:900}.logo span{color:#ffc21a}.hero{max-width:1100px;margin:16px auto 0;padding:0 14px}.hero-in{background:linear-gradient(135deg,#07351f,#0b6b3a 55%,#ff6b00 115%);color:#fff;border-radius:26px;padding:28px 22px}.hero-in h1{font-size:34px;line-height:1.1}.hero-in h1 span{color:#ffc21a}.hero-in p{margin-top:10px;opacity:.92;line-height:1.6}.wrap{max-width:1100px;margin:auto;padding:16px 14px 80px}.card{background:#fff;border-radius:22px;padding:18px;margin-bottom:16px;box-shadow:0 10px 30px rgba(0,0,0,.07);border:1px solid #f2e3b8}.card h2{font-size:22px;color:#07351f}.sub{color:#666;margin-top:6px;line-height:1.6}.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.pill{padding:10px 14px;border-radius:999px;border:2px solid #eee;background:#fff;font-weight:800;cursor:pointer}.pill.active{background:#07351f;color:#fff;border-color:#07351f}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}.cours{background:#fff;border:1px solid #f0dfa8;border-radius:20px;padding:16px}.cours-img{font-size:48px;text-align:center;background:#f2fff5;border-radius:16px;padding:16px}.cours h3{font-size:17px;margin-top:10px}.cours p{font-size:13px;color:#666;margin-top:6px;line-height:1.6}.btn{background:#07351f;color:#fff;border:0;padding:12px 16px;border-radius:12px;font-weight:800;cursor:pointer;width:100%;margin-top:8px}.btn-or{background:#ffc21a;color:#111}.btn-green{background:#16a34a}.btn-small{width:auto;padding:8px 13px;border-radius:999px;font-size:13px}.btn-grey{background:#888}label{font-weight:800;display:block;margin-top:12px;font-size:14px}input{width:100%;padding:12px;border:2px solid #eee;border-radius:12px;margin-top:5px;font-size:15px}.detail{background:#fff;border:2px solid #07351f;border-radius:20px;padding:20px;margin-top:14px;display:none}.detail h3{font-size:20px;color:#07351f}.detail h4{margin-top:16px;color:#0b6b3a;font-size:16px}.detail p,.detail li{line-height:1.8;font-size:15px}.detail ul{margin-left:18px;margin-top:6px}.schema{background:#f2fff5;border:2px solid #16a34a;border-radius:16px;padding:16px;text-align:center;margin-top:12px}.schema b{font-size:18px}.quiz{background:#fff4e6;border:2px solid #ff6b00;border-radius:16px;padding:14px;margin-top:14px}.navfix{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:#07351f;padding:6px;border-radius:999px;display:flex;gap:4px;z-index:99}.navfix a{color:#fff;text-decoration:none;padding:9px 13px;border-radius:999px;font-weight:800;font-size:13px}.navfix a.on{background:#ff6b00}footer{text-align:center;padding:20px;color:#888;font-size:13px;line-height:1.7}@media(max-width:800px){.grid{grid-template-columns:1fr}.hero-in h1{font-size:28px}}</style></head><body>
+<header><div class="top"><div class="logo">GAGNE <span>DIRECT</span> 🇨🇬</div><nav style="display:flex;gap:6px;flex-wrap:wrap"><a href="#cours" style="color:#fff;text-decoration:none;background:rgba(255,255,255,.12);padding:8px 13px;border-radius:999px;font-weight:800;font-size:13px">📚 Cours</a><a href="#formations" style="color:#fff;text-decoration:none;background:rgba(255,255,255,.12);padding:8px 13px;border-radius:999px;font-weight:800;font-size:13px">🎓 Formations</a></nav></div></header>
+<div class="hero"><div class="hero-in"><h1>De bons cours,<br><span>gratuits, complets.</span></h1><p>Chaque cours est complet : objectif, vocabulaire, leçon, schéma avec image, exemples, exercices, correction, quiz. Tu lis directement sur le site.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="btn btn-or" style="width:auto" onclick="document.getElementById('cours').scrollIntoView({behavior:'smooth'})">📚 Voir les bons cours</button></div></div></div>
 <div class="wrap">
 
-<div class="card" id="market"><h2>🛒 Brazza Market - Choisis une catégorie</h2><p class="sub">Clique sur une catégorie. Tu vois les produits. Tu cliques sur Ajouter, ça va dans ton panier.</p>
-<div class="cat-grid">
-<div class="cat active" data-cat="tout" onclick="filtrerCat('tout',this)"><div>🛒</div><b>Tout</b></div>
-<div class="cat" data-cat="nourriture" onclick="filtrerCat('nourriture',this)"><div>🍔</div><b>Nourriture</b></div>
-<div class="cat" data-cat="beaute" onclick="filtrerCat('beaute',this)"><div>💄</div><b>Beauté / Habits</b></div>
-<div class="cat" data-cat="phone" onclick="filtrerCat('phone',this)"><div>📱</div><b>Téléphones</b></div>
-<div class="cat" data-cat="education" onclick="filtrerCat('education',this)"><div>📚</div><b>Éducation - Maxi 500</b></div>
-<div class="cat" data-cat="immo" onclick="filtrerCat('immo',this)"><div>🏠</div><b>Immo / Services</b></div>
-</div>
-<label>🔍 Chercher un produit</label><input id="recherche" type="text" placeholder="Ex : Poulet, Perruque, Cours SVT, Chambre..." oninput="afficherProduits()">
-<div id="listeProduits" class="grid"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
-<div class="card" id="coursDetail" style="display:none"><h2 id="titreCoursDetail">📚 Cours</h2><div id="contenuCoursDetail" style="white-space:pre-line;line-height:1.7;margin-top:10px"></div><button class="btn btn-or" id="btnTelechargerCoursDetail">📥 TÉLÉCHARGER LE PDF - 20 PAGES AVEC IMAGES</button><button class="btn btn-grey" onclick="document.getElementById('coursDetail').style.display='none'">Fermer</button></div>
+<div class="card" id="cours"><h2>📚 Bons Cours - École BEPC / BAC</h2><p class="sub">Clique sur <b>Lire le bon cours</b>. Le cours s'ouvre en entier, avec schéma, exemples, exercices, correction, quiz. Gratuit.</p>
+<div class="pillrow"><button class="pill active" onclick="filtrerCat('tout',this)">Tout</button><button class="pill" onclick="filtrerCat('ecole',this)">📚 École</button><button class="pill" onclick="filtrerCat('formation',this)">🎓 Formations</button></div>
+<label>🔍 Chercher un cours</label><input id="recherche" type="text" placeholder="Ex : Génétique, Fonctions, Anglais, Excel..." oninput="afficherCours()">
+<div id="listeCours" class="grid"></div>
+<div id="detailCours" class="detail"></div></div>
 
-<div class="card" id="panier"><h2>🧺 Mon Panier - <span id="nbPanier">0 article</span></h2><p class="sub">Ton panier est ici. Tu peux enlever, changer la quantité, puis commander sur WhatsApp.</p>
-<div id="listePanier" style="margin-top:12px"></div>
-<div class="panier"><h3>Total : <span id="totalPanier">0 FCFA</span></h3><p style="font-size:13px;opacity:.85;margin-top:4px">Livraison à Brazzaville : 500 - 1 000 FCFA selon le quartier. À payer en plus, après confirmation sur WhatsApp.</p></div>
-<label>Ton Nom *</label><input id="nomClient" type="text" placeholder="Ex : Christivy - Moungali">
-<label>Ton Quartier / Adresse *</label><input id="adresseClient" type="text" placeholder="Ex : Moungali, Poto-Poto, Bacongo, Talangaï...">
-<label>Tu paies avec :</label><select id="reseauPaiement"><option>Airtel Money - 050631187</option><option>MTN MoMo - 061541973</option></select>
-<button class="btn btn-green" onclick="commanderWhatsApp()">💬 COMMANDER SUR WHATSAPP - ENVOYER MA COMMANDE</button><div id="msgCommande" class="success"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
-<div class="card" id="payer"><h2>📱 Payer - Airtel Money ou MTN MoMo</h2>
-<div class="numbox">
-<div class="numcard"><div style="font-size:26px">🔴</div><h3 style="margin-top:6px">Airtel Money</h3><b>050631187</b><p style="font-size:13px;color:#555;margin-top:6px">Nom : Brazza Market</p></div>
-<div class="numcard"><div style="font-size:26px">🟡</div><h3 style="margin-top:6px">MTN MoMo</h3><b>061541973</b><p style="font-size:13px;color:#555;margin-top:6px">Nom : Brazza Market</p></div>
-</div>
-<div class="paybox"><h3 style="color:#ffc21a">Comment ça marche :</h3><ol><li>Choisis tes produits, mets-les dans ton panier</li><li>Envoie ta commande sur WhatsApp avec le bouton vert</li><li>On te confirme le total + la livraison sur WhatsApp</li><li>Tu envoies l'argent : Airtel Money au 050631187 OU MTN MoMo au 061541973</li><li>Envoie la capture d'écran. On prépare ta commande et on te livre.</li></ol><p style="margin-top:10px;font-size:13px;opacity:.85">Pour les cours Éducation : après paiement, on t'envoie ton code pour télécharger tes PDF 20 pages avec images. Prix éducation : maxi 500 FCFA.</p></div>
-<label>J'ai mon code cours ? Entre-le ici :</label><div style="display:flex;gap:8px"><input id="codeCours" type="text" placeholder="Ex : CONGO-GRATUIT" style="margin:0"><button class="btn btn-or btn-small" onclick="debloquerCode()" style="margin:0">DÉBLOQUER COURS</button></div><p id="msgCode" style="font-size:13px;margin-top:6px;color:#666">Code de test : CONGO-GRATUIT. Sans code, les cours Éducation sont bloqués, les autres produits sont libres.</p></div>
+<div class="card" id="formations"><h2>🎓 Formations - Apprends un métier</h2><p class="sub">Chaque formation est complète, avec le programme, les étapes, les exemples, les erreurs à éviter.</p><div id="listeFormations" class="grid"></div></div>
 
-<div class="card"><h2>📦 Vendre sur Brazza Market ?</h2><p class="sub">Tu as un produit à vendre ? Envoie-nous ton produit sur WhatsApp, on le met sur le site.</p><label>Ton Produit</label><input id="produitVendeur" type="text" placeholder="Ex : Poulet braisé - 3 000 FCFA - Moungali"><button class="btn btn-or" onclick="vendreProduit()">💬 PROPOSER MON PRODUIT SUR WHATSAPP</button></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
 </div>
-<div class="navfix"><a href="#market" class="on">🛒 Market</a><a href="#panier">🧺 Panier</a><a href="#payer">📱 Payer</a></div>
-<footer>Brazza Market 🇨🇬 © 2026 - Brazzaville<br>Airtel Money : 050631187 • MTN MoMo : 061541973</footer>
+<div class="navfix"><a href="#cours" class="on">📚 Cours</a><a href="#formations">🎓 Formations</a></div>
+<footer>Gagne Direct © 2026<br>Bons cours gratuits - Formations - École<br><a href="#" style="color:#888">Politique de confidentialité</a> • <a href="#" style="color:#888">Cookies</a> • <a href="#" style="color:#888">Conditions</a></footer>
 <script>
 let catActuelle="tout";
-let panier=JSON.parse(localStorage.getItem("brazza_panier")||"[]");
-let coursDebloque=localStorage.getItem("brazza_cours")==="oui";
-function savePanier(){localStorage.setItem("brazza_panier",JSON.stringify(panier));}
-// ===== COURS AVEC IMAGE / SCHÉMA =====
-function C(m,t,cl,img,txt){return {matiere:m,titre:t,classe:cl,image:img,contenu:txt}}
-let COURS=[
-C("SVT","La Génétique - Hérédité","3ème","chromosome","Objectif : Comprendre hérédité, chromosomes, gènes.\nVocabulaire : Chromosome = support hérédité, 46 chromosomes. Gène = donne un caractère. ADN = support info. Allèle = version d'un gène.\nLeçon : 46 chromosomes : 23 du père, 23 de la mère. On ressemble aux parents mais on est un mélange. Drépanocytose : globules rouges en faucille, ça bloque le sang.\nExemples au Congo : Famille à Brazzaville, jumeaux, test d'Emmel.\nSujet BEPC : 1) Combien de chromosomes ? 2) C'est quoi un gène ? 3) Père Aa, mère Aa, fais le croisement. Probabilité enfant malade ?\nCorrection : 1) 46 : 23 père, 23 mère. 2) Partie d'ADN qui donne un caractère. 3) AA, Aa, Aa, aa. 1/4 malade."),
-C("SVT","La Reproduction Humaine","3ème","bebe","Objectif : Comprendre puberté, fécondation, grossesse.\nVocabulaire : Puberté = enfant vers adulte. Spermatozoïde = cellule homme. Ovule = cellule femme. Fécondation = rencontre. Utérus = où grandit bébé. Grossesse = 9 mois.\nLeçon : Puberté garçons : voix grave, spermatozoïdes. Filles : règles, ovules. Fécondation dans la trompe : spermatozoïde + ovule = oeuf. Oeuf dans l'utérus, embryon, foetus, bébé après 9 mois.\nExemples au Congo : Grossesses précoces = danger, arrêt de l'école.\nSujet BEPC : 1) C'est quoi la puberté ? 2) Où se passe la fécondation ? 3) Durée grossesse ? 4) Cite 2 contraceptions.\nCorrection : 1) Enfant vers adulte. 2) Trompe. 3) 9 mois. 4) Préservatif, pilule."),
-C("SVT","Immunologie","3ème","anticorps","Objectif : Comprendre immunité, vaccins, SIDA.\nVocabulaire : Immunité = défense. Anticorps = soldats. Vaccin = microbe affaibli. SIDA = VIH détruit défenses.\nLeçon : Microbe entre, globules blancs attaquent, corps fabrique anticorps, corps se souvient. Vaccin : petit microbe affaibli, corps apprend. SIDA : VIH détruit globules blancs. Transmission : sang, sexe, mère-bébé. Protection : préservatif, test.\nExemples : Vaccins rougeole, tétanos, polio.\nSujet BEPC : 1) C'est quoi un anticorps ? 2) C'est quoi un vaccin ? 3) Comment se transmet le SIDA ? Comment se protéger ?\nCorrection : 1) Soldat qui tue microbe. 2) Microbe affaibli. 3) Sang, sexe, mère-bébé. Préservatif."),
-C("Maths","Les Fonctions","3ème","droite","Objectif : Comprendre fonction.\nVocabulaire : Fonction = machine qui transforme x en f(x). Image = résultat.\nLeçon : f(x)=2x+3. Si x=2, f(2)=7. Si x=0, f(0)=3. Si x=5, f(5)=13. La courbe monte si on ajoute.\nExemples : f(x)=x+1. f(5)=6. Prix : f(x)=500*x, pour 3 articles = 1500.\nSujet BEPC : 1) f(x)=2x+3. Calcule f(0), f(1), f(5). 2) f(x)=x+2. Calcule f(10).\nCorrection : 1) 3, 5, 13. 2) 12."),
-C("Maths","Pythagore","4ème","triangle","Objectif : Utiliser Pythagore.\nVocabulaire : Triangle rectangle = angle droit. Hypoténuse = plus grand côté.\nLeçon : a²+b²=c². Ex : 3²+4²=25. Donc c=5. Autre : 6²+8²=100. Donc c=10.\nExemples : Échelle : mur 3m, sol 4m, échelle 5m.\nSujet : 1) a=6, b=8, c=? 2) a=5, b=12, c=? 3) c=10, a=6, b=?\nCorrection : 1) 10. 2) 13. 3) 8."),
-C("Physique-Chimie","Ions et pH","3ème","ph","Objectif : Comprendre acide, basique.\nVocabulaire : Acide = pique, pH<7. Basique = savon, pH>7. Neutre = pH=7. Ion = atome qui a gagné / perdu électron.\nLeçon : pH 0-14. 0-6 = acide. 7 = neutre. 8-14 = basique. Citron = acide. Eau = neutre. Savon = basique.\nExemples : Citron sur une plaie, ça pique. Savon pour laver.\nSujet BEPC : 1) pH de l'eau ? 2) Citron : acide ou basique ? 3) Savon : acide ou basique ?\nCorrection : 1) 7. 2) Acide. 3) Basique."),
-C("Histoire-Géo","Cartographie","carte","Objectif : Lire une carte pour le BAC.\nVocabulaire : Légende = explique symboles. Échelle = rapport carte / réalité. Latitude = nord / sud. Longitude = est / ouest. Courbe de niveau = même altitude.\nLeçon : Brazzaville : 4° Sud, 15° Est. Bleu = eau, vert = forêt, marron = montagne, rouge = capitale. Échelle 1/200 000, 4 cm = 8 km. Courbes serrées = pente raide. Espacées = pente douce.\nExemples : Carte du Congo : fleuve en bleu, forêt en vert.\nSujet BAC : 1) Brazzaville coordonnées ? 2) Échelle 1/200 000, 4 cm = combien ? 3) Bleu, vert, marron = quoi ?\nCorrection : 1) 4°S, 15°E. 2) 8 km. 3) Eau, forêt, montagne.")
+let cours=[
+{id:1,cat:"ecole",emoji:"🌱",titre:"SVT - La Génétique - 3ème - BEPC",accroche:"Comprendre pourquoi tu ressembles à tes parents, et pourquoi la drépanocytose arrive.",objectif:"À la fin, tu dois savoir : c'est quoi un chromosome, c'est quoi un gène, combien de chromosomes, comment faire un croisement, et expliquer la drépanocytose.",
+vocabulaire:"Chromosome : Bâtonnet dans le noyau, support de l'hérédité. On en a 46.\nGène : Partie de chromosome qui donne un caractère. Ex : couleur des yeux.\nADN : Molécule en double hélice, support de l'info.\nAllèle : Version d'un gène. Ex : A ou a pour la drépanocytose.\nHérédité : Transmission des caractères des parents aux enfants.",
+lecon:"1. D'où viennent tes caractères ?\nTu as les yeux de ta mère, le nez de ton père, la taille de ton grand-père. Pourquoi ? Parce que tu as reçu 23 chromosomes de ton père + 23 chromosomes de ta mère = 46 chromosomes. C'est un mélange. Tu n'es pas la copie de l'un, tu es un mélange des deux.\n\n2. C'est quoi un gène ?\nSur chaque chromosome, il y a des gènes. Chaque gène donne un caractère : couleur, taille, groupe sanguin, forme des globules.\n\n3. La drépanocytose, l'exemple du BEPC\nNormalement, les globules rouges sont ronds, ils passent bien dans le sang.\nChez un malade drépanocytaire, les globules sont en faucille, en forme de croissant. Ils bloquent le sang, ça fait mal, ça fatigue.\nPourquoi ? Parce que le gène est malade : version a au lieu de A.\n- AA = en bonne santé.\n- Aa = porteur sain, pas malade, mais peut transmettre.\n- aa = malade.\n\n4. Le croisement que le BEPC demande toujours\nPère Aa x Mère Aa :\n- Enfant 1 : AA\n- Enfant 2 : Aa\n- Enfant 3 : Aa\n- Enfant 4 : aa\nDonc 1/4 malade, 1/2 porteur sain, 1/4 en bonne santé.",
+schemaTitre:"🧬 SCHÉMA - 46 CHROMOSOMES",schemaTexte:"👨 Père : 23 chromosomes  +  👩 Mère : 23 chromosomes  =  👶 Enfant : 46 chromosomes\n\n🔴 Globule rond = Normal\n🌙 Globule en faucille = Drépanocytose",
+exemples:"Exemple 1 : Dans une famille, le père est Aa, la mère est Aa. Ils ont 4 enfants. 1 enfant est malade aa. Pourquoi ? Parce que chaque enfant a 1/4 de chance d'être aa. C'est le hasard, pas une punition.\nExemple 2 - Test d'Emmel : Pour savoir si tu es drépanocytaire, on fait un test de sang. C'est simple, à l'hôpital.\nExemple 3 - Jumeaux : Les vrais jumeaux ont les mêmes gènes, ils se ressemblent beaucoup. Les faux jumeaux ont des gènes différents, comme des frères normaux.",
+exercices:"Exercice 1 : Combien de chromosomes a un humain ? Combien du père, combien de la mère ?\nExercice 2 : C'est quoi un gène ? Donne 2 exemples.\nExercice 3 : Père Aa, Mère Aa. Fais le croisement. Probabilité enfant malade ?\nExercice 4 : Un couple Aa x AA. Probabilité enfant malade ? Explique.",
+correction:"Correction 1 : 46 chromosomes. 23 du père, 23 de la mère.\nCorrection 2 : Partie de chromosome qui donne un caractère. Ex : couleur des yeux, groupe sanguin.\nCorrection 3 : AA, Aa, Aa, aa. 1/4 malade = 25%.\nCorrection 4 : AA, AA, Aa, Aa. 0% malade, 50% porteur sain. Parce que le père AA donne toujours A, donc l'enfant ne peut pas être aa.",
+quizQ:"Question : Père Aa, Mère Aa. Probabilité d'avoir un enfant malade aa ?",quizRep:["A) 0%","B) 25% - C'est la bonne réponse","C) 50%","D) 100%"]},
+{id:2,cat:"ecole",emoji:"🔢",titre:"Maths - Les Fonctions - 3ème - BEPC",accroche:"Comprendre les fonctions comme une machine qui transforme un nombre.",objectif:"À la fin, tu dois savoir : c'est quoi une fonction, calculer f(0), f(1), f(5), et tracer la droite.",
+vocabulaire:"Fonction : Machine qui transforme x en f(x). Ex : f(x) = 2x + 3.\nImage : Résultat. Ex : f(2) = 7, l'image de 2 est 7.\nAntécédent : Le nombre de départ. Ex : 2 est l'antécédent de 7.",
+lecon:"1. La fonction, c'est une machine\nTu mets un nombre x dans la machine, elle te sort f(x).\nMachine f(x) = 2x + 3 :\n- Tu mets 0, elle fait 2x0+3 = 3. Donc f(0) = 3.\n- Tu mets 1, elle fait 2x1+3 = 5. Donc f(1) = 5.\n- Tu mets 2, elle fait 2x2+3 = 7. Donc f(2) = 7.\n- Tu mets 5, elle fait 2x5+3 = 13. Donc f(5) = 13.\n\n2. Pourquoi ça monte ?\nQuand x augmente de 1, f(x) augmente de 2. Parce que c'est 2x. La droite monte.\n\n3. Exemple de la vie\nUn taxi : prix = 500 + 200 par km. f(x) = 200x + 500. Pour 3 km : f(3) = 200x3+500 = 1100. Tu paies 1100.",
+schemaTitre:"📈 SCHÉMA - LA DROITE f(x) = 2x + 3",schemaTexte:"x = 0 → f = 3  •\nx = 1 → f = 5    •\nx = 2 → f = 7      •\nx = 5 → f = 13        •\nLa droite monte, elle ne descend jamais.",
+exemples:"Exemple 1 : f(x) = x + 2. f(10) = 12.\nExemple 2 : f(x) = 3x. f(4) = 12.\nExemple 3 : Au marché, 1 kg de riz = 500. f(x) = 500x. Pour 3 kg : f(3) = 1500.",
+exercices:"Exercice 1 : f(x) = 2x + 3. Calcule f(0), f(1), f(5).\nExercice 2 : f(x) = x + 2. Calcule f(10).\nExercice 3 : f(x) = 3x - 1. Calcule f(2), f(5).\nExercice 4 : Un vendeur : prix = 1000 + 500 par article. f(x) = 500x + 1000. Pour 4 articles, combien ?",
+correction:"Correction 1 : f(0)=3, f(1)=5, f(5)=13.\nCorrection 2 : f(10)=12.\nCorrection 3 : f(2)=5, f(5)=14.\nCorrection 4 : f(4)=500x4+1000=3000.",
+quizQ:"Question : f(x) = 2x + 3. f(2) = ?",quizRep:["A) 5","B) 7 - C'est la bonne réponse","C) 9","D) 3"]},
+{id:3,cat:"ecole",emoji:"⚡",titre:"Physique-Chimie - Ions et pH - 3ème - BEPC",accroche:"Comprendre pourquoi le citron pique et pourquoi le savon lave.",objectif:"À la fin, tu dois savoir : c'est quoi le pH, acide, basique, neutre, et donner des exemples.",
+vocabulaire:"pH : Nombre de 0 à 14 qui dit si c'est acide ou basique.\nAcide : pH < 7. Ça pique. Ex : citron, vinaigre.\nNeutre : pH = 7. Ex : eau pure.\nBasique : pH > 7. Ex : savon, eau de Javel.\nIon : Atome qui a gagné ou perdu un électron.",
+lecon:"1. Le pH, c'est une échelle\n0 à 6 = Acide. 7 = Neutre. 8 à 14 = Basique.\nPlus le pH est petit, plus c'est acide. Plus le pH est grand, plus c'est basique.\n\n2. Exemples\n- Citron : pH 2, acide, ça pique sur une plaie.\n- Vinaigre : pH 3, acide.\n- Eau : pH 7, neutre.\n- Savon : pH 9, basique, ça glisse.\n- Eau de Javel : pH 12, très basique, dangereux.\n\n3. Pourquoi le savon lave ?\nLe savon est basique, il enlève la graisse. C'est pour ça qu'on se lave avec du savon, pas avec du citron.",
+schemaTitre:"🧪 SCHÉMA - LE pH",schemaTexte:"0 --- 2 Citron --- 7 Eau --- 9 Savon --- 14\n|← ACIDE →| NEUTRE |← BASIQUE →|",
+exemples:"Exemple 1 : Tu mets du citron sur une plaie, ça pique. Parce que c'est acide.\nExemple 2 : Tu te laves les mains avec du savon, ça glisse. Parce que c'est basique.\nExemple 3 : Tu bois de l'eau, ça ne pique pas. Parce que c'est neutre, pH 7.",
+exercices:"Exercice 1 : pH de l'eau ? Citron ? Savon ?\nExercice 2 : Un liquide a pH 3. Acide ou basique ?\nExercice 3 : Un liquide a pH 11. Acide ou basique ?\nExercice 4 : Donne 2 exemples d'acide et 2 exemples de basique à la maison.",
+correction:"Correction 1 : Eau = 7 neutre. Citron = acide. Savon = basique.\nCorrection 2 : pH 3 = acide.\nCorrection 3 : pH 11 = basique.\nCorrection 4 : Acide : citron, vinaigre. Basique : savon, eau de Javel.",
+quizQ:"Question : pH = 2, c'est ?",quizRep:["A) Neutre","B) Basique","C) Acide - C'est la bonne réponse","D) Ni l'un ni l'autre"]},
+{id:4,cat:"ecole",emoji:"🌍",titre:"Histoire-Géo - Cartographie - BAC",accroche:"Lire une carte comme un pro pour le BAC, sans se tromper.",objectif:"À la fin, tu dois savoir : lire une légende, calculer une échelle, donner des coordonnées, lire des courbes de niveau.",
+vocabulaire:"Légende : Explique les symboles sur la carte.\nÉchelle : Rapport entre la carte et la réalité. Ex : 1/200 000.\nLatitude : Nord / Sud. Ex : Brazzaville 4° Sud.\nLongitude : Est / Ouest. Ex : Brazzaville 15° Est.\nCourbe de niveau : Ligne qui relie les points de même altitude.",
+lecon:"1. La légende\nBleu = eau (fleuve, mer). Vert = forêt. Marron = montagne. Rouge = capitale. Noir = route.\nSi tu ne lis pas la légende, tu ne comprends pas la carte.\n\n2. L'échelle\nÉchelle 1/200 000 veut dire : 1 cm sur la carte = 200 000 cm en vrai = 2 km.\nDonc 4 cm sur la carte = 8 km en vrai.\nCalcul : 4 x 2 = 8 km.\n\n3. Les coordonnées\nBrazzaville : 4° Sud, 15° Est. Ça veut dire : 4° au sud de l'équateur, 15° à l'est de Greenwich.\n\n4. Les courbes de niveau\nCourbes serrées = pente raide, montagne.\nCourbes espacées = pente douce, plaine.",
+schemaTitre:"🗺️ SCHÉMA - CARTE DU CONGO",schemaTexte:"🔵 Fleuve Congo en bleu\n🟢 Forêt en vert\n🟤 Montagne en marron\n🔴 Capitale en rouge\nBrazzaville : 4° Sud, 15° Est",
+exemples:"Exemple 1 : Sur une carte 1/200 000, 4 cm = 8 km.\nExemple 2 : Sur une carte 1/100 000, 3 cm = 3 km.\nExemple 3 : Courbes serrées sur une carte = montagne, pente raide. Courbes espacées = plaine.",
+exercices:"Exercice 1 : Brazzaville, coordonnées ?\nExercice 2 : Échelle 1/200 000, 4 cm = combien de km ?\nExercice 3 : Bleu, vert, marron sur une carte = quoi ?\nExercice 4 : Courbes serrées = pente raide ou douce ?",
+correction:"Correction 1 : 4° Sud, 15° Est.\nCorrection 2 : 8 km. Parce que 1 cm = 2 km, 4 cm = 8 km.\nCorrection 3 : Bleu = eau, Vert = forêt, Marron = montagne.\nCorrection 4 : Pente raide.",
+quizQ:"Question : Échelle 1/200 000, 4 cm = ?",quizRep:["A) 4 km","B) 8 km - C'est la bonne réponse","C) 200 km","D) 2 km"]},
+{id:5,cat:"formation",emoji:"🇬🇧",titre:"Formation Anglais - Parler en 30 Jours",accroche:"Parler anglais au travail, à l'école, en voyage, sans grammaire compliquée.",objectif:"À la fin, tu dois savoir : te présenter, demander, raconter, donner ton avis, passer un entretien simple en anglais.",
+vocabulaire:"Hello = Bonjour. My name is = Je m'appelle. I am from = Je viens de. I want = Je veux. Can you help me ? = Tu peux m'aider ?\nThank you = Merci. Please = S'il te plaît. Sorry = Pardon.",
+lecon:"Semaine 1 : Se présenter\nHello, my name is Christivy. I am from Congo. I am 18 years old. I want to learn English.\nRépète 10 fois à voix haute. Écris-le. Dis-le à un ami.\n\nSemaine 2 : Au marché, au travail\nHow much is it ? = C'est combien ?\nI want 2 kilos. = Je veux 2 kilos.\nCan you help me, please ? = Tu peux m'aider, s'il te plaît ?\n\nSemaine 3 : Raconter\nYesterday, I went to school. I learned English. It was good.\nUtilise Yesterday + verbe au passé simple.\n\nSemaine 4 : Entretien\nWhat is your name ? My name is...\nWhere are you from ? I am from Congo.\nWhy do you want this job ? Because I want to learn and work hard.",
+schemaTitre:"🗣️ SCHÉMA - PARLER ANGLAIS",schemaTexte:"Hello → My name is → I am from → I want → Thank you\nRépète chaque jour, 10 minutes, à voix haute.",
+exemples:"Exemple 1 : Au marché : How much is it ? 5000. Thank you.\nExemple 2 : Au travail : Hello, my name is Christivy. I can work with Excel.\nExemple 3 : En voyage : Where is the station, please ?",
+exercices:"Exercice 1 : Traduis : Je m'appelle Christivy, je viens du Congo.\nExercice 2 : Traduis : C'est combien ?\nExercice 3 : Fais une présentation de 4 phrases en anglais.\nExercice 4 : Réponds : What is your name ? Where are you from ?",
+correction:"Correction 1 : My name is Christivy, I am from Congo.\nCorrection 2 : How much is it ?\nCorrection 3 : Hello, my name is... I am from... I want... Thank you.\nCorrection 4 : My name is... I am from...",
+quizQ:"Question : How much is it ? veut dire ?",quizRep:["A) Comment tu t'appelles ?","B) C'est combien ? - C'est la bonne réponse","C) Où tu vas ?","D) Merci"]},
+{id:6,cat:"formation",emoji:"💻",titre:"Formation Excel + Word + Canva",accroche:"Pour trouver un travail de bureau : tableaux, CV, affiches.",objectif:"À la fin, tu dois savoir : faire un tableau Excel, une facture, un beau CV sur Word, une affiche sur Canva.",
+vocabulaire:"Excel : Tableaux, calculs, factures.\nWord : Lettres, CV, rapports.\nCanva : Affiches, invitations, posts pour WhatsApp / TikTok.\nFormule : Calcul automatique. Ex : =SOMME(A1:A10).",
+lecon:"Module Excel :\n- Jour 1 : Saisie, mise en forme.\n- Jour 2 : SOMME, MOYENNE, MAX, MIN.\n- Jour 3 : SI, tri, filtres.\n- Jour 4 : Faire une facture complète.\n\nModule Word :\n- Faire un CV en 1 page, avec photo, sans fautes.\n- Faire une lettre de motivation.\n\nModule Canva :\n- Faire une affiche pour ta boutique en 10 minutes.\n- Faire un post pour TikTok / WhatsApp.",
+schemaTitre:"📊 SCHÉMA - EXCEL / WORD / CANVA",schemaTexte:"Excel = Chiffres + Factures\nWord = CV + Lettres\nCanva = Affiches + Posts",
+exemples:"Exemple 1 : Facture Excel : 2 x 5000 = 10000, Total = 10000.\nExemple 2 : CV Word : Nom, Métier, Expériences avec résultats, Compétences.\nExemple 3 : Affiche Canva : Nom de ta boutique + Produit + Prix + Numéro WhatsApp.",
+exercices:"Exercice 1 : Fais un tableau Excel avec 5 produits et leurs prix, calcule le total avec SOMME.\nExercice 2 : Fais ton CV en 1 page sur Word.\nExercice 3 : Fais une affiche pour ta boutique sur Canva.",
+correction:"Correction 1 : Vérifie que la formule SOMME marche, que le total est juste.\nCorrection 2 : Vérifie : nom, métier, expériences avec résultats, pas de fautes.\nCorrection 3 : Vérifie : nom, produit, prix, numéro, image claire.",
+quizQ:"Question : Sur Excel, pour additionner, on utilise ?",quizRep:["A) =SOMME - C'est la bonne réponse","B) =TEXTE","C) =IMAGE","D) =COULEUR"]}
 ];
-let produits=[
-{id:1,cat:"nourriture",emoji:"🍗",titre:"Poulet Braisé + Frites",desc:"Poulet braisé, frites, sauce. Fait le jour même.",prix:3500},
-{id:2,cat:"nourriture",emoji:"🍕",titre:"Pizza - Fromage",desc:"Pizza fromage, tomate, à partager.",prix:5000},
-{id:3,cat:"nourriture",emoji:"🥘",titre:"Saka-Saka + Riz",desc:"Plat congolais, saka-saka, riz, poisson.",prix:2500},
-{id:4,cat:"nourriture",emoji:"🥤",titre:"Jus Naturel - Mangue",desc:"Jus de mangue frais. Bouteille 50cl.",prix:1500},
-{id:5,cat:"nourriture",emoji:"🍰",titre:"Gâteau au Chocolat",desc:"Gâteau chocolat, part pour 1 personne.",prix:2000},
-{id:6,cat:"nourriture",emoji:"🍔",titre:"Burger Brazza",desc:"Burger poulet, frites, sauce maison.",prix:3000},
-{id:7,cat:"beaute",emoji:"💇‍♀️",titre:"Perruque - Lisse 22 pouces",desc:"Perruque lisse, naturelle, 22 pouces. Couleur noire.",prix:15000},
-{id:8,cat:"beaute",emoji:"🧴",titre:"Crème Visage - Éclat",desc:"Crème visage, éclat, pour tous types de peau.",prix:5000},
-{id:9,cat:"beaute",emoji:"👗",titre:"Robe - Wax Moderne",desc:"Robe wax, taille M, plusieurs couleurs.",prix:12000},
-{id:10,cat:"beaute",emoji:"👟",titre:"Baskets - Homme / Femme",desc:"Baskets, pointure 39 à 45. Précise ta pointure sur WhatsApp.",prix:18000},
-{id:11,cat:"beaute",emoji:"👜",titre:"Sac à Main",desc:"Sac à main, cuir, noir / marron.",prix:8000},
-{id:12,cat:"beaute",emoji:"💄",titre:"Kit Maquillage",desc:"Kit maquillage complet.",prix:10000},
-{id:13,cat:"phone",emoji:"📱",titre:"Téléphone - Neuf",desc:"Téléphone neuf, 64Go, double SIM.",prix:45000},
-{id:14,cat:"phone",emoji:"🎧",titre:"Écouteurs Bluetooth",desc:"Écouteurs Bluetooth, autonomie 20h.",prix:8000},
-{id:15,cat:"phone",emoji:"🔋",titre:"Chargeur Rapide + Câble",desc:"Chargeur rapide + câble.",prix:5000},
-{id:16,cat:"phone",emoji:"⌚",titre:"Montre Connectée",desc:"Montre connectée, pas, coeur, notifications.",prix:15000},
-{id:17,cat:"phone",emoji:"📱",titre:"Téléphone - Occasion Propre",desc:"Téléphone occasion, très propre, 32Go.",prix:25000},
-{id:18,cat:"phone",emoji:"🛡️",titre:"Coque + Vitre Protégée",desc:"Coque + vitre. Précise ton modèle sur WhatsApp.",prix:3000},
-{id:19,cat:"education",emoji:"📚",titre:"Cours SVT - 3ème - Pack BEPC - Génétique",desc:"Leçon Génétique. PDF 20 pages avec images / schémas. Vrais sujets BEPC + correction. Code après paiement.",prix:400,cours:0},
-{id:20,cat:"education",emoji:"📚",titre:"Cours SVT - 3ème - Reproduction",desc:"Leçon Reproduction. PDF 20 pages avec images / schémas. Vrais sujets BEPC + correction. Code après paiement.",prix:400,cours:1},
-{id:21,cat:"education",emoji:"📚",titre:"Cours SVT - Immunologie",desc:"Leçon Immunologie. PDF 20 pages avec images / schémas. Vrais sujets BEPC + correction.",prix:400,cours:2},
-{id:22,cat:"education",emoji:"🔢",titre:"Cours Maths - Fonctions - 3ème",desc:"Leçon Fonctions. PDF 20 pages avec images / schémas. Vrais sujets BEPC + correction.",prix:400,cours:3},
-{id:23,cat:"education",emoji:"🔢",titre:"Cours Maths - Pythagore - 4ème",desc:"Leçon Pythagore. PDF 20 pages avec images / schémas. Vrais sujets + correction.",prix:200,cours:4},
-{id:24,cat:"education",emoji:"⚡",titre:"Cours Physique - Ions et pH - 3ème",desc:"Leçon Ions et pH. PDF 20 pages avec images / schémas. Vrais sujets BEPC + correction.",prix:200,cours:5},
-{id:25,cat:"education",emoji:"🌍",titre:"Cours Histoire-Géo - Cartographie - BAC",desc:"Leçon Cartographie. PDF 20 pages avec images / schémas. Vrais sujets BAC + correction.",prix:500,cours:6},
-{id:26,cat:"education",emoji:"✏️",titre:"Cahier + Stylo - Kit École",desc:"Kit école : 2 cahiers, 2 stylos, 1 règle.",prix:3000},
-{id:27,cat:"education",emoji:"🎒",titre:"Sac d'École",desc:"Sac d'école, solide, plusieurs couleurs.",prix:8000},
-{id:28,cat:"immo",emoji:"🏠",titre:"Chambre à Louer - Moungali",desc:"Chambre à louer, Moungali. Eau + électricité. Visite sur rendez-vous WhatsApp.",prix:30000},
-{id:29,cat:"immo",emoji:"🏠",titre:"Studio à Louer - Poto-Poto",desc:"Studio à louer, Poto-Poto. 1 chambre, salon.",prix:50000},
-{id:30,cat:"immo",emoji:"💇‍♀️",titre:"Coiffure à Domicile",desc:"Coiffure à domicile à Brazzaville. Tresses, perruque, soin.",prix:5000},
-{id:31,cat:"immo",emoji:"🔧",titre:"Réparation Téléphone",desc:"Réparation téléphone : écran, batterie, charge.",prix:5000},
-{id:32,cat:"immo",emoji:"🧹",titre:"Ménage à Domicile",desc:"Ménage à domicile, 2h.",prix:5000},
-{id:33,cat:"immo",emoji:"🚗",titre:"Taxi / Livraison - Brazzaville",desc:"Livraison ou déplacement à Brazzaville. Prix selon distance.",prix:1000}
-];
-function filtrerCat(cat,el){catActuelle=cat;document.querySelectorAll(".cat").forEach(c=>c.classList.remove("active"));el.classList.add("active");afficherProduits();}
-function afficherProduits(){
-let z=document.getElementById("listeProduits");z.innerHTML="";
+function filtrerCat(cat,el){catActuelle=cat;document.querySelectorAll("#cours .pill").forEach(p=>p.classList.remove("active"));el.classList.add("active");afficherCours();}
+function afficherCours(){
+let z=document.getElementById("listeCours");z.innerHTML="";
 let r=document.getElementById("recherche").value.toLowerCase();
-let f=produits.filter(p=>(catActuelle==="tout"||p.cat===catActuelle)&&(p.titre+" "+p.desc).toLowerCase().includes(r));
-if(f.length===0){z.innerHTML="<p>Aucun produit.</p>";return;}
-f.forEach(p=>{
-let d=document.createElement("div");d.className="prod";
-let btn="";
-if(p.cat==="education" && p.cours!==undefined){
-if(coursDebloque){btn="<button class='btn btn-small' onclick='telechargerCours("+p.cours+")'>📥 TÉLÉCHARGER PDF - 20 PAGES</button><button class='btn btn-small btn-grey' onclick='voirCours("+p.cours+")'>👀 Voir le cours</button><button class='btn btn-small btn-green' onclick='ajouterPanier("+p.id+")'>+ Panier</button>";}
-else{btn="<button class='btn btn-small btn-or' onclick='voirCours("+p.cours+")'>👀 Voir le cours</button><button class='btn btn-small' onclick='document.getElementById(\"payer\").scrollIntoView({behavior:\"smooth\"})'>🔒 Débloquer avec code - Maxi 500 FCFA</button>";}
-}else{btn="<button class='btn btn-small' onclick='ajouterPanier("+p.id+")'>+ Ajouter au panier</button>";}
-d.innerHTML="<div class='prod-emoji'>"+p.emoji+"</div><h3>"+p.titre+"</h3><p>"+p.desc+"</p><div class='prix'>"+p.prix.toLocaleString("fr-FR")+" FCFA</div><div style='display:flex;gap:6px;flex-wrap:wrap;margin-top:8px'>"+btn+"</div>";
+let f=cours.filter(c=>(catActuelle==="tout"||c.cat===catActuelle)&&(c.titre+" "+c.accroche).toLowerCase().includes(r));
+f.forEach(c=>{
+let d=document.createElement("div");d.className="cours";
+d.innerHTML="<div class='cours-img'>"+c.emoji+"</div><h3>"+c.titre+"</h3><p>"+c.accroche+"</p><p><b>Objectif :</b> "+c.objectif.substring(0,120)+"...</p><div style='display:flex;gap:6px;flex-wrap:wrap;margin-top:10px'><button class='btn btn-small btn-green' onclick='lireCours("+c.id+")'>📖 Lire le bon cours complet</button><button class='btn btn-small btn-or' onclick='quizCours("+c.id+")'>❓ Faire le quiz</button></div>";
 z.appendChild(d);
 });
-}
-function voirCours(idx){
-let c=COURS[idx];
-document.getElementById("coursDetail").style.display="block";
-document.getElementById("titreCoursDetail").textContent="📚 "+c.matiere+" - "+c.titre+" - "+c.classe+" - 20 pages avec images";
-document.getElementById("contenuCoursDetail").textContent=c.contenu;
-document.getElementById("btnTelechargerCoursDetail").onclick=()=>{telechargerCours(idx);};
-document.getElementById("coursDetail").scrollIntoView({behavior:"smooth"});
-}
-function debloquerCode(){
-let code=document.getElementById("codeCours").value.trim().toUpperCase();
-if(code==="CONGO-GRATUIT"||code.startsWith("CONGO-") ){
-coursDebloque=true;localStorage.setItem("brazza_cours","oui");document.getElementById("msgCode").textContent="Code accepté. Cours débloqués. Tu peux télécharger les PDF 20 pages.";document.getElementById("msgCode").style.color="#16a34a";afficherProduits();alert("Cours débloqués. Tu peux télécharger les PDF 20 pages.");
-}else{document.getElementById("msgCode").textContent="Code faux. Paie par Mobile Money pour recevoir ton code.";document.getElementById("msgCode").style.color="#ff0000";}
-}
-
-// ===== PDF 20 PAGES - REMPLI, AVEC IMAGES, SANS BANDEAU EN HAUT =====
-function dessinerImage(doc, type, y0){
-doc.setDrawColor(11,107,58);doc.setLineWidth(0.6);
-doc.setFillColor(240,255,242);doc.rect(12,y0,186,42,'FD');
-doc.setTextColor(11,107,58);doc.setFontSize(9);doc.setFont("helvetica","bold");doc.text("SCHEMA / IMAGE :",14,y0+7);
-doc.setTextColor(60,60,60);doc.setFontSize(8);doc.setFont("helvetica","normal");
-if(type==="chromosome"){
-doc.setFillColor(255,200,200);doc.circle(45,y0+26,10,'FD');doc.setFillColor(200,220,255);doc.circle(85,y0+26,10,'FD');doc.setFillColor(255,230,150);doc.circle(125,y0+26,10,'FD');doc.setFillColor(200,255,200);doc.circle(165,y0+26,10,'FD');
-doc.text("Pere",38,y0+41);doc.text("Mere",78,y0+41);doc.text("Enfant",118,y0+41);doc.text("46 chr.",158,y0+41);
-doc.text("Chromosomes : 23 du pere + 23 de la mere = 46",35,y0+14);
-}else if(type==="bebe"){
-doc.setFillColor(255,220,220);doc.circle(60,y0+26,12,'FD');doc.setFillColor(255,240,200);doc.circle(140,y0+26,12,'FD');doc.setDrawColor(11,107,58);doc.line(72,y0+26,128,y0+26);doc.text("Spermatozoide + Ovule = Oeuf",45,y0+14);doc.text("Bebe dans l'uterus - 9 mois",55,y0+41);
-}else if(type==="anticorps"){
-doc.setFillColor(255,180,180);doc.circle(50,y0+26,9,'FD');doc.text("Microbe",40,y0+41);doc.setFillColor(180,255,180);doc.circle(100,y0+26,9,'FD');doc.text("Anticorps",88,y0+41);doc.setFillColor(200,220,255);doc.circle(150,y0+26,9,'FD');doc.text("Vaccin",142,y0+41);doc.text("Anticorps tue le microbe",55,y0+14);
-}else if(type==="droite"){
-doc.setDrawColor(11,107,58);doc.line(20,y0+38,180,y0+12);doc.setFillColor(255,180,0);doc.circle(60,y0+30,4,'F');doc.circle(100,y0+22,4,'F');doc.circle(140,y0+15,4,'F');doc.text("f(x)=2x+3 : droite qui monte",50,y0+14);doc.text("x=0 -> 3   x=2 -> 7   x=5 -> 13",45,y0+41);
-}else if(type==="triangle"){
-doc.setDrawColor(11,107,58);doc.line(30,y0+38,30,y0+12);doc.line(30,y0+38,150,y0+38);doc.line(30,y0+12,150,y0+38);doc.text("a=3",18,y0+26);doc.text("b=4",80,y0+41);doc.text("c=5 (hypotenuse)",70,y0+20);doc.text("a2 + b2 = c2  -  9+16=25",50,y0+14);
-}else if(type==="ph"){
-doc.setFillColor(255,80,80);doc.rect(20,y0+18,50,16,'F');doc.setFillColor(255,220,80);doc.rect(70,y0+18,50,16,'F');doc.setFillColor(80,180,255);doc.rect(120,y0+18,50,16,'F');doc.setTextColor(255,255,255);doc.text("ACIDE",28,y0+29);doc.text("NEUTRE",78,y0+29);doc.text("BASIQUE",128,y0+29);doc.setTextColor(60,60,60);doc.text("pH : 0-6 acide - 7 neutre - 8-14 basique",35,y0+14);doc.text("Citron - Eau - Savon",65,y0+41);
-}else if(type==="carte"){
-doc.setFillColor(180,220,255);doc.rect(20,y0+16,160,22,'F');doc.setFillColor(140,220,140);doc.rect(20,y0+16,90,22,'F');doc.setFillColor(255,80,80);doc.circle(80,y0+27,5,'F');doc.setTextColor(60,60,60);doc.text("Fleuve Congo en bleu - Foret en vert",35,y0+14);doc.text("Brazzaville 4S, 15E - Capitale en rouge",35,y0+41);
-}else{
-doc.text("Schema : dessine, legende, explique avec tes mots.",30,y0+26);
-}
-doc.setTextColor(0,0,0);
-}
-function texteRempli(c,p){
-let base=c.contenu;
-if(p===1) return "Couverture\n\n"+c.matiere+" - "+c.classe+"\n\n"+c.titre+"\n\n20 pages avec images\n\n"+base+"\n\nObjectif de la leçon : Comprendre, expliquer avec tes mots, donner des exemples au Congo, réussir le sujet BEPC / BAC. Lis chaque page lentement. Relis si tu n'as pas compris. Dessine le schéma sur ton cahier.";
-if(p===2) return "Sommaire - 20 pages\n\nPages 1-3 : Objectif + Vocabulaire + Schéma\nPages 4-9 : Leçon complète étape par étape\nPages 10-13 : Exemples au Congo\nPages 14-17 : Exercices + Vrai sujet BEPC / BAC\nPages 18-19 : Correction détaillée\nPage 20 : Révision + Résumé à apprendre\n\n"+base+"\n\nMéthode : 1) Lis. 2) Dessine le schéma. 3) Donne un exemple. 4) Fais l'exercice sans regarder. 5) Vérifie avec la correction.";
-if(p>=3 && p<=5) return "Vocabulaire + Objectif - Partie "+(p-2)+" / 3\n\n"+base+"\n\nVocabulaire à apprendre par coeur : Relis chaque mot 3 fois. Dis-le à voix haute. Donne un exemple avec ta vie à Brazzaville, Pointe-Noire, Dolisie. Exemple à l'école, exemple à la maison, exemple au marché, exemple au fleuve Congo. Si tu connais le vocabulaire, tu comprends la leçon. Sans vocabulaire, tu ne peux pas répondre au BEPC / BAC. Écris chaque mot dans ton cahier, avec sa définition et un exemple.";
-if(p>=6 && p<=9) return "Leçon complète - Partie "+(p-5)+" / 4\n\n"+base+"\n\nExplication étape par étape : Étape 1 : Observe le schéma. Étape 2 : Lis la définition. Étape 3 : Donne un exemple. Étape 4 : Fais un deuxième exemple avec ta vie. Étape 5 : Explique à un ami sans regarder ton cahier. Si tu peux expliquer, tu as compris. Sinon, relis la page précédente. Au BEPC / BAC, on ne demande pas de réciter, on demande de comprendre et d'expliquer. Entraîne-toi à expliquer.";
-if(p>=10 && p<=13) return "Exemples au Congo - Exemple "+(p-9)+" / 4\n\n"+base+"\n\nExemple au marché de Brazzaville, exemple à l'école, exemple à la maison, exemple au fleuve Congo, exemple dans la forêt. Pour chaque exemple, réponds : 1) Qu'est-ce que j'observe ? 2) Quel mot de vocabulaire ça illustre ? 3) Pourquoi cet exemple aide à comprendre ? Écris tes réponses dans ton cahier. Donne aussi un exemple à toi, avec ta vie. C'est comme ça que tu retiens pour longtemps.";
-if(p>=14 && p<=17) return "Exercices + Vrai sujet BEPC / BAC - Exercice "+(p-13)+" / 4\n\n"+base+"\n\nConsigne : Lis la question 2 fois. Souligne les mots importants. Fais un plan : introduction, développement, conclusion. Écris ta réponse complète, pas 2 mots. Donne un exemple. Fais le schéma et légende-le. Vérifie : as-tu répondu à toute la question ? As-tu donné un exemple ? C'est comme ça au BEPC / BAC au Congo. Entraîne-toi ici, tu seras prêt le jour de l'examen. Ne regarde pas la correction avant d'avoir fini.";
-if(p>=18 && p<=19) return "Correction détaillée - Partie "+(p-17)+" / 2\n\n"+base+"\n\nPourquoi cette réponse est juste ? Pourquoi les autres réponses sont fausses ? Quelle erreur ne pas faire au BEPC / BAC ? Relis la correction, recopie-la dans ton cahier, puis refais l'exercice sans regarder. Si tu as faux, c'est normal, recommence. C'est en se trompant qu'on apprend. Apprends la correction par coeur, mais surtout comprends-la.";
-return "Révision + Résumé - Page 20 / 20\n\n"+base+"\n\nRésumé à apprendre par coeur : Relis toute la leçon en 5 minutes. Ferme ton cahier. Peux-tu expliquer la leçon avec tes mots ? Peux-tu donner 3 exemples au Congo ? Peux-tu faire le schéma sans regarder ? Peux-tu faire le vrai sujet BEPC / BAC sans regarder la correction ? Si oui, BRAVO, tu as fini les 20 pages. Sinon, recommence à la page 3. Tu vas réussir !";
-}
-function telechargerCours(idx){
-let c=COURS[idx];
-const {jsPDF}=window.jspdf;const doc=new jsPDF();
-for(let p=1;p<=20;p++){
-if(p>1) doc.addPage();
-// PAS DE BANDEAU EN HAUT - on commence directement par le contenu, propre
-doc.setTextColor(11,107,58);doc.setFontSize(16);doc.setFont("helvetica","bold");
-let titreLignes=doc.splitTextToSize(c.titre,180);
-doc.text(titreLignes,12,16);
-doc.setTextColor(100,100,100);doc.setFontSize(10);doc.setFont("helvetica","normal");
-doc.text(c.matiere+"  •  "+c.classe,12,26);
-doc.setDrawColor(255,194,26);doc.setLineWidth(1);doc.line(12,30,198,30);
-// IMAGE / SCHÉMA - dessiné, pour remplir la page
-dessinerImage(doc,c.image,34);
-// TEXTE REMPLI - jusqu'en bas, pas de vide
-doc.setTextColor(0,0,0);doc.setFontSize(11);doc.setFont("helvetica","normal");
-let txt=texteRempli(c,p);
-let lignes=doc.splitTextToSize(txt,180);
-let y=84;
-for(let i=0;i<lignes.length;i++){
-if(y>272){break;}
-doc.text(lignes[i],12,y);y+=6;
-}
-// Petit numéro en bas, discret, pas en haut
-doc.setTextColor(150,150,150);doc.setFontSize(8);doc.text(""+p+" / 20",195,288);
-}
-doc.save(c.matiere+"-"+c.titre.replace(/[^a-zA-Z0-9]/g,"-")+"-20-PAGES.pdf");
-alert("PDF téléchargé : "+c.titre+" - 20 pages avec images, remplies, sans vide.");
-}
-function ajouterPanier(id){
-let p=produits.find(x=>x.id===id);
-let exist=panier.find(x=>x.id===id);
-if(exist){exist.qte++;}
-else{panier.push({id:p.id,titre:p.titre,prix:p.prix,qte:1});}
-savePanier();afficherPanier();
-alert("Ajouté : "+p.titre+" - Va voir ton panier en bas.");
-document.getElementById("panier").scrollIntoView({behavior:"smooth"});
-}
-function afficherPanier(){
-let z=document.getElementById("listePanier");
-let total=0;let nb=0;
-panier.forEach(x=>{total+=x.prix*x.qte;nb+=x.qte;});
-document.getElementById("nbPanier").textContent=nb+" article"+(nb>1?"s":"");
-document.getElementById("nbPanierTop").textContent=nb;
-document.getElementById("totalPanier").textContent=total.toLocaleString("fr-FR")+" FCFA";
-if(panier.length===0){z.innerHTML="<p>Ton panier est vide. Ajoute un produit en haut.</p>";return;}
-z.innerHTML="";
-panier.forEach((x,idx)=>{
-let d=document.createElement("div");d.style.cssText="background:#fffaf0;border:1px solid #ffe1a8;border-radius:14px;padding:11px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center";
-d.innerHTML="<div><b>"+x.titre+"</b><br><small>"+x.prix.toLocaleString("fr-FR")+" FCFA x "+x.qte+" = <b>"+(x.prix*x.qte).toLocaleString("fr-FR")+" FCFA</b></small></div><div style='display:flex;gap:6px'><button class='btn btn-small btn-grey' onclick='changerQte("+idx+",-1)'>-</button><button class='btn btn-small' onclick='changerQte("+idx+",1)'>+</button><button class='btn btn-small' style='background:#ff2e63' onclick='enleverPanier("+idx+")'>Enlever</button></div>";
-z.appendChild(d);
+let zf=document.getElementById("listeFormations");zf.innerHTML="";
+let ff=cours.filter(c=>c.cat==="formation");
+ff.forEach(c=>{
+let d=document.createElement("div");d.className="cours";
+d.innerHTML="<div class='cours-img'>"+c.emoji+"</div><h3>"+c.titre+"</h3><p>"+c.accroche+"</p><button class='btn btn-small btn-green' onclick='lireCours("+c.id+")'>📖 Lire la formation complète</button>";
+zf.appendChild(d);
 });
 }
-function changerQte(idx,delta){panier[idx].qte+=delta;if(panier[idx].qte<=0){panier.splice(idx,1);}savePanier();afficherPanier();}
-function enleverPanier(idx){panier.splice(idx,1);savePanier();afficherPanier();}
-function commanderWhatsApp(){
-if(panier.length===0){alert("Ton panier est vide. Ajoute un produit d'abord.");return;}
-let nom=document.getElementById("nomClient").value.trim();
-let adresse=document.getElementById("adresseClient").value.trim();
-let reseau=document.getElementById("reseauPaiement").value;
-if(!nom||!adresse){alert("Mets ton nom et ton quartier / adresse.");return;}
-let total=0;let texte="";
-panier.forEach(x=>{total+=x.prix*x.qte;texte+="• "+x.titre+" x "+x.qte+" = "+(x.prix*x.qte).toLocaleString("fr-FR")+" FCFA%0A";});
-let numeroWhatsApp = reseau.includes("Airtel") ? "24250631187" : "242061541973";
-let numeroPaiement = reseau.includes("Airtel") ? "050631187" : "061541973";
-let msg="Bonjour Brazza Market ! Je veux commander :%0A%0A"+texte+"%0A🧺 Total : "+total.toLocaleString("fr-FR")+" FCFA (hors livraison)%0A👤 Nom : "+encodeURIComponent(nom)+"%0A📍 Adresse : "+encodeURIComponent(adresse)+"%0A📱 Je paie avec : "+encodeURIComponent(reseau)+" au "+numeroPaiement+"%0A%0AConfirmez-moi le total + la livraison, s'il vous plaît.";
-let el=document.getElementById("msgCommande");el.style.display="block";el.textContent="Commande envoyée sur WhatsApp vers "+numeroPaiement+". On te confirme le total + la livraison. Ensuite tu envoies l'argent par "+reseau+" au "+numeroPaiement+".";
-window.open("https://wa.me/"+numeroWhatsApp+"?text="+msg,"_blank");
+function lireCours(id){
+let c=cours.find(x=>x.id===id);
+let det=document.getElementById("detailCours");det.style.display="block";
+det.innerHTML="<h3>"+c.emoji+" "+c.titre+"</h3><p style='margin-top:8px'><b>"+c.accroche+"</b></p><h4>🎯 Objectif</h4><p>"+c.objectif+"</p><h4>📖 Vocabulaire - À apprendre par coeur</h4><p style='white-space:pre-line'>"+c.vocabulaire+"</p><div class='schema'><b>"+c.schemaTitre+"</b><p style='white-space:pre-line;margin-top:8px'>"+c.schemaTexte+"</p></div><h4>📚 Leçon complète - Lis lentement</h4><p style='white-space:pre-line'>"+c.lecon+"</p><h4>🌍 Exemples concrets</h4><p style='white-space:pre-line'>"+c.exemples+"</p><h4>✍️ Exercices - Fais sans regarder</h4><p style='white-space:pre-line'>"+c.exercices+"</p><h4>✅ Correction - Vérifie</h4><p style='white-space:pre-line'>"+c.correction+"</p><div class='quiz'><b>❓ Quiz : "+c.quizQ+"</b><div id='quizRep'></div></div><button class='btn btn-grey' onclick='document.getElementById(\"detailCours\").style.display=\"none\"'>Fermer le cours</button>";
+let qr=document.getElementById("quizRep");qr.innerHTML="";
+c.quizRep.forEach(rep=>{
+let b=document.createElement("button");b.className="btn btn-small";b.textContent=rep;b.style.marginRight="6px";b.onclick=()=>{if(rep.includes("bonne réponse")){alert("✅ Bravo ! C'est la bonne réponse !");}else{alert("❌ Pas encore. Relis la leçon, puis réessaie.");}};qr.appendChild(b);
+});
+det.scrollIntoView({behavior:"smooth"});
 }
-function vendreProduit(){
-let p=document.getElementById("produitVendeur").value.trim();
-if(!p){alert("Écris ton produit, ton prix et ton quartier.");return;}
-let msg="Bonjour Brazza Market ! Je veux vendre :%0A%0A"+encodeURIComponent(p);
-window.open("https://wa.me/24250631187?text="+msg,"_blank");
-}
-afficherProduits();afficherPanier();
+function quizCours(id){lireCours(id);setTimeout(()=>{document.querySelector(".quiz").scrollIntoView({behavior:"smooth"});},200);}
+afficherCours();
 </script></body></html>
