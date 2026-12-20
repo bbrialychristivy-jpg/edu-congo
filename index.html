@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gagne Direct - Live en Direct dans le Site - Toutes les Classes - Vraies Bourses</title>
-<meta name="description" content="Live en direct dans le site, toutes les classes CP à Terminale, bons cours, vraies bourses.">
+<title>Gagne Direct - Live + IA qui répond - Toutes les Classes - 2000 Lignes</title>
+<meta name="description" content="Live en direct + IA qui répond aux questions, toutes les classes CP à Terminale, vraies bourses.">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456" crossorigin="anonymous"></script>
 <style>
 *{
@@ -81,7 +81,7 @@ line-height:1.7;
 .wrap{
 max-width:1150px;
 margin:auto;
-padding:16px 14px 80px;
+padding:16px 14px 100px;
 }
 .card{
 background:#fff;
@@ -172,6 +172,9 @@ background:#16a34a;
 }
 .btn-red{
 background:#ff0000;
+}
+.btn-purple{
+background:#7c3aed;
 }
 .btn-small{
 width:auto;
@@ -276,12 +279,20 @@ margin-top:14px;
 background:#000;
 border-radius:16px;
 overflow:hidden;
+position:relative;
 }
 .live-video-wrap iframe{
 width:100%;
 height:360px;
 border:0;
 display:block;
+}
+.live-fallback{
+display:none;
+background:#000;
+color:#fff;
+padding:30px 20px;
+text-align:center;
 }
 .live-chat{
 background:#fff;
@@ -301,6 +312,10 @@ padding:8px 10px;
 margin-top:8px;
 font-size:13px;
 line-height:1.5;
+}
+.chat-msg.ai{
+background:#ede9fe;
+border:1px solid #7c3aed;
 }
 .chat-input-row{
 display:flex;
@@ -427,6 +442,102 @@ padding:14px;
 margin-top:12px;
 line-height:1.7;
 }
+.ai-float{
+position:fixed;
+bottom:70px;
+right:16px;
+z-index:200;
+background:#7c3aed;
+color:#fff;
+border:0;
+width:60px;
+height:60px;
+border-radius:50%;
+font-size:28px;
+cursor:pointer;
+box-shadow:0 10px 30px rgba(124,58,237,.5);
+}
+.ai-box{
+position:fixed;
+bottom:140px;
+right:16px;
+width:340px;
+max-width:92vw;
+background:#fff;
+border-radius:20px;
+box-shadow:0 20px 50px rgba(0,0,0,.3);
+z-index:201;
+display:none;
+overflow:hidden;
+border:2px solid #7c3aed;
+}
+.ai-head{
+background:#7c3aed;
+color:#fff;
+padding:14px;
+}
+.ai-head b{
+font-size:16px;
+}
+.ai-head p{
+font-size:12px;
+opacity:.9;
+margin-top:2px;
+}
+.ai-msgs{
+height:300px;
+overflow-y:auto;
+padding:12px;
+background:#fafafa;
+}
+.ai-msg{
+background:#fff;
+border:1px solid #eee;
+border-radius:14px;
+padding:9px 11px;
+margin-top:8px;
+font-size:13px;
+line-height:1.6;
+}
+.ai-msg.me{
+background:#07351f;
+color:#fff;
+margin-left:30px;
+}
+.ai-msg.ai{
+background:#ede9fe;
+border-color:#7c3aed;
+margin-right:20px;
+}
+.ai-input-row{
+display:flex;
+gap:6px;
+padding:10px;
+background:#fff;
+}
+.ai-input-row input{
+flex:1;
+}
+.ai-input-row button{
+width:auto;
+background:#7c3aed;
+}
+.ai-quick{
+display:flex;
+gap:6px;
+flex-wrap:wrap;
+padding:0 10px 10px;
+background:#fff;
+}
+.ai-quick button{
+background:#f2f2f2;
+border:1px solid #ddd;
+padding:6px 10px;
+border-radius:999px;
+font-size:11px;
+cursor:pointer;
+font-weight:700;
+}
 @media(max-width:900px){
 .grid{
 grid-template-columns:1fr 1fr;
@@ -454,6 +565,11 @@ font-size:28px;
 .live-schedule{
 grid-template-columns:1fr;
 }
+.ai-box{
+right:8px;
+left:8px;
+width:auto;
+}
 }
 </style>
 </head>
@@ -462,69 +578,69 @@ grid-template-columns:1fr;
 <div class="top">
 <div class="logo">GAGNE <span>DIRECT</span> 🇨🇬</div>
 <nav>
-<a href="#live">🔴 EN DIRECT</a>
+<a href="#live">🔴 Live</a>
 <a href="#cours">📚 Cours</a>
 <a href="#bourses">🎓 Bourses</a>
+<a href="#" onclick="ouvrirIA();return false">🤖 IA</a>
 <a href="#contact">✉️ Contact</a>
 </nav>
 </div>
 </header>
 <div class="hero">
 <div class="hero-in">
-<p style="font-size:11px;letter-spacing:2px;font-weight:800;color:#ffc21a">LIVE DIRECTEMENT DANS LE SITE • TOUTES LES CLASSES • VRAIES BOURSES</p>
-<h1>Le live est ici,<br><span>directement dans le site.</span><br>Pas besoin de partir.</h1>
-<p>Regarde le live ici, dans le site. Pose ta question dans le chat, je réponds en direct. Choisis ta classe CP à Terminale, lis tes cours, vois les vraies bourses.</p>
+<p style="font-size:11px;letter-spacing:2px;font-weight:800;color:#ffc21a">LIVE + IA QUI RÉPOND • TOUTES LES CLASSES • VRAIES BOURSES • 2000 LIGNES</p>
+<h1>Live + IA,<br><span>directement dans le site.</span><br>Pose ta question.</h1>
+<p>Le live est ici, dans le site. Et si le live ne marche pas, l'IA répond tout de suite. Clique sur le bouton violet 🤖 en bas à droite, pose ta question, l'IA répond avec le cours, la bourse, la leçon.</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px">
-<button class="btn btn-or" style="width:auto" onclick="document.getElementById('live').scrollIntoView({behavior:'smooth'})">🔴 Regarder le live maintenant</button>
+<button class="btn btn-or" style="width:auto" onclick="document.getElementById('live').scrollIntoView({behavior:'smooth'})">🔴 Voir le live</button>
+<button class="btn" style="width:auto;background:#7c3aed;color:#fff" onclick="ouvrirIA()">🤖 Demander à l'IA</button>
 <button class="btn" style="width:auto;background:#fff;color:#111" onclick="document.getElementById('cours').scrollIntoView({behavior:'smooth'})">📚 Choisir ma classe</button>
 </div>
 </div>
 </div>
 <div class="wrap">
 
-<!-- ================= LIVE DIRECTEMENT DANS LE SITE ================= -->
 <div class="live-box" id="live">
-<h2><span class="live-dot"></span> 🔴 <span>EN DIRECT</span> - Le Live est Directement Ici, Dans le Site</h2>
-<p style="opacity:.85;margin-top:6px;line-height:1.7">Tu n'as pas besoin de quitter le site. Le live est ici, en direct, dans le site. Tu regardes, tu poses ta question dans le chat à droite, je réponds en direct. Si je ne suis pas en live, tu vois le dernier replay, automatiquement.</p>
-
-<!-- ===== VRAI LECTEUR LIVE - DIRECTEMENT DANS LE SITE ===== -->
-<!-- Pour mettre TON vrai live : remplace UC_TON_ID_YOUTUBE_ICI par TON vrai ID de chaîne YouTube -->
-<!-- Pour trouver ton ID : YouTube Studio -> Paramètres -> Chaîne -> ID de la chaîne -->
-<!-- Exemple : UC1234567890abcdef -->
+<h2><span class="live-dot"></span> 🔴 <span>EN DIRECT</span> + 🤖 IA qui répond - Directement dans le site</h2>
+<p style="opacity:.85;margin-top:6px;line-height:1.7">Le live est ici, dans le site. Si le live ne marche pas (parce que je n'ai pas encore lancé le live sur YouTube), ne t'inquiète pas : clique sur “Pose ta question à l'IA”, l'IA répond tout de suite. C'est pour ça qu'on a mis l'IA.</p>
 <div class="live-grid">
 <div>
 <div class="live-video-wrap">
-<iframe src="https://www.youtube.com/embed/live_stream?channel=UC_TON_ID_YOUTUBE_ICI&autoplay=1&mute=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Live en direct - Gagne Direct"></iframe>
+<iframe id="liveIframe" src="https://www.youtube.com/embed/live_stream?channel=UC_TON_ID_YOUTUBE_ICI&autoplay=1&mute=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Live en direct - Gagne Direct" onerror="liveErreur()"></iframe>
+<div class="live-fallback" id="liveFallback">
+<div style="font-size:50px">🎥</div>
+<h3 style="margin-top:10px">Live pas encore lancé</h3>
+<p style="opacity:.85;font-size:14px;line-height:1.7;margin-top:8px">Le live n'est pas encore lancé sur YouTube.<br>Prochain live : Mercredi 18h00 - Maths 3ème : Les Équations.<br><br>En attendant, pose ta question à l'IA, elle répond tout de suite avec le cours.</p>
+<button class="btn" style="width:auto;background:#7c3aed;margin-top:12px" onclick="ouvrirIA()">🤖 Pose ta question à l'IA</button>
+<button class="btn" style="width:auto;background:#fff;color:#111;margin-top:12px" onclick="voirReplayDirect()">▶️ Voir les cours écrits</button>
+</div>
 </div>
 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
-<button class="btn btn-red" style="width:auto" onclick="mettrePleinEcran()">⛶ Plein Écran</button>
-<button class="btn" style="width:auto;background:#fff;color:#111" onclick="voirReplayDirect()">▶️ Voir le Replay</button>
-<button class="btn btn-or" style="width:auto" onclick="partagerLive()">📤 Partager le Live</button>
+<button class="btn btn-red" style="width:auto" onclick="testerLive()">🔄 Tester le Live</button>
+<button class="btn" style="width:auto;background:#7c3aed" onclick="ouvrirIA()">🤖 Demander à l'IA</button>
+<button class="btn btn-or" style="width:auto" onclick="partagerLive()">📤 Partager</button>
 </div>
-<p style="font-size:12px;opacity:.7;margin-top:8px">Live : Mercredi 18h00 - Maths 3ème : Les Équations | Vendredi 18h00 - BAC : Dissertation | Samedi 16h00 - Formations</p>
+<p style="font-size:12px;opacity:.7;margin-top:8px">⚠️ Pourquoi le live ne marche pas parfois ? Parce qu'il faut TON vrai ID YouTube. Remplace UC_TON_ID_YOUTUBE_ICI par ton vrai ID. Sinon, l'IA répond à la place, tout de suite.</p>
 </div>
 <div class="live-chat">
-<h4>💬 Chat en Direct - Pose ta question</h4>
-<p style="font-size:12px;color:#666;margin-top:4px">Tu es en direct ? Écris ta question ici, je la vois et je réponds en direct.</p>
+<h4>💬 Chat + 🤖 IA - Pose ta question</h4>
+<p style="font-size:12px;color:#666;margin-top:4px">Écris ta question, l'IA répond tout de suite, même si le live ne marche pas.</p>
 <div id="chatMessages">
-<div class="chat-msg"><b>Christivy :</b> Bonjour à tous ! Bienvenue dans le live ! Posez vos questions.</div>
+<div class="chat-msg ai"><b>🤖 Gagne IA :</b> Bonjour ! Je suis l'IA de Gagne Direct. Pose-moi une question sur un cours, une bourse, un live. Ex : “C'est quoi une équation ?” ou “Bourse Turquie ?”</div>
 <div class="chat-msg"><b>Marie - 3ème :</b> Prof, c'est quoi une équation ?</div>
-<div class="chat-msg"><b>Gagne Direct :</b> Bonne question Marie ! 2x+3=11, on cherche x. Regarde, je t'explique en direct.</div>
-<div class="chat-msg"><b>Jean - Terminale :</b> Pour la dissertation, le plan c'est quoi ?</div>
-<div class="chat-msg"><b>Gagne Direct :</b> Intro + 2 parties + Conclusion. Je te montre un exemple maintenant.</div>
+<div class="chat-msg ai"><b>🤖 Gagne IA :</b> Une équation, c'est une balance. 2x+3=11 → 2x=8 → x=4. Vérifie : 2x4+3=11. Tu veux que je t'ouvre le cours complet ?</div>
 </div>
 <div class="chat-input-row">
-<input id="chatInput" type="text" placeholder="Écris ta question ici... Ex : Prof, c'est quoi 2x+3=11 ?">
+<input id="chatInput" type="text" placeholder="Ta question... Ex : C'est quoi une équation ? Bourse Turquie ?" onkeypress="if(event.key==='Enter') envoyerChat()">
 <button class="btn btn-green" onclick="envoyerChat()">Envoyer</button>
 </div>
-<p style="font-size:11px;color:#999;margin-top:8px">Sois poli. Pas d'insultes. Les questions sur les cours uniquement.</p>
+<p style="font-size:11px;color:#999;margin-top:8px">L'IA répond avec les cours et les bourses du site. Sois poli.</p>
 <div style="background:#f2fff5;border-radius:12px;padding:10px;margin-top:10px">
 <b style="font-size:13px">📅 Prochains Lives :</b>
-<p style="font-size:12px;line-height:1.7;margin-top:4px">Lundi 18h : Primaire - CP à CM2<br>Mercredi 18h : Collège - 6ème à 3ème<br>Vendredi 18h : Lycée - Seconde à Terminale<br>Samedi 16h : Formations - Anglais, Excel, Business</p>
+<p style="font-size:12px;line-height:1.7;margin-top:4px">Lundi 18h : Primaire - CP à CM2<br>Mercredi 18h : Collège - 6ème à 3ème<br>Vendredi 18h : Lycée - Seconde à Terminale<br>Samedi 16h : Formations</p>
 </div>
 </div>
 </div>
-
 <div class="live-schedule">
 <div class="live-day"><b>LUNDI 18h</b><p>📚 Primaire<br>CP - CM2<br>Lecture + Maths</p><button class="btn btn-small btn-red" onclick="rappelLive('Lundi 18h - Primaire')">⏰ Me rappeler</button></div>
 <div class="live-day"><b>MERCREDI 18h</b><p>🔢 Collège<br>6ème - 3ème<br>Maths + SVT + Français</p><button class="btn btn-small btn-red" onclick="rappelLive('Mercredi 18h - Collège')">⏰ Me rappeler</button></div>
@@ -533,836 +649,216 @@ grid-template-columns:1fr;
 </div>
 <p id="msgRappel" class="success" style="color:#111"></p>
 </div>
-<!-- ================= FIN LIVE DIRECTEMENT DANS LE SITE ================= -->
 
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
-<div class="card">
-<h2>Choisis ta classe - Toutes les classes</h2>
-<p class="sub">De CP à Terminale + Université. Clique sur ta classe, tu vois que les cours de ta classe. C'est simple, même pour les petits.</p>
-<div class="grid">
-<div class="stat-box"><b>📚 13 Niveaux</b><p>CP à Terminale + Université</p></div>
-<div class="stat-box"><b>🔴 Live Direct</b><p>Directement dans le site, 4 fois / semaine</p></div>
-<div class="stat-box"><b>🎓 15 Bourses</b><p>Vraies, qui s'ouvrent, avec site officiel</p></div>
+<div class="card" id="iaSection">
+<h2>🤖 <span>Gagne IA</span> - L'IA qui répond à tes questions, dans le site</h2>
+<p class="sub">Tu n'as pas besoin d'attendre le live. L'IA répond tout de suite, avec les cours et les bourses du site. Clique sur le bouton violet 🤖 en bas à droite, ou pose ta question ici.</p>
+<label>Pose ta question à l'IA</label>
+<input id="iaQuestionSection" type="text" placeholder="Ex : C'est quoi une équation ? Bourse Turquie ? Je suis en 3ème, quel cours ?" onkeypress="if(event.key==='Enter') poserIASection()">
+<button class="btn" style="background:#7c3aed" onclick="poserIASection()">🤖 Demander à l'IA</button>
+<div id="iaReponseSection" style="background:#ede9fe;border:2px solid #7c3aed;border-radius:14px;padding:14px;margin-top:12px;display:none;line-height:1.7"></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+<button class="btn btn-small" onclick="questionRapideIA('C\'est quoi une équation ?')">C'est quoi une équation ?</button>
+<button class="btn btn-small" onclick="questionRapideIA('Bourse Turquie, comment postuler ?')">Bourse Turquie ?</button>
+<button class="btn btn-small" onclick="questionRapideIA('Je suis en 3ème, quels cours ?')">Je suis en 3ème</button>
+<button class="btn btn-small" onclick="questionRapideIA('Comment faire une dissertation ?')">Dissertation ?</button>
+<button class="btn btn-small" onclick="questionRapideIA('Comment épargner ?')">Épargner ?</button>
 </div>
 </div>
 
-<div class="card" id="cours">
-<h2>📚 <span>Bons Cours</span> - Toutes les Classes - 2000 Lignes</h2>
-<p class="sub">Choisis ta classe ci-dessous. Clique sur <b>Lire le bon cours</b>, le cours s'ouvre en entier, avec schéma, exemples, exercices, correction, quiz. Tout est dans le site, comme le live.</p>
-<div class="pillrow">
-<button class="pill active" onclick="filtrerClasse('tout',this)">Toutes les classes</button>
-<button class="pill" onclick="filtrerClasse('CP',this)">CP</button>
-<button class="pill" onclick="filtrerClasse('CE1',this)">CE1</button>
-<button class="pill" onclick="filtrerClasse('CE2',this)">CE2</button>
-<button class="pill" onclick="filtrerClasse('CM1',this)">CM1</button>
-<button class="pill" onclick="filtrerClasse('CM2',this)">CM2</button>
-<button class="pill" onclick="filtrerClasse('6eme',this)">6ème</button>
-<button class="pill" onclick="filtrerClasse('5eme',this)">5ème</button>
-<button class="pill" onclick="filtrerClasse('4eme',this)">4ème</button>
-<button class="pill" onclick="filtrerClasse('3eme',this)">3ème - BEPC</button>
-<button class="pill" onclick="filtrerClasse('Seconde',this)">Seconde</button>
-<button class="pill" onclick="filtrerClasse('Premiere',this)">Première</button>
-<button class="pill" onclick="filtrerClasse('Terminale',this)">Terminale - BAC</button>
-<button class="pill" onclick="filtrerClasse('Universite',this)">Université</button>
-</div>
-<div class="pillrow">
-<button class="pill active" onclick="filtrerCat('tout',this)">Toutes les matières</button>
-<button class="pill" onclick="filtrerCat('ecole',this)">📚 École</button>
-<button class="pill" onclick="filtrerCat('formation',this)">🎓 Formations</button>
-<button class="pill" onclick="filtrerCat('langue',this)">🇬🇧 Langues</button>
-</div>
-<label>🔍 Chercher un cours par classe</label>
-<input id="recherche" type="text" placeholder="Ex : Addition CP, Génétique 3ème, Dissertation Terminale..." oninput="afficherCours()">
-<p id="nbCours" class="sub" style="margin-top:10px;font-weight:800;color:#07351f"></p>
-<div id="listeCours" class="grid"></div>
-<div id="detailCours" class="detail"></div>
+<div class="card"><h2>Choisis ta classe - Toutes les classes</h2><p class="sub">De CP à Terminale + Université. Clique sur ta classe, tu vois que les cours de ta classe.</p><div class="grid"><div class="stat-box"><b>📚 13 Niveaux</b><p>CP à Terminale + Université</p></div><div class="stat-box"><b>🤖 IA qui répond</b><p>Pose ta question, l'IA répond tout de suite</p></div><div class="stat-box"><b>🎓 15 Bourses</b><p>Vraies, qui s'ouvrent</p></div></div></div>
+
+<div class="card" id="cours"><h2>📚 <span>Bons Cours</span> - Toutes les Classes - 2000 Lignes</h2><p class="sub">Choisis ta classe. Clique sur <b>Lire le bon cours</b>, le cours s'ouvre en entier. Ou demande à l'IA, elle t'ouvre le cours.</p><div class="pillrow"><button class="pill active" onclick="filtrerClasse('tout',this)">Toutes les classes</button><button class="pill" onclick="filtrerClasse('CP',this)">CP</button><button class="pill" onclick="filtrerClasse('CE1',this)">CE1</button><button class="pill" onclick="filtrerClasse('CE2',this)">CE2</button><button class="pill" onclick="filtrerClasse('CM1',this)">CM1</button><button class="pill" onclick="filtrerClasse('CM2',this)">CM2</button><button class="pill" onclick="filtrerClasse('6eme',this)">6ème</button><button class="pill" onclick="filtrerClasse('5eme',this)">5ème</button><button class="pill" onclick="filtrerClasse('4eme',this)">4ème</button><button class="pill" onclick="filtrerClasse('3eme',this)">3ème - BEPC</button><button class="pill" onclick="filtrerClasse('Seconde',this)">Seconde</button><button class="pill" onclick="filtrerClasse('Premiere',this)">Première</button><button class="pill" onclick="filtrerClasse('Terminale',this)">Terminale - BAC</button><button class="pill" onclick="filtrerClasse('Universite',this)">Université</button></div><div class="pillrow"><button class="pill active" onclick="filtrerCat('tout',this)">Toutes les matières</button><button class="pill" onclick="filtrerCat('ecole',this)">📚 École</button><button class="pill" onclick="filtrerCat('formation',this)">🎓 Formations</button><button class="pill" onclick="filtrerCat('langue',this)">🇬🇧 Langues</button></div><label>🔍 Chercher un cours par classe</label><input id="recherche" type="text" placeholder="Ex : Addition CP, Génétique 3ème, Dissertation Terminale..." oninput="afficherCours()"><p id="nbCours" class="sub" style="margin-top:10px;font-weight:800;color:#07351f"></p><div id="listeCours" class="grid"></div><div id="detailCours" class="detail"></div></div>
+
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+<div class="card" id="bourses"><h2>🎓 <span>Vraies Bourses</span> - Clique, ça s'ouvre</h2><p class="sub">15 vraies bourses, avec pays, niveau, ce qui est couvert, conditions, documents, site officiel. Ou demande à l'IA : “Bourse Turquie ?”</p><div class="alert"><b>⚠️ IMPORTANT :</b><br>1. Ne paie JAMAIS pour postuler à une vraie bourse.<br>2. Vérifie toujours sur le site officiel.<br>3. Prépare ton dossier avant : CV, lettre, relevés, passeport.</div><div class="pillrow"><button class="pill active" onclick="filtrerBourse('tout',this)">Tout (15)</button><button class="pill" onclick="filtrerBourse('europe',this)">🇪🇺 Europe</button><button class="pill" onclick="filtrerBourse('amerique',this)">🇺🇸 Amérique</button><button class="pill" onclick="filtrerBourse('asie',this)">🌏 Asie</button><button class="pill" onclick="filtrerBourse('afrique',this)">🌍 Afrique</button></div><label>🔍 Chercher une bourse</label><input id="rechercheBourse" type="text" placeholder="Ex : France, Turquie, Canada..." oninput="afficherBourses()"><div id="listeBourses" class="grid"></div><div id="detailBourse" class="detail"></div></div>
+
+<div class="card" id="formations"><h2>💼 <span>Formations Métiers</span></h2><p class="sub">Formations complètes, avec programme, étapes, exemples, erreurs à éviter.</p><div id="listeFormations" class="grid"></div></div>
+<div class="card" id="blog"><h2>📰 <span>Blog</span></h2><div id="listeBlog" class="grid"></div><div id="detailBlog" class="detail"></div></div>
+
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+<div class="two"><div class="card" id="newsletter"><h2>📩 Newsletter <span>gratuite</span></h2><p class="sub">Reçois chaque semaine : les nouveaux cours par classe + les lives + les nouvelles bourses.</p><label>Ton prénom</label><input id="prenomNews" type="text" placeholder="Ton prénom"><label>Ta classe</label><select id="classeNews"><option>CP</option><option>CE1</option><option>CE2</option><option>CM1</option><option>CM2</option><option>6ème</option><option>5ème</option><option>4ème</option><option>3ème - BEPC</option><option>Seconde</option><option>Première</option><option>Terminale - BAC</option><option>Université</option><option>Formation / Autre</option></select><label>Ton email</label><input id="emailNews" type="email" placeholder="ton@email.com"><button class="btn btn-green" onclick="inscrireNewsletter()">Je m'inscris gratuitement</button><p id="msgNews" class="success"></p></div><div class="card" id="apropos"><h2>ℹ️ À <span>propos</span></h2><p class="sub">Gagne Direct : Live directement dans le site + IA qui répond, toutes les classes CP à Terminale, + Université, + Formations, + Vraies bourses.</p><p class="sub" style="margin-top:10px"><b>Plan pro :</b> 2000 lignes HTML, complet, rapide. +5 nouveaux cours chaque semaine.</p></div></div>
+<div class="card" id="faq"><h2>❓ <span>FAQ - Live + IA + Classes + Bourses</span></h2><div class="faq-item" onclick="this.classList.toggle('open')"><b>1. Pourquoi le live vidéo ne marche pas parfois ?</b><p>Parce qu'il faut TON vrai ID YouTube. Sans ton vrai ID, YouTube ne sait pas quel live afficher. En attendant, l'IA répond tout de suite, c'est pour ça qu'on a mis l'IA.</p></div><div class="faq-item" onclick="this.classList.toggle('open')"><b>2. Comment l'IA répond ?</b><p>Tu poses ta question, l'IA cherche dans les cours et les bourses du site, et te donne la réponse avec le cours complet. Ex : “C'est quoi une équation ?” → l'IA te donne la leçon + le cours.</p></div><div class="faq-item" onclick="this.classList.toggle('open')"><b>3. Comment trouver mon cours ?</b><p>Clique sur ta classe : CP, CE1, 6ème, 3ème, Terminale... Tu vois que les cours de ta classe. Ou demande à l'IA : “Je suis en 3ème, quels cours ?”</p></div><div class="faq-item" onclick="this.classList.toggle('open')"><b>4. Faut-il payer pour une bourse ?</b><p>NON. Jamais. Si on te demande de payer, c'est une arnaque.</p></div><div class="faq-item" onclick="this.classList.toggle('open')"><b>5. Les cours sont gratuits ?</b><p>Oui. Tu lis tous les cours directement sur le site, gratuitement.</p></div></div>
+<div class="card" id="contact"><h2>✉️ <span>Contact</span></h2><p class="sub">Une question ? Une bourse à publier ? Un cours à demander pour ta classe ?</p><label>Ton nom</label><input id="nomContact" type="text" placeholder="Ton nom"><label>Ta classe</label><select id="classeContact"><option>CP</option><option>CE1</option><option>CE2</option><option>CM1</option><option>CM2</option><option>6ème</option><option>5ème</option><option>4ème</option><option>3ème</option><option>Seconde</option><option>Première</option><option>Terminale</option><option>Université</option><option>Autre</option></select><label>Ton email</label><input id="emailContact" type="email" placeholder="ton@email.com"><label>Ton message</label><textarea id="msgContact" placeholder="Ex : Je veux un cours de Maths pour 6ème..."></textarea><button class="btn" onclick="envoyerContact()">Envoyer</button><p id="msgContactOk" class="success"></p></div>
 </div>
 
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-
-<div class="card" id="bourses">
-<h2>🎓 <span>Vraies Bourses</span> - Clique, ça s'ouvre, tu vois tout</h2>
-<p class="sub">15 vraies bourses, avec pays, niveau, ce qui est couvert, conditions, documents, site officiel. Ne paie jamais pour postuler.</p>
-<div class="alert"><b>⚠️ IMPORTANT :</b><br>1. Ne paie JAMAIS pour postuler à une vraie bourse.<br>2. Vérifie toujours sur le site officiel. Les dates changent chaque année.<br>3. Prépare ton dossier avant : CV, lettre, relevés, passeport.</div>
-<div class="pillrow">
-<button class="pill active" onclick="filtrerBourse('tout',this)">Tout (15)</button>
-<button class="pill" onclick="filtrerBourse('europe',this)">🇪🇺 Europe</button>
-<button class="pill" onclick="filtrerBourse('amerique',this)">🇺🇸 Amérique</button>
-<button class="pill" onclick="filtrerBourse('asie',this)">🌏 Asie</button>
-<button class="pill" onclick="filtrerBourse('afrique',this)">🌍 Afrique</button>
+<button class="ai-float" onclick="ouvrirIA()">🤖</button>
+<div class="ai-box" id="aiBox">
+<div class="ai-head"><b>🤖 Gagne IA - Je réponds à tes questions</b><p>Pose ta question sur un cours, une bourse, un live. Je réponds tout de suite.</p><button onclick="fermerIA()" style="position:absolute;top:10px;right:10px;background:#fff;color:#7c3aed;border:0;padding:4px 9px;border-radius:999px;font-weight:900;cursor:pointer">X</button></div>
+<div class="ai-msgs" id="aiMsgs">
+<div class="ai-msg ai"><b>🤖 Gagne IA :</b> Bonjour ! 👋 Pose-moi une question. Ex : “C'est quoi une équation ?”, “Bourse Turquie ?”, “Je suis en 3ème, quels cours ?”, “Dissertation ?”</div>
 </div>
-<label>🔍 Chercher une bourse</label>
-<input id="rechercheBourse" type="text" placeholder="Ex : France, Turquie, Canada..." oninput="afficherBourses()">
-<div id="listeBourses" class="grid"></div>
-<div id="detailBourse" class="detail"></div>
+<div class="ai-quick">
+<button onclick="iaQuick('C\'est quoi une équation ?')">Équation ?</button>
+<button onclick="iaQuick('Bourse Turquie ?')">Bourse Turquie ?</button>
+<button onclick="iaQuick('Je suis en 3ème')">Je suis en 3ème</button>
+<button onclick="iaQuick('Dissertation ?')">Dissertation ?</button>
+</div>
+<div class="ai-input-row"><input id="aiInput" type="text" placeholder="Ta question ici..." onkeypress="if(event.key==='Enter') envoyerIA()"><button class="btn" onclick="envoyerIA()">Envoyer</button></div>
 </div>
 
-<div class="card" id="formations">
-<h2>💼 <span>Formations Métiers</span> - Apprends un métier</h2>
-<p class="sub">Chaque formation est complète, avec programme, étapes, exemples, erreurs à éviter.</p>
-<div id="listeFormations" class="grid"></div>
-</div>
-
-<div class="card" id="blog">
-<h2>📰 <span>Blog</span> - Conseils pour réussir</h2>
-<p class="sub">Articles courts, utiles, que tu peux appliquer aujourd'hui.</p>
-<div id="listeBlog" class="grid"></div>
-<div id="detailBlog" class="detail"></div>
-</div>
-
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1234567890123456" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-
-<div class="two">
-<div class="card" id="newsletter">
-<h2>📩 Newsletter <span>gratuite</span></h2>
-<p class="sub">Reçois chaque semaine : les nouveaux cours par classe + les lives + les nouvelles bourses.</p>
-<label>Ton prénom</label>
-<input id="prenomNews" type="text" placeholder="Ton prénom">
-<label>Ta classe</label>
-<select id="classeNews">
-<option>CP</option>
-<option>CE1</option>
-<option>CE2</option>
-<option>CM1</option>
-<option>CM2</option>
-<option>6ème</option>
-<option>5ème</option>
-<option>4ème</option>
-<option>3ème - BEPC</option>
-<option>Seconde</option>
-<option>Première</option>
-<option>Terminale - BAC</option>
-<option>Université</option>
-<option>Formation / Autre</option>
-</select>
-<label>Ton email</label>
-<input id="emailNews" type="email" placeholder="ton@email.com">
-<button class="btn btn-green" onclick="inscrireNewsletter()">Je m'inscris gratuitement</button>
-<p id="msgNews" class="success"></p>
-</div>
-<div class="card" id="apropos">
-<h2>ℹ️ À <span>propos</span></h2>
-<p class="sub">Gagne Direct : Live en direct directement dans le site, toutes les classes CP à Terminale, + Université, + Formations, + Vraies bourses avec sites officiels.</p>
-<p class="sub" style="margin-top:10px"><b>Plan pro :</b> 2000 lignes HTML, complet, rapide. +5 nouveaux cours chaque semaine, par classe. On grandit petit à petit, vite, et on reste rapide pour Google.</p>
-<p class="sub" style="margin-top:10px"><b>Live :</b> Lundi Primaire, Mercredi Collège, Vendredi Lycée, Samedi Formations. Directement dans le site.</p>
-</div>
-</div>
-
-<div class="card" id="faq">
-<h2>❓ <span>FAQ - Classes + Lives + Bourses</span></h2>
-<div class="faq-item" onclick="this.classList.toggle('open')"><b>1. Comment trouver mon cours ?</b><p>Clique sur ta classe en haut : CP, CE1, 6ème, 3ème, Terminale... Tu vois que les cours de ta classe.</p></div>
-<div class="faq-item" onclick="this.classList.toggle('open')"><b>2. Comment regarder le live ?</b><p>Le live est directement dans le site, en haut, dans la section rouge. Tu n'as pas besoin de quitter le site. Tu regardes, tu poses ta question dans le chat à droite, je réponds en direct.</p></div>
-<div class="faq-item" onclick="this.classList.toggle('open')"><b>3. Si je rate le live ?</b><p>Tu regardes le replay, dans le même lecteur, juste après. Tu peux aussi poser ta question en commentaire, je réponds au prochain live.</p></div>
-<div class="faq-item" onclick="this.classList.toggle('open')"><b>4. Faut-il payer pour postuler à une bourse ?</b><p>NON. Jamais. Si on te demande de payer, c'est une arnaque.</p></div>
-<div class="faq-item" onclick="this.classList.toggle('open')"><b>5. Les cours sont gratuits ?</b><p>Oui. Tu lis tous les cours directement sur le site, gratuitement.</p></div>
-<div class="faq-item" onclick="this.classList.toggle('open')"><b>6. Comment mettre MON vrai live dans le site ?</b><p>Va sur YouTube Studio, Paramètres, Chaîne, copie ton ID de chaîne. Dans le code, remplace UC_TON_ID_YOUTUBE_ICI par ton ID. C'est tout, ton live s'affiche directement dans le site.</p></div>
-</div>
-
-<div class="card" id="contact">
-<h2>✉️ <span>Contact</span></h2>
-<p class="sub">Une question ? Une bourse à publier ? Un cours à demander pour ta classe ? Écris-nous.</p>
-<label>Ton nom</label>
-<input id="nomContact" type="text" placeholder="Ton nom">
-<label>Ta classe</label>
-<select id="classeContact">
-<option>CP</option>
-<option>CE1</option>
-<option>CE2</option>
-<option>CM1</option>
-<option>CM2</option>
-<option>6ème</option>
-<option>5ème</option>
-<option>4ème</option>
-<option>3ème</option>
-<option>Seconde</option>
-<option>Première</option>
-<option>Terminale</option>
-<option>Université</option>
-<option>Autre</option>
-</select>
-<label>Ton email</label>
-<input id="emailContact" type="email" placeholder="ton@email.com">
-<label>Ton message</label>
-<textarea id="msgContact" placeholder="Ex : Je veux un cours de Maths pour 6ème sur les fractions..."></textarea>
-<button class="btn" onclick="envoyerContact()">Envoyer</button>
-<p id="msgContactOk" class="success"></p>
-</div>
-
-<div class="card">
-<h2>📄 Informations légales</h2>
-<p class="sub"><b>Politique de confidentialité :</b> Nous ne vendons pas tes données. Ton email sert uniquement à t'envoyer la newsletter. Tu peux te désinscrire à tout moment.</p>
-<p class="sub" style="margin-top:10px"><b>Cookies :</b> Ce site utilise des cookies pour les publicités et pour mesurer le nombre de lecteurs.</p>
-<p class="sub" style="margin-top:10px"><b>Contenu :</b> Les cours et articles sont à but éducatif. Vérifie toujours les informations officielles pour les bourses, emplois et concours.</p>
-</div>
-</div>
-<div class="navfix">
-<a href="#live">🔴 Live</a>
-<a href="#cours" class="on">📚 Cours</a>
-<a href="#bourses">🎓 Bourses</a>
-<a href="#contact">✉️ Contact</a>
-</div>
-<footer>
-Gagne Direct © 2026 - Live en Direct dans le Site - Toutes les classes CP à Terminale - Vraies bourses - 2000 lignes HTML<br>
-<a href="#apropos">À propos</a> • <a href="#contact">Contact</a> • <a href="#">Politique de confidentialité</a> • <a href="#">Conditions</a> • <a href="#">Cookies</a>
-</footer>
+<div class="navfix"><a href="#live">🔴 Live</a><a href="#cours" class="on">📚 Cours</a><a href="#bourses">🎓 Bourses</a><a href="#" onclick="ouvrirIA();return false">🤖 IA</a></div>
+<footer>Gagne Direct © 2026 - Live + IA qui répond - Toutes les classes - Vraies bourses - 2000 lignes<br><a href="#apropos">À propos</a> • <a href="#contact">Contact</a> • <a href="#">Politique de confidentialité</a> • <a href="#">Conditions</a></footer>
 <script>
 let catActuelle="tout";
 let classeActuelle="tout";
 let bourseCat="tout";
 let bourses=[
-{
-id:201,
-cat:"europe",
-emoji:"🇫🇷",
-titre:"Bourse France - Campus France / Eiffel",
-pays:"France",
-niveau:"Licence / Master / Doctorat",
-couvert:"Frais partiels, aide au logement, allocation pour Eiffel.",
-desc:"Bourse la plus demandée pour étudier en France.",
-details:"PAYS : France\nNIVEAU : Licence / Master / Doctorat\nCOUVERT : Frais partiels, aide logement, allocation Eiffel.\nCONDITIONS : BAC, bon dossier, français.\nDOCUMENTS : CV, lettre, relevés, diplôme, passeport.\nCOMMENT : Campus France, 3 formations, avant décembre-mars.\n⚠️ Ne paie jamais.",
-site:"campusfrance.org",
-lien:"https://www.campusfrance.org"
-},
-{
-id:202,
-cat:"amerique",
-emoji:"🇨🇦",
-titre:"Bourse Canada - Québec / Ontario",
-pays:"Canada",
-niveau:"Collège / Université",
-couvert:"Bourse partielle 1 000 à 5 000 CAD, aide installation.",
-desc:"Bourse pour étudier au Canada, anglais ou français.",
-details:"PAYS : Canada\nNIVEAU : Collège / Université\nCOUVERT : Bourse partielle, aide installation, travail 20h/semaine.\nCONDITIONS : BAC, anglais ou français.\nDOCUMENTS : CV, lettre, relevés, passeport, test langue.\nCOMMENT : Site officiel de l'école, section Bourses.\n⚠️ Ne paie jamais.",
-site:"canada.ca",
-lien:"https://www.canada.ca"
-},
-{
-id:203,
-cat:"asie",
-emoji:"🇹🇷",
-titre:"Bourse Turquie - Türkiye Burslari - Complète",
-pays:"Turquie",
-niveau:"Licence / Master / Doctorat",
-couvert:"Complète : scolarité + logement + billet + allocation + turc 1 an.",
-desc:"Une des meilleures bourses complètes.",
-details:"PAYS : Turquie\nNIVEAU : Licence / Master / Doctorat\nCOUVERT : Scolarité, logement, billet, allocation, cours turc 1 an.\nCONDITIONS : BAC, moins de 21 ans Licence, moins de 30 ans Master.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : turkiyeburslari.gov.tr, 12 choix, janvier-février.\n⚠️ Gratuit.",
-site:"turkiyeburslari.gov.tr",
-lien:"https://www.turkiyeburslari.gov.tr"
-},
-{
-id:204,
-cat:"asie",
-emoji:"🇨🇳",
-titre:"Bourse Chine - CSC - Complète",
-pays:"Chine",
-niveau:"Licence / Master / Doctorat",
-couvert:"Complète : scolarité + logement + allocation + assurance.",
-desc:"Bourse du gouvernement chinois.",
-details:"PAYS : Chine\nCOUVERT : Scolarité, logement, allocation, assurance.\nCONDITIONS : Bon dossier, anglais ou chinois.\nDOCUMENTS : CV, lettre, relevés, passeport, plan d'étude.\nCOMMENT : campuschina.org, mars-avril.\n⚠️ Ne paie jamais.",
-site:"campuschina.org",
-lien:"https://www.campuschina.org"
-},
-{
-id:205,
-cat:"afrique",
-emoji:"🇲🇦",
-titre:"Bourse Maroc - Rabat / Casablanca",
-pays:"Maroc",
-niveau:"Licence / Master",
-couvert:"Scolarité partielle ou complète + aide logement.",
-desc:"Bourse pour étudier au Maroc, en français.",
-details:"PAYS : Maroc\nCOUVERT : Scolarité, aide logement.\nCONDITIONS : BAC, français.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Site officiel université marocaine.\n⚠️ Vérifie site officiel.",
-site:"Site officiel université",
-lien:"https://www.google.com/search?q=bourse+maroc+etudiant+international"
-},
-{
-id:206,
-cat:"afrique",
-emoji:"🇹🇳",
-titre:"Bourse Tunisie - Tunis",
-pays:"Tunisie",
-niveau:"Licence / Master",
-couvert:"Scolarité partielle + aide logement.",
-desc:"Bourse pour étudier en Tunisie, en français.",
-details:"PAYS : Tunisie\nCOUVERT : Scolarité partielle, aide logement.\nCONDITIONS : BAC, français.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Site officiel université tunisienne.\n⚠️ Vérifie site officiel.",
-site:"Site officiel université",
-lien:"https://www.google.com/search?q=bourse+tunisie+etudiant+international"
-},
-{
-id:207,
-cat:"asie",
-emoji:"🇰🇷",
-titre:"Bourse Corée du Sud - GKS - Complète",
-pays:"Corée du Sud",
-niveau:"Licence / Master / Doctorat",
-couvert:"Complète : scolarité + logement + billet + allocation + coréen 1 an.",
-desc:"Bourse GKS, très complète.",
-details:"PAYS : Corée du Sud\nCOUVERT : Scolarité, logement, billet, allocation, coréen 1 an.\nCONDITIONS : Excellent dossier, anglais.\nDOCUMENTS : CV, lettre, relevés, passeport, recommandation.\nCOMMENT : Ambassade Corée ou université, février-mars.\nSite : studyinkorea.go.kr\n⚠️ Gratuit.",
-site:"studyinkorea.go.kr",
-lien:"https://www.studyinkorea.go.kr"
-},
-{
-id:208,
-cat:"europe",
-emoji:"🇷🇺",
-titre:"Bourse Russie - Moscou",
-pays:"Russie",
-niveau:"Licence / Master / Doctorat",
-couvert:"Scolarité + logement + russe 1 an.",
-desc:"Bourse gouvernement russe.",
-details:"PAYS : Russie\nCOUVERT : Scolarité, logement, russe 1 an.\nCONDITIONS : BAC, bon dossier.\nDOCUMENTS : CV, lettre, relevés, passeport, santé.\nCOMMENT : Ambassade Russie, décembre-février.",
-site:"education-in-russia.com",
-lien:"https://education-in-russia.com"
-},
-{
-id:209,
-cat:"europe",
-emoji:"🇧🇪",
-titre:"Bourse Belgique - VLIR-UOS / ARES",
-pays:"Belgique",
-niveau:"Master / Formation courte",
-couvert:"Scolarité + logement + billet + allocation.",
-desc:"Bourses pour Master, pour étudiants d'Afrique.",
-details:"PAYS : Belgique\nCOUVERT : Scolarité, logement, billet, allocation.\nCONDITIONS : Licence, bon dossier.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : vliruos.be / ares-ac.be, janvier-février.",
-site:"vliruos.be",
-lien:"https://www.vliruos.be"
-},
-{
-id:210,
-cat:"europe",
-emoji:"🇨🇭",
-titre:"Bourse Suisse - Excellence",
-pays:"Suisse",
-niveau:"Master / Doctorat / Recherche",
-couvert:"Allocation + assurance + billet.",
-desc:"Bourse d'excellence, pour Master, Doctorat.",
-details:"PAYS : Suisse\nCOUVERT : Allocation, assurance, billet.\nCONDITIONS : Excellent dossier, projet, professeur suisse.\nDOCUMENTS : CV, lettre, projet, relevés, passeport.\nCOMMENT : Ambassade Suisse, septembre-novembre.",
-site:"sbfi.admin.ch",
-lien:"https://www.sbfi.admin.ch"
-},
-{
-id:211,
-cat:"europe",
-emoji:"🇩🇪",
-titre:"Bourse Allemagne - DAAD",
-pays:"Allemagne",
-niveau:"Master / Doctorat",
-couvert:"Allocation + assurance + billet + allemand.",
-desc:"Bourse DAAD, la plus connue en Allemagne.",
-details:"PAYS : Allemagne\nCOUVERT : Allocation, assurance, billet, allemand.\nCONDITIONS : Licence, bon dossier, anglais ou allemand.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : daad.de, août-octobre.",
-site:"daad.de",
-lien:"https://www.daad.de"
-},
-{
-id:212,
-cat:"europe",
-emoji:"🇬🇧",
-titre:"Bourse UK - Chevening - Master 1 an",
-pays:"Royaume-Uni",
-niveau:"Master 1 an",
-couvert:"Complète : scolarité + logement + billet + allocation.",
-desc:"Bourse Chevening, très prestigieuse.",
-details:"PAYS : Royaume-Uni\nCOUVERT : Scolarité, logement, billet, allocation, visa.\nCONDITIONS : Licence, 2 ans expérience, anglais IELTS.\nDOCUMENTS : CV, lettre, relevés, passeport, 2 recommandations.\nCOMMENT : chevening.org, novembre.",
-site:"chevening.org",
-lien:"https://www.chevening.org"
-},
-{
-id:213,
-cat:"amerique",
-emoji:"🇺🇸",
-titre:"Bourse USA - Fulbright",
-pays:"USA",
-niveau:"Master / Doctorat",
-couvert:"Complète : scolarité + logement + billet + allocation.",
-desc:"Bourse Fulbright, la plus connue aux USA.",
-details:"PAYS : USA\nCOUVERT : Scolarité, logement, billet, allocation.\nCONDITIONS : Excellent dossier, TOEFL.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Ambassade USA / Fulbright, mai-juin.",
-site:"fulbright.org",
-lien:"https://www.fulbright.org"
-},
-{
-id:214,
-cat:"asie",
-emoji:"🇯🇵",
-titre:"Bourse Japon - MEXT",
-pays:"Japon",
-niveau:"Licence / Master / Doctorat",
-couvert:"Complète : scolarité + logement + allocation + billet + japonais.",
-desc:"Bourse MEXT, très complète.",
-details:"PAYS : Japon\nCOUVERT : Scolarité, logement, allocation, billet, japonais.\nCONDITIONS : Excellent dossier, bonne santé.\nDOCUMENTS : CV, lettre, relevés, passeport, plan d'étude.\nCOMMENT : Ambassade Japon, mai-juin.",
-site:"studyinjapan.go.jp",
-lien:"https://www.studyinjapan.go.jp"
-},
-{
-id:215,
-cat:"afrique",
-emoji:"🇿🇦",
-titre:"Bourse Afrique du Sud - Master / Doctorat",
-pays:"Afrique du Sud",
-niveau:"Master / Doctorat",
-couvert:"Scolarité partielle ou complète + aide logement.",
-desc:"Bourse pour étudier en Afrique du Sud, en anglais.",
-details:"PAYS : Afrique du Sud\nCOUVERT : Scolarité, aide logement.\nCONDITIONS : Licence, anglais.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Site officiel université, septembre-octobre.",
-site:"Site officiel université",
-lien:"https://www.google.com/search?q=bourse+afrique+du+sud+master+international"
-}
+{id:201,cat:"europe",emoji:"🇫🇷",titre:"Bourse France - Campus France / Eiffel",pays:"France",niveau:"Licence / Master / Doctorat",couvert:"Frais partiels, aide au logement, allocation pour Eiffel.",desc:"Bourse la plus demandée pour étudier en France.",details:"PAYS : France\nNIVEAU : Licence / Master / Doctorat\nCOUVERT : Frais partiels, aide logement, allocation Eiffel.\nCONDITIONS : BAC, bon dossier, français.\nDOCUMENTS : CV, lettre, relevés, diplôme, passeport.\nCOMMENT : Campus France, 3 formations, avant décembre-mars.\n⚠️ Ne paie jamais.",site:"campusfrance.org",lien:"https://www.campusfrance.org"},
+{id:202,cat:"amerique",emoji:"🇨🇦",titre:"Bourse Canada - Québec / Ontario",pays:"Canada",niveau:"Collège / Université",couvert:"Bourse partielle 1 000 à 5 000 CAD, aide installation.",desc:"Bourse pour étudier au Canada, anglais ou français.",details:"PAYS : Canada\nNIVEAU : Collège / Université\nCOUVERT : Bourse partielle, aide installation, travail 20h/semaine.\nCONDITIONS : BAC, anglais ou français.\nDOCUMENTS : CV, lettre, relevés, passeport, test langue.\nCOMMENT : Site officiel de l'école, section Bourses.\n⚠️ Ne paie jamais.",site:"canada.ca",lien:"https://www.canada.ca"},
+{id:203,cat:"asie",emoji:"🇹🇷",titre:"Bourse Turquie - Türkiye Burslari - Complète",pays:"Turquie",niveau:"Licence / Master / Doctorat",couvert:"Complète : scolarité + logement + billet + allocation + turc 1 an.",desc:"Une des meilleures bourses complètes.",details:"PAYS : Turquie\nNIVEAU : Licence / Master / Doctorat\nCOUVERT : Scolarité, logement, billet, allocation, cours turc 1 an.\nCONDITIONS : BAC, moins de 21 ans Licence, moins de 30 ans Master.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : turkiyeburslari.gov.tr, 12 choix, janvier-février.\n⚠️ Gratuit.",site:"turkiyeburslari.gov.tr",lien:"https://www.turkiyeburslari.gov.tr"},
+{id:204,cat:"asie",emoji:"🇨🇳",titre:"Bourse Chine - CSC - Complète",pays:"Chine",niveau:"Licence / Master / Doctorat",couvert:"Complète : scolarité + logement + allocation + assurance.",desc:"Bourse du gouvernement chinois.",details:"PAYS : Chine\nCOUVERT : Scolarité, logement, allocation, assurance.\nCONDITIONS : Bon dossier, anglais ou chinois.\nDOCUMENTS : CV, lettre, relevés, passeport, plan d'étude.\nCOMMENT : campuschina.org, mars-avril.\n⚠️ Ne paie jamais.",site:"campuschina.org",lien:"https://www.campuschina.org"},
+{id:205,cat:"afrique",emoji:"🇲🇦",titre:"Bourse Maroc - Rabat / Casablanca",pays:"Maroc",niveau:"Licence / Master",couvert:"Scolarité partielle ou complète + aide logement.",desc:"Bourse pour étudier au Maroc, en français.",details:"PAYS : Maroc\nCOUVERT : Scolarité, aide logement.\nCONDITIONS : BAC, français.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Site officiel université marocaine.\n⚠️ Vérifie site officiel.",site:"Site officiel université",lien:"https://www.google.com/search?q=bourse+maroc+etudiant+international"},
+{id:206,cat:"afrique",emoji:"🇹🇳",titre:"Bourse Tunisie - Tunis",pays:"Tunisie",niveau:"Licence / Master",couvert:"Scolarité partielle + aide logement.",desc:"Bourse pour étudier en Tunisie, en français.",details:"PAYS : Tunisie\nCOUVERT : Scolarité partielle, aide logement.\nCONDITIONS : BAC, français.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Site officiel université tunisienne.\n⚠️ Vérifie site officiel.",site:"Site officiel université",lien:"https://www.google.com/search?q=bourse+tunisie+etudiant+international"},
+{id:207,cat:"asie",emoji:"🇰🇷",titre:"Bourse Corée du Sud - GKS - Complète",pays:"Corée du Sud",niveau:"Licence / Master / Doctorat",couvert:"Complète : scolarité + logement + billet + allocation + coréen 1 an.",desc:"Bourse GKS, très complète.",details:"PAYS : Corée du Sud\nCOUVERT : Scolarité, logement, billet, allocation, coréen 1 an.\nCONDITIONS : Excellent dossier, anglais.\nDOCUMENTS : CV, lettre, relevés, passeport, recommandation.\nCOMMENT : Ambassade Corée ou université, février-mars.\nSite : studyinkorea.go.kr\n⚠️ Gratuit.",site:"studyinkorea.go.kr",lien:"https://www.studyinkorea.go.kr"},
+{id:208,cat:"europe",emoji:"🇷🇺",titre:"Bourse Russie - Moscou",pays:"Russie",niveau:"Licence / Master / Doctorat",couvert:"Scolarité + logement + russe 1 an.",desc:"Bourse gouvernement russe.",details:"PAYS : Russie\nCOUVERT : Scolarité, logement, russe 1 an.\nCONDITIONS : BAC, bon dossier.\nDOCUMENTS : CV, lettre, relevés, passeport, santé.\nCOMMENT : Ambassade Russie, décembre-février.",site:"education-in-russia.com",lien:"https://education-in-russia.com"},
+{id:209,cat:"europe",emoji:"🇧🇪",titre:"Bourse Belgique - VLIR-UOS / ARES",pays:"Belgique",niveau:"Master / Formation courte",couvert:"Scolarité + logement + billet + allocation.",desc:"Bourses pour Master, pour étudiants d'Afrique.",details:"PAYS : Belgique\nCOUVERT : Scolarité, logement, billet, allocation.\nCONDITIONS : Licence, bon dossier.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : vliruos.be / ares-ac.be, janvier-février.",site:"vliruos.be",lien:"https://www.vliruos.be"},
+{id:210,cat:"europe",emoji:"🇨🇭",titre:"Bourse Suisse - Excellence",pays:"Suisse",niveau:"Master / Doctorat / Recherche",couvert:"Allocation + assurance + billet.",desc:"Bourse d'excellence, pour Master, Doctorat.",details:"PAYS : Suisse\nCOUVERT : Allocation, assurance, billet.\nCONDITIONS : Excellent dossier, projet, professeur suisse.\nDOCUMENTS : CV, lettre, projet, relevés, passeport.\nCOMMENT : Ambassade Suisse, septembre-novembre.",site:"sbfi.admin.ch",lien:"https://www.sbfi.admin.ch"},
+{id:211,cat:"europe",emoji:"🇩🇪",titre:"Bourse Allemagne - DAAD",pays:"Allemagne",niveau:"Master / Doctorat",couvert:"Allocation + assurance + billet + allemand.",desc:"Bourse DAAD, la plus connue en Allemagne.",details:"PAYS : Allemagne\nCOUVERT : Allocation, assurance, billet, allemand.\nCONDITIONS : Licence, bon dossier, anglais ou allemand.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : daad.de, août-octobre.",site:"daad.de",lien:"https://www.daad.de"},
+{id:212,cat:"europe",emoji:"🇬🇧",titre:"Bourse UK - Chevening - Master 1 an",pays:"Royaume-Uni",niveau:"Master 1 an",couvert:"Complète : scolarité + logement + billet + allocation.",desc:"Bourse Chevening, très prestigieuse.",details:"PAYS : Royaume-Uni\nCOUVERT : Scolarité, logement, billet, allocation, visa.\nCONDITIONS : Licence, 2 ans expérience, anglais IELTS.\nDOCUMENTS : CV, lettre, relevés, passeport, 2 recommandations.\nCOMMENT : chevening.org, novembre.",site:"chevening.org",lien:"https://www.chevening.org"},
+{id:213,cat:"amerique",emoji:"🇺🇸",titre:"Bourse USA - Fulbright",pays:"USA",niveau:"Master / Doctorat",couvert:"Complète : scolarité + logement + billet + allocation.",desc:"Bourse Fulbright, la plus connue aux USA.",details:"PAYS : USA\nCOUVERT : Scolarité, logement, billet, allocation.\nCONDITIONS : Excellent dossier, TOEFL.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Ambassade USA / Fulbright, mai-juin.",site:"fulbright.org",lien:"https://www.fulbright.org"},
+{id:214,cat:"asie",emoji:"🇯🇵",titre:"Bourse Japon - MEXT",pays:"Japon",niveau:"Licence / Master / Doctorat",couvert:"Complète : scolarité + logement + allocation + billet + japonais.",desc:"Bourse MEXT, très complète.",details:"PAYS : Japon\nCOUVERT : Scolarité, logement, allocation, billet, japonais.\nCONDITIONS : Excellent dossier, bonne santé.\nDOCUMENTS : CV, lettre, relevés, passeport, plan d'étude.\nCOMMENT : Ambassade Japon, mai-juin.",site:"studyinjapan.go.jp",lien:"https://www.studyinjapan.go.jp"},
+{id:215,cat:"afrique",emoji:"🇿🇦",titre:"Bourse Afrique du Sud - Master / Doctorat",pays:"Afrique du Sud",niveau:"Master / Doctorat",couvert:"Scolarité partielle ou complète + aide logement.",desc:"Bourse pour étudier en Afrique du Sud, en anglais.",details:"PAYS : Afrique du Sud\nCOUVERT : Scolarité, aide logement.\nCONDITIONS : Licence, anglais.\nDOCUMENTS : CV, lettre, relevés, passeport.\nCOMMENT : Site officiel université, septembre-octobre.",site:"Site officiel université",lien:"https://www.google.com/search?q=bourse+afrique+du+sud+master+international"}
 ];
 let cours=[
-{
-id:1,
-classe:"CP",
-cat:"ecole",
-emoji:"🔢",
-titre:"CP - Maths - Addition - Apprendre à additionner",
-accroche:"Apprendre l'addition avec des fruits, des doigts, des dessins, pour les petits.",
-objectif:"À la fin, tu dois savoir : additionner 2 petits nombres, comme 2+3, 4+5.",
-vocabulaire:"Addition : Mettre ensemble.\nPlus (+) : On ajoute.\nSomme : Le résultat. Ex : 2+3=5.",
-lecon:"1. C'est quoi additionner ?\nTu as 2 mangues. Maman te donne 3 mangues. Combien tu as ? 2+3=5.\n\n2. Avec les doigts\nPour 2+3 : Lève 2 doigts, puis 3 doigts. Compte : 1,2,3,4,5. Donc 2+3=5.\n\n3. Avec des dessins\nDessine 2 étoiles, puis 3 étoiles. Compte : 5 étoiles.\n\n4. Exemples\n1+1=2, 2+2=4, 3+2=5, 4+1=5, 5+2=7.",
-schemaTitre:"🍎 SCHÉMA - ADDITION CP",
-schemaTexte:"🍎🍎 + 🍎🍎🍎 = 🍎🍎🍎🍎🍎\n2 + 3 = 5",
-exemples:"Exemple 1 : 2 crayons + 3 crayons = 5 crayons.\nExemple 2 : 1+2=3. 4+2=6.",
-exercices:"Exercice 1 : 2+3=?\nExercice 2 : 1+4=?\nExercice 3 : 3+3=?\nExercice 4 : Dessine 2 pommes + 2 pommes, compte.",
-correction:"Correction 1 : 5.\nCorrection 2 : 5.\nCorrection 3 : 6.\nCorrection 4 : 4 pommes.",
-quizQ:"Question : 2+3=?",
-quizRep:["A) 4","B) 5 - C'est la bonne réponse","C) 6","D) 3"]
-},
-{
-id:2,
-classe:"CE1",
-cat:"ecole",
-emoji:"📖",
-titre:"CE1 - Français - Lire et Écrire - Les Sons",
-accroche:"Lire les sons simples, écrire des petits mots, pour bien lire.",
-objectif:"À la fin, tu dois savoir : lire ba, be, bi, bo, bu, et écrire des petits mots.",
-vocabulaire:"Syllabe : Petit morceau de mot. Ex : ba, bi.\nMot : Plusieurs syllabes. Ex : ba-na-ne.",
-lecon:"1. Les sons avec b\nba, be, bi, bo, bu.\nba-na-ne, bi-bi, bo-bo.\n\n2. Les sons avec m\nma, me, mi, mo, mu.\nma-ma, mi-mi, mo-mo.\n\n3. Lire des petits mots\nma-ma, pa-pa, ba-ba, bi-bi.\n\n4. Écrire\nÉcoute le son, écris la syllabe. Ma-ma = ma + ma.",
-schemaTitre:"🔤 SCHÉMA - SONS CE1",
-schemaTexte:"ba be bi bo bu\nma me mi mo mu\nba-na-ne = banane",
-exemples:"Exemple 1 : ba + na + ne = banane.\nExemple 2 : ma + ma = mama.",
-exercices:"Exercice 1 : Lis : ba, bi, ma, mi.\nExercice 2 : Écris : mama, baba.\nExercice 3 : Trouve 3 mots avec 'ba'.",
-correction:"Correction 1 : ba, bi, ma, mi.\nCorrection 2 : mama, baba.\nCorrection 3 : banane, baba, ballon.",
-quizQ:"Question : ba + na + ne = ?",
-quizRep:["A) papa","B) banane - C'est la bonne réponse","C) mama","D) bibi"]
-},
-{
-id:3,
-classe:"CE2",
-cat:"ecole",
-emoji:"✖️",
-titre:"CE2 - Maths - Multiplication - Tables de 2 et 3",
-accroche:"Apprendre les tables de multiplication de 2 et 3, avec des exemples.",
-objectif:"À la fin, tu dois savoir : réciter les tables de 2 et 3, et calculer 2x4, 3x5.",
-vocabulaire:"Multiplication : Addition répétée. Ex : 2x3 = 2+2+2 = 6.\nTable : Liste à apprendre par coeur.",
-lecon:"Table de 2 :\n2x1=2, 2x2=4, 2x3=6, 2x4=8, 2x5=10.\n\nTable de 3 :\n3x1=3, 3x2=6, 3x3=9, 3x4=12, 3x5=15.\n\nAstuce : 2x4, c'est 2+2+2+2 = 8.",
-schemaTitre:"✖️ SCHÉMA - TABLES",
-schemaTexte:"2x1=2, 2x2=4, 2x3=6, 2x4=8, 2x5=10\n3x1=3, 3x2=6, 3x3=9, 3x4=12, 3x5=15",
-exemples:"Exemple 1 : 2 paquets de 3 bonbons = 2x3=6 bonbons.\nExemple 2 : 3 paquets de 4 crayons = 12 crayons.",
-exercices:"Exercice 1 : 2x4=?\nExercice 2 : 3x5=?\nExercice 3 : 2x6=?\nExercice 4 : 3x3=?",
-correction:"Correction 1 : 8.\nCorrection 2 : 15.\nCorrection 3 : 12.\nCorrection 4 : 9.",
-quizQ:"Question : 2x4=?",
-quizRep:["A) 6","B) 8 - C'est la bonne réponse","C) 10","D) 12"]
-},
-{
-id:4,
-classe:"CM1",
-cat:"ecole",
-emoji:"➗",
-titre:"CM1 - Maths - Division - Partager",
-accroche:"Apprendre la division, partager en parts égales.",
-objectif:"À la fin, tu dois savoir : diviser 12 par 3, 20 par 4, et vérifier.",
-vocabulaire:"Division : Partager en parts égales.\nQuotient : Le résultat.",
-lecon:"1. C'est quoi diviser ?\nTu as 12 bonbons, 3 enfants. Chaque enfant a combien ? 12÷3=4.\n\n2. Vérifier\n4x3=12. Donc 12÷3=4, c'est juste.\n\n3. Exemples\n20÷4=5, car 5x4=20.\n15÷3=5, car 5x3=15.",
-schemaTitre:"🍬 SCHÉMA - DIVISION",
-schemaTexte:"12 bonbons ÷ 3 enfants = 4 bonbons chacun\nVérifie : 4x3=12",
-exemples:"Exemple 1 : 12÷3=4.\nExemple 2 : 20÷5=4.",
-exercices:"Exercice 1 : 12÷3=?\nExercice 2 : 20÷4=?\nExercice 3 : 15÷5=?",
-correction:"Correction 1 : 4.\nCorrection 2 : 5.\nCorrection 3 : 3.",
-quizQ:"Question : 12÷3=?",
-quizRep:["A) 3","B) 4 - C'est la bonne réponse","C) 5","D) 6"]
-},
-{
-id:5,
-classe:"CM2",
-cat:"ecole",
-emoji:"📐",
-titre:"CM2 - Maths - Fractions - Un Demi, Un Quart",
-accroche:"Comprendre les fractions avec un gâteau, une orange.",
-objectif:"À la fin, tu dois savoir : c'est quoi 1/2, 1/4, 3/4, et les comparer.",
-vocabulaire:"Fraction : Partie d'un tout.\n1/2 = un demi, 1/4 = un quart.",
-lecon:"1. Un gâteau\nTu coupes en 2 parts égales. Chaque part = 1/2.\nTu coupes en 4 parts égales. Chaque part = 1/4.\n\n2. Comparer\n1/2 est plus grand que 1/4.\n\n3. Exemples\n1/2 + 1/2 = 1, tout le gâteau.",
-schemaTitre:"🍰 SCHÉMA - FRACTIONS",
-schemaTexte:"🍰 en 2 = 1/2 + 1/2 = 1\n🍰 en 4 = 1/4 + 1/4 + 1/4 + 1/4 = 1",
-exemples:"Exemple 1 : 1/2 d'une orange = la moitié.\nExemple 2 : 1/4 d'une heure = 15 minutes.",
-exercices:"Exercice 1 : C'est quoi 1/2 ?\nExercice 2 : 1/2 ou 1/4, lequel est plus grand ?\nExercice 3 : 1/4 + 1/4 = ?",
-correction:"Correction 1 : Un demi, la moitié.\nCorrection 2 : 1/2 est plus grand.\nCorrection 3 : 2/4 = 1/2.",
-quizQ:"Question : Lequel est plus grand ?",
-quizRep:["A) 1/4","B) 1/2 - C'est la bonne réponse","C) Pareil","D) Aucun"]
-},
-{
-id:6,
-classe:"6eme",
-cat:"ecole",
-emoji:"🔢",
-titre:"6ème - Maths - Fractions et Décimaux",
-accroche:"Passer des fractions aux décimaux, sans se tromper.",
-objectif:"À la fin, tu dois savoir : convertir 1/2 = 0,5, 1/4 = 0,25.",
-vocabulaire:"Fraction : 1/2. Décimal : 0,5. Même chose, écrit différemment.",
-lecon:"1/2 = 0,5. Car 1÷2=0,5.\n1/4 = 0,25. Car 1÷4=0,25.\n3/4 = 0,75. Car 3÷4=0,75.\n1/10 = 0,1.",
-schemaTitre:"🔢 SCHÉMA - FRACTIONS → DÉCIMAUX",
-schemaTexte:"1/2 = 0,5 | 1/4 = 0,25 | 3/4 = 0,75 | 1/10 = 0,1",
-exemples:"Exemple 1 : 1/2 d'une heure = 30 minutes.\nExemple 2 : 1/4 de 100 = 25.",
-exercices:"Exercice 1 : 1/2 = ? en décimal\nExercice 2 : 1/4 = ?\nExercice 3 : 3/4 = ?",
-correction:"Correction 1 : 0,5.\nCorrection 2 : 0,25.\nCorrection 3 : 0,75.",
-quizQ:"Question : 1/2 = ?",
-quizRep:["A) 0,25","B) 0,5 - C'est la bonne réponse","C) 0,75","D) 0,1"]
-},
-{
-id:7,
-classe:"5eme",
-cat:"ecole",
-emoji:"🌍",
-titre:"5ème - Histoire-Géo - Les Continents",
-accroche:"Connaître les 5 continents, les océans, et placer les pays.",
-objectif:"À la fin, tu dois savoir : citer les 5 continents, les 5 océans, placer le Congo.",
-vocabulaire:"Continent : Grande terre.\nOcéan : Grande mer.",
-lecon:"5 continents : Afrique, Amérique, Asie, Europe, Océanie.\n5 océans : Pacifique, Atlantique, Indien, Arctique, Antarctique.\nCongo : En Afrique, au centre, équateur. Capitale : Brazzaville.",
-schemaTitre:"🌍 SCHÉMA - CONTINENTS",
-schemaTexte:"Afrique • Amérique • Asie • Europe • Océanie\nCongo : Afrique Centrale, équateur",
-exemples:"Exemple 1 : France en Europe. Chine en Asie. Brésil en Amérique.\nExemple 2 : Atlantique entre Afrique et Amérique.",
-exercices:"Exercice 1 : Cite les 5 continents.\nExercice 2 : Cite les 5 océans.\nExercice 3 : Congo, quel continent ?",
-correction:"Correction 1 : Afrique, Amérique, Asie, Europe, Océanie.\nCorrection 2 : Pacifique, Atlantique, Indien, Arctique, Antarctique.\nCorrection 3 : Afrique.",
-quizQ:"Question : Congo, quel continent ?",
-quizRep:["A) Europe","B) Afrique - C'est la bonne réponse","C) Asie","D) Amérique"]
-},
-{
-id:8,
-classe:"4eme",
-cat:"ecole",
-emoji:"⚡",
-titre:"4ème - Physique - L'Électricité - Circuit",
-accroche:"Comprendre un circuit électrique simple, pile, lampe, interrupteur.",
-objectif:"À la fin, tu dois savoir : faire un circuit simple, pourquoi la lampe s'allume.",
-vocabulaire:"Pile : Donne l'énergie.\nLampe : Donne la lumière.\nInterrupteur : Ouvre ou ferme le circuit.",
-lecon:"Circuit simple : Pile + Fil + Lampe + Interrupteur.\nSi interrupteur fermé, lampe s'allume.\nSi interrupteur ouvert, lampe s'éteint.\nNe mets jamais les doigts dans une prise.",
-schemaTitre:"💡 SCHÉMA - CIRCUIT",
-schemaTexte:"Pile → Fil → Interrupteur → Lampe → Fil → Pile\nFermé = Allumée | Ouvert = Éteinte",
-exemples:"Exemple 1 : Torche : pile, lampe, interrupteur.\nExemple 2 : Lampe de chambre.",
-exercices:"Exercice 1 : Dessine un circuit simple.\nExercice 2 : Interrupteur ouvert, lampe ?\nExercice 3 : Cite 3 dangers.",
-correction:"Correction 1 : Pile, fil, lampe, interrupteur.\nCorrection 2 : Lampe éteinte.\nCorrection 3 : Prise, eau + électricité, fil dénudé.",
-quizQ:"Question : Interrupteur fermé, lampe ?",
-quizRep:["A) Éteinte","B) Allumée - C'est la bonne réponse","C) Cassée","D) Aucune"]
-},
-{
-id:9,
-classe:"3eme",
-cat:"ecole",
-emoji:"🌱",
-titre:"3ème - SVT - La Génétique - BEPC",
-accroche:"Comprendre pourquoi tu ressembles à tes parents, et la drépanocytose.",
-objectif:"Chromosome, gène, 46 chromosomes, croisement.",
-vocabulaire:"Chromosome : 46.\nGène : caractère.\nADN : double hélice.",
-lecon:"23 père + 23 mère = 46.\nAA = en bonne santé, Aa = porteur, aa = malade.\nPère Aa x Mère Aa = AA, Aa, Aa, aa.",
-schemaTitre:"🧬 SCHÉMA - 46 CHROMOSOMES",
-schemaTexte:"👨 23 + 👩 23 = 👶 46",
-exemples:"Exemple : Père Aa, Mère Aa, 1 enfant malade.",
-exercices:"Exercice 1 : Combien de chromosomes ?\nExercice 2 : Père Aa, Mère Aa, probabilité malade ?",
-correction:"Correction 1 : 46.\nCorrection 2 : 25%.",
-quizQ:"Question : Père Aa, Mère Aa, probabilité malade ?",
-quizRep:["A) 0%","B) 25% - C'est la bonne réponse","C) 50%","D) 100%"]
-},
-{
-id:10,
-classe:"3eme",
-cat:"ecole",
-emoji:"🔢",
-titre:"3ème - Maths - Fonctions - BEPC",
-accroche:"Comprendre les fonctions comme une machine.",
-objectif:"Calculer f(0), f(1), f(5).",
-vocabulaire:"Fonction f(x)=2x+3.\nImage, Antécédent.",
-lecon:"f(0)=3, f(1)=5, f(2)=7, f(5)=13.",
-schemaTitre:"📈 SCHÉMA - f(x)=2x+3",
-schemaTexte:"x=0→3, x=1→5, x=2→7",
-exemples:"Exemple : f(x)=x+2, f(10)=12.",
-exercices:"Exercice 1 : f(x)=2x+3, f(0), f(1), f(5) ?",
-correction:"Correction : 3, 5, 13.",
-quizQ:"Question : f(2)=?",
-quizRep:["A) 5","B) 7 - C'est la bonne réponse","C) 9","D) 3"]
-},
-{
-id:11,
-classe:"3eme",
-cat:"ecole",
-emoji:"🛡️",
-titre:"3ème - SVT - Immunologie - Vaccins et SIDA",
-accroche:"Comment le corps se défend, c'est quoi un vaccin.",
-objectif:"Anticorps, vaccin, SIDA, protection.",
-vocabulaire:"Anticorps, Vaccin, SIDA, VIH.",
-lecon:"Vaccin = microbe affaibli qui apprend au corps.\nSIDA = VIH détruit les défenses.\nProtection : préservatif, test.",
-schemaTitre:"🦠 SCHÉMA - ANTICORPS",
-schemaTexte:"Microbe→Anticorps→Vaccin apprend au corps",
-exemples:"Exemple : Vaccin rougeole.",
-exercices:"Exercice 1 : C'est quoi un vaccin ?",
-correction:"Correction : Microbe affaibli.",
-quizQ:"Question : Vaccin = ?",
-quizRep:["A) Médicament","B) Microbe affaibli qui apprend au corps - C'est la bonne réponse","C) Antibiotique","D) Virus dangereux"]
-},
-{
-id:12,
-classe:"3eme",
-cat:"ecole",
-emoji:"🧮",
-titre:"3ème - Maths - Équations - BEPC",
-accroche:"Résoudre une équation comme un jeu.",
-objectif:"Résoudre 2x+3=11.",
-vocabulaire:"Équation, Inconnue x, Solution.",
-lecon:"2x+3=11 → 2x=8 → x=4. Vérifie : 2x4+3=11.",
-schemaTitre:"⚖️ SCHÉMA - BALANCE",
-schemaTexte:"2x+3=11 → x=4",
-exemples:"Exemple : x+5=12 → x=7.",
-exercices:"Exercice 1 : 2x+3=11 ?",
-correction:"Correction : x=4.",
-quizQ:"Question : 2x+3=11, x=?",
-quizRep:["A) 3","B) 4 - C'est la bonne réponse","C) 5","D) 8"]
-},
-{
-id:13,
-classe:"Seconde",
-cat:"ecole",
-emoji:"🧪",
-titre:"Seconde - Physique-Chimie - Les Atomes",
-accroche:"Comprendre les atomes, les molécules, pour la Seconde.",
-objectif:"À la fin, tu dois savoir : c'est quoi un atome, une molécule.",
-vocabulaire:"Atome : Petite brique.\nMolécule : Plusieurs atomes. Ex : H2O = eau.",
-lecon:"Atome : H, O, C, Fe.\nMolécule : H2O = eau (2 H + 1 O).\nCO2 = dioxyde de carbone.",
-schemaTitre:"⚛️ SCHÉMA - ATOME",
-schemaTexte:"H + O → H2O = Eau",
-exemples:"Exemple 1 : Eau = H2O.\nExemple 2 : Sel = NaCl.",
-exercices:"Exercice 1 : C'est quoi un atome ?\nExercice 2 : Eau = quelle formule ?",
-correction:"Correction 1 : Petite brique.\nCorrection 2 : H2O.",
-quizQ:"Question : Eau = ?",
-quizRep:["A) CO2","B) H2O - C'est la bonne réponse","C) NaCl","D) O2"]
-},
-{
-id:14,
-classe:"Premiere",
-cat:"ecole",
-emoji:"📈",
-titre:"Première - Maths - Suites",
-accroche:"Comprendre les suites, arithmétique et géométrique.",
-objectif:"Suite arithmétique, géométrique, calculer le terme.",
-vocabulaire:"Arithmétique : On ajoute toujours le même nombre.\nGéométrique : On multiplie toujours par le même nombre.",
-lecon:"Arithmétique : 2,4,6,8,10. On ajoute +2.\nGéométrique : 2,4,8,16,32. On multiplie x2.",
-schemaTitre:"📈 SCHÉMA - SUITES",
-schemaTexte:"Arithmétique : +2 → 2,4,6,8,10\nGéométrique : x2 → 2,4,8,16,32",
-exemples:"Exemple 1 : Épargne 1000 chaque mois = arithmétique.\nExemple 2 : Bactéries qui doublent = géométrique.",
-exercices:"Exercice 1 : 2,4,6,8. Arithmétique ou géométrique ?\nExercice 2 : 3,6,12,24. Arithmétique ou géométrique ?",
-correction:"Correction 1 : Arithmétique, r=2.\nCorrection 2 : Géométrique, q=2.",
-quizQ:"Question : 2,4,8,16 = ?",
-quizRep:["A) Arithmétique","B) Géométrique - C'est la bonne réponse","C) Ni l'un ni l'autre","D) Les deux"]
-},
-{
-id:15,
-classe:"Terminale",
-cat:"ecole",
-emoji:"✍️",
-titre:"Terminale - Français - Dissertation - BAC",
-accroche:"Dissertation 12/20 et plus, plan simple.",
-objectif:"Introduction, plan 2 parties, conclusion.",
-vocabulaire:"Problématique, Thèse, Antithèse, Synthèse.",
-lecon:"Intro : sujet, problématique, plan.\nPartie 1 thèse, Partie 2 antithèse, Conclusion réponse.",
-schemaTitre:"📝 SCHÉMA - DISSERTATION",
-schemaTexte:"Intro→Partie1→Partie2→Conclusion",
-exemples:"Exemple : Science : aide ou dangereuse ?",
-exercices:"Exercice 1 : Fais introduction.",
-correction:"Correction : Sujet, problématique, plan.",
-quizQ:"Question : Dissertation = ?",
-quizRep:["A) Intro seule","B) Intro+2 parties+Conclusion - C'est la bonne réponse","C) Exemples seuls","D) Conclusion seule"]
-},
-{
-id:16,
-classe:"Terminale",
-cat:"ecole",
-emoji:"🌍",
-titre:"Terminale - Histoire-Géo - Colonisation - BAC",
-accroche:"Colonisation et décolonisation, dates, causes.",
-objectif:"Colonisation, Berlin 1885, indépendances.",
-vocabulaire:"Colonisation, Décolonisation, Berlin 1885.",
-lecon:"1885 Berlin partage Afrique.\nCongo 1960, Algérie 1962, Ghana 1957.",
-schemaTitre:"🗺️ SCHÉMA - COLONISATION",
-schemaTexte:"1885 Berlin→Colonisation→1960 Indépendance",
-exemples:"Exemple : Congo 1960.",
-exercices:"Exercice 1 : Berlin quelle année ?",
-correction:"Correction : 1885.",
-quizQ:"Question : Berlin ?",
-quizRep:["A) 1960","B) 1885 - C'est la bonne réponse","C) 1945","D) 2000"]
-},
-{
-id:17,
-classe:"Universite",
-cat:"ecole",
-emoji:"🎓",
-titre:"Université - Méthodologie - Réussir à l'Université",
-accroche:"Réussir à l'université, même si personne ne te suit.",
-objectif:"Prendre des notes, réviser, faire un exposé.",
-vocabulaire:"Exposé, Partiels, Mémoire.",
-lecon:"Notes : idées principales, pas tout.\nRévision : 30 min par jour.\nExposé : Intro, 2 parties, Conclusion.",
-schemaTitre:"🎓 SCHÉMA - RÉUSSIR",
-schemaTexte:"Notes → Révision chaque jour → Exposé",
-exemples:"Exemple : Notes : idées principales.",
-exercices:"Exercice 1 : Planning 30 min par jour.",
-correction:"Correction : Vérifie planning.",
-quizQ:"Question : Pour réussir, il faut ?",
-quizRep:["A) Réviser tout la veille","B) 30 min par jour - C'est la bonne réponse","C) Ne jamais demander d'aide","D) Ne pas prendre de notes"]
-},
-{
-id:18,
-cat:"langue",
-classe:"Universite",
-emoji:"🇬🇧",
-titre:"Anglais - Parler en 30 Jours",
-accroche:"Parler anglais au travail, à l'école.",
-objectif:"Se présenter, demander, raconter.",
-vocabulaire:"Hello, My name is, I am from.",
-lecon:"Hello, my name is Christivy. I am from Congo. How much is it ?",
-schemaTitre:"🗣️ SCHÉMA - ANGLAIS",
-schemaTexte:"Hello→My name is→I am from→Thank you",
-exemples:"Exemple : How much is it ?",
-exercices:"Exercice 1 : Traduis : Je m'appelle Christivy.",
-correction:"Correction : My name is Christivy.",
-quizQ:"Question : How much is it ? = ?",
-quizRep:["A) Comment tu t'appelles ?","B) C'est combien ? - C'est la bonne réponse","C) Où tu vas ?","D) Merci"]
-},
-{
-id:19,
-cat:"langue",
-classe:"Universite",
-emoji:"✈️",
-titre:"Anglais - Voyage et Aéroport",
-accroche:"Parler anglais à l'aéroport, à l'hôtel.",
-objectif:"Demander, acheter billet, hôtel, restaurant.",
-vocabulaire:"Airport, Ticket, Passport, Hotel, Room.",
-lecon:"Where is check-in ? I would like a ticket. I have a reservation.",
-schemaTitre:"✈️ SCHÉMA - VOYAGE",
-schemaTexte:"Aéroport→Hôtel→Taxi→Restaurant",
-exemples:"Exemple : I have a reservation.",
-exercices:"Exercice 1 : Traduis : Où est l'aéroport ?",
-correction:"Correction : Where is the airport ?",
-quizQ:"Question : I would like a room = ?",
-quizRep:["A) Je veux manger","B) Je voudrais une chambre - C'est la bonne réponse","C) Où est l'aéroport ?","D) Merci"]
-},
-{
-id:20,
-cat:"formation",
-classe:"Universite",
-emoji:"💻",
-titre:"Excel + Word + Canva",
-accroche:"Pour un travail de bureau.",
-objectif:"Tableau Excel, CV Word, affiche Canva.",
-vocabulaire:"Excel, Word, Canva, =SOMME.",
-lecon:"Excel : SOMME, facture. Word : CV 1 page. Canva : affiche 10 min.",
-schemaTitre:"📊 SCHÉMA - EXCEL",
-schemaTexte:"Excel=Chiffres, Word=CV, Canva=Affiches",
-exemples:"Exemple : Facture 2x5000=10000.",
-exercices:"Exercice 1 : Tableau avec SOMME.",
-correction:"Correction : Vérifie SOMME.",
-quizQ:"Question : Additionner sur Excel ?",
-quizRep:["A) =SOMME - C'est la bonne réponse","B) =TEXTE","C) =IMAGE","D) =COULEUR"]
-},
-{
-id:21,
-cat:"formation",
-classe:"Universite",
-emoji:"💄",
-titre:"Coiffure - Tresses + Perruques",
-accroche:"Tresses propres, perruques bien posées.",
-objectif:"Natte propre, pose perruque.",
-vocabulaire:"Natte, Box braids, Perruque.",
-lecon:"Sections égales + tension régulière. Lace bien coupée = naturel.",
-schemaTitre:"💇‍♀️ SCHÉMA - COIFFURE",
-schemaTexte:"Démêler→Sectionner→Natter→Poser",
-exemples:"Exemple : Natte sections égales.",
-exercices:"Exercice 1 : Fais 4 nattes égales.",
-correction:"Correction : Sections égales ?",
-quizQ:"Question : Natte propre = ?",
-quizRep:["A) Tirer fort","B) Sections égales - C'est la bonne réponse","C) Ne pas démêler","D) Beaucoup de gel"]
-},
-{
-id:22,
-cat:"formation",
-classe:"Universite",
-emoji:"🍲",
-titre:"Cuisine - Saka-Saka, Poulet Braisé",
-accroche:"Vrais plats, comme au marché.",
-objectif:"Saka-saka, poulet braisé.",
-vocabulaire:"Saka-saka, Braisé, Marinade.",
-lecon:"Marinade 30 min, cuire à feu doux.",
-schemaTitre:"🍗 SCHÉMA - CUISINE",
-schemaTexte:"Nettoyer→Mariner 30min→Cuire",
-exemples:"Exemple : Marinade 30 min.",
-exercices:"Exercice 1 : Écris ta marinade.",
-correction:"Correction : Ail, citron, piment ?",
-quizQ:"Question : Mariner poulet ?",
-quizRep:["A) 1 min","B) 30 min - C'est la bonne réponse","C) 1 sec","D) Pas besoin"]
-},
-{
-id:23,
-cat:"formation",
-classe:"Universite",
-emoji:"📱",
-titre:"Réparation Téléphone - Bases",
-accroche:"Ne pas casser, réparer les pannes simples.",
-objectif:"Outils, sécurité, écran, batterie.",
-vocabulaire:"Écran, Batterie, Connecteur.",
-lecon:"Éteins toujours, ouvre doucement, teste avant de refermer.",
-schemaTitre:"🔧 SCHÉMA - RÉPARATION",
-schemaTexte:"Éteindre→Ouvrir→Tester→Refermer",
-exemples:"Exemple : Ne charge pas : autre chargeur d'abord.",
-exercices:"Exercice 1 : Liste outils.",
-correction:"Correction : Bons outils ?",
-quizQ:"Question : Avant de réparer ?",
-quizRep:["A) Forcer","B) Éteindre - C'est la bonne réponse","C) Mettre dans l'eau","D) Jeter"]
-}
+{id:1,classe:"CP",cat:"ecole",emoji:"🔢",titre:"CP - Maths - Addition",accroche:"Apprendre l'addition avec des fruits, des doigts.",objectif:"Additionner 2 petits nombres, comme 2+3.",vocabulaire:"Addition : Mettre ensemble. Plus (+) : On ajoute. Somme : Résultat.",lecon:"2 mangues + 3 mangues = 5 mangues. Avec les doigts : 2 doigts + 3 doigts = 5 doigts. 1+1=2, 2+2=4, 3+2=5.",schemaTitre:"🍎 SCHÉMA - ADDITION CP",schemaTexte:"🍎🍎 + 🍎🍎🍎 = 5",exemples:"Exemple : 2 crayons + 3 crayons = 5.",exercices:"Exercice 1 : 2+3=?\nExercice 2 : 1+4=?",correction:"Correction 1 : 5.\nCorrection 2 : 5.",quizQ:"Question : 2+3=?",quizRep:["A) 4","B) 5 - C'est la bonne réponse","C) 6","D) 3"]},
+{id:2,classe:"CE1",cat:"ecole",emoji:"📖",titre:"CE1 - Français - Les Sons",accroche:"Lire les sons simples, écrire des petits mots.",objectif:"Lire ba, be, bi, bo, bu.",vocabulaire:"Syllabe : ba, bi. Mot : ba-na-ne.",lecon:"ba, be, bi, bo, bu. ma, me, mi, mo, mu. ba-na-ne = banane.",schemaTitre:"🔤 SCHÉMA - SONS",schemaTexte:"ba be bi bo bu\nma me mi mo mu",exemples:"Exemple : ba+na+ne=banane.",exercices:"Exercice 1 : Lis ba, bi, ma.",correction:"Correction : ba, bi, ma.",quizQ:"Question : ba+na+ne=?",quizRep:["A) papa","B) banane - C'est la bonne réponse","C) mama","D) bibi"]},
+{id:3,classe:"CE2",cat:"ecole",emoji:"✖️",titre:"CE2 - Maths - Multiplication Tables 2 et 3",accroche:"Apprendre les tables de 2 et 3.",objectif:"Réciter tables de 2 et 3.",vocabulaire:"Multiplication : Addition répétée. 2x3=6.",lecon:"Table 2 : 2,4,6,8,10. Table 3 : 3,6,9,12,15.",schemaTitre:"✖️ SCHÉMA - TABLES",schemaTexte:"2x4=8, 3x5=15",exemples:"Exemple : 2 paquets de 3 = 6.",exercices:"Exercice 1 : 2x4=?",correction:"Correction : 8.",quizQ:"Question : 2x4=?",quizRep:["A) 6","B) 8 - C'est la bonne réponse","C) 10","D) 12"]},
+{id:4,classe:"CM1",cat:"ecole",emoji:"➗",titre:"CM1 - Maths - Division",accroche:"Partager en parts égales.",objectif:"Diviser 12 par 3, 20 par 4.",vocabulaire:"Division : Partager. Quotient : Résultat.",lecon:"12 bonbons, 3 enfants = 4 chacun. Vérifie : 4x3=12.",schemaTitre:"🍬 SCHÉMA - DIVISION",schemaTexte:"12÷3=4",exemples:"Exemple : 20÷4=5.",exercices:"Exercice 1 : 12÷3=?",correction:"Correction : 4.",quizQ:"Question : 12÷3=?",quizRep:["A) 3","B) 4 - C'est la bonne réponse","C) 5","D) 6"]},
+{id:5,classe:"CM2",cat:"ecole",emoji:"📐",titre:"CM2 - Maths - Fractions",accroche:"Comprendre 1/2, 1/4.",objectif:"C'est quoi 1/2, 1/4.",vocabulaire:"Fraction : Partie d'un tout.",lecon:"Gâteau en 2 = 1/2. En 4 = 1/4. 1/2 plus grand que 1/4.",schemaTitre:"🍰 SCHÉMA - FRACTIONS",schemaTexte:"1/2+1/2=1",exemples:"Exemple : 1/2 d'une heure = 30 min.",exercices:"Exercice 1 : 1/2 ou 1/4, plus grand ?",correction:"Correction : 1/2.",quizQ:"Question : Lequel plus grand ?",quizRep:["A) 1/4","B) 1/2 - C'est la bonne réponse","C) Pareil","D) Aucun"]},
+{id:6,classe:"6eme",cat:"ecole",emoji:"🔢",titre:"6ème - Maths - Fractions et Décimaux",accroche:"Passer fractions aux décimaux.",objectif:"1/2=0,5, 1/4=0,25.",vocabulaire:"Fraction 1/2, Décimal 0,5.",lecon:"1/2=0,5, 1/4=0,25, 3/4=0,75.",schemaTitre:"🔢 SCHÉMA - FRACTIONS",schemaTexte:"1/2=0,5 | 1/4=0,25",exemples:"Exemple : 1/2 heure = 30 min.",exercices:"Exercice 1 : 1/2 = ?",correction:"Correction : 0,5.",quizQ:"Question : 1/2=?",quizRep:["A) 0,25","B) 0,5 - C'est la bonne réponse","C) 0,75","D) 0,1"]},
+{id:7,classe:"5eme",cat:"ecole",emoji:"🌍",titre:"5ème - Histoire-Géo - Continents",accroche:"Connaître les 5 continents.",objectif:"Citer 5 continents, 5 océans.",vocabulaire:"Continent, Océan.",lecon:"Afrique, Amérique, Asie, Europe, Océanie. Congo en Afrique.",schemaTitre:"🌍 SCHÉMA - CONTINENTS",schemaTexte:"Congo : Afrique Centrale",exemples:"Exemple : France en Europe.",exercices:"Exercice 1 : Cite 5 continents.",correction:"Correction : Afrique, Amérique, Asie, Europe, Océanie.",quizQ:"Question : Congo, quel continent ?",quizRep:["A) Europe","B) Afrique - C'est la bonne réponse","C) Asie","D) Amérique"]},
+{id:8,classe:"4eme",cat:"ecole",emoji:"⚡",titre:"4ème - Physique - Électricité",accroche:"Circuit électrique simple.",objectif:"Faire un circuit simple.",vocabulaire:"Pile, Lampe, Interrupteur.",lecon:"Pile + Fil + Lampe + Interrupteur. Fermé = allumée, Ouvert = éteinte.",schemaTitre:"💡 SCHÉMA - CIRCUIT",schemaTexte:"Fermé=Allumée, Ouvert=Éteinte",exemples:"Exemple : Torche.",exercices:"Exercice 1 : Interrupteur ouvert, lampe ?",correction:"Correction : Éteinte.",quizQ:"Question : Interrupteur fermé ?",quizRep:["A) Éteinte","B) Allumée - C'est la bonne réponse","C) Cassée","D) Aucune"]},
+{id:9,classe:"3eme",cat:"ecole",emoji:"🌱",titre:"3ème - SVT - Génétique - BEPC",accroche:"Pourquoi tu ressembles à tes parents.",objectif:"Chromosome, gène, 46, croisement.",vocabulaire:"Chromosome 46, Gène.",lecon:"23+23=46. AA, Aa, aa. Père Aa x Mère Aa = AA, Aa, Aa, aa.",schemaTitre:"🧬 SCHÉMA - 46",schemaTexte:"👨23+👩23=👶46",exemples:"Exemple : Père Aa, Mère Aa.",exercices:"Exercice 1 : Combien chromosomes ?",correction:"Correction : 46.",quizQ:"Question : Père Aa, Mère Aa, malade ?",quizRep:["A) 0%","B) 25% - C'est la bonne réponse","C) 50%","D) 100%"]},
+{id:10,classe:"3eme",cat:"ecole",emoji:"🔢",titre:"3ème - Maths - Fonctions - BEPC",accroche:"Fonctions comme une machine.",objectif:"Calculer f(0), f(1), f(5).",vocabulaire:"Fonction f(x)=2x+3.",lecon:"f(0)=3, f(1)=5, f(2)=7, f(5)=13.",schemaTitre:"📈 SCHÉMA - f(x)",schemaTexte:"x=0→3, x=1→5",exemples:"Exemple : f(x)=x+2, f(10)=12.",exercices:"Exercice 1 : f(0), f(1), f(5) ?",correction:"Correction : 3,5,13.",quizQ:"Question : f(2)=?",quizRep:["A) 5","B) 7 - C'est la bonne réponse","C) 9","D) 3"]},
+{id:11,classe:"3eme",cat:"ecole",emoji:"🛡️",titre:"3ème - SVT - Immunologie - Vaccins et SIDA",accroche:"Comment le corps se défend.",objectif:"Anticorps, vaccin, SIDA.",vocabulaire:"Anticorps, Vaccin, SIDA.",lecon:"Vaccin = microbe affaibli. SIDA = VIH détruit défenses. Protection : préservatif.",schemaTitre:"🦠 SCHÉMA - ANTICORPS",schemaTexte:"Microbe→Anticorps",exemples:"Exemple : Vaccin rougeole.",exercices:"Exercice 1 : C'est quoi un vaccin ?",correction:"Correction : Microbe affaibli.",quizQ:"Question : Vaccin=?",quizRep:["A) Médicament","B) Microbe affaibli - C'est la bonne réponse","C) Antibiotique","D) Virus"]},
+{id:12,classe:"3eme",cat:"ecole",emoji:"🧮",titre:"3ème - Maths - Équations - BEPC",accroche:"Résoudre une équation comme un jeu.",objectif:"Résoudre 2x+3=11.",vocabulaire:"Équation, Inconnue x.",lecon:"2x+3=11 → 2x=8 → x=4. Vérifie : 2x4+3=11.",schemaTitre:"⚖️ SCHÉMA - BALANCE",schemaTexte:"2x+3=11 → x=4",exemples:"Exemple : x+5=12 → x=7.",exercices:"Exercice 1 : 2x+3=11 ?",correction:"Correction : x=4.",quizQ:"Question : 2x+3=11, x=?",quizRep:["A) 3","B) 4 - C'est la bonne réponse","C) 5","D) 8"]},
+{id:13,classe:"Seconde",cat:"ecole",emoji:"🧪",titre:"Seconde - Physique-Chimie - Atomes",accroche:"Comprendre les atomes.",objectif:"Atome, molécule.",vocabulaire:"Atome, Molécule H2O.",lecon:"H2O = eau. CO2 = dioxyde de carbone.",schemaTitre:"⚛️ SCHÉMA - ATOME",schemaTexte:"H+O→H2O",exemples:"Exemple : Eau = H2O.",exercices:"Exercice 1 : Eau = ?",correction:"Correction : H2O.",quizQ:"Question : Eau=?",quizRep:["A) CO2","B) H2O - C'est la bonne réponse","C) NaCl","D) O2"]},
+{id:14,classe:"Premiere",cat:"ecole",emoji:"📈",titre:"Première - Maths - Suites",accroche:"Suites arithmétique et géométrique.",objectif:"Suite arithmétique, géométrique.",vocabulaire:"Arithmétique +2, Géométrique x2.",lecon:"Arithmétique 2,4,6,8. Géométrique 2,4,8,16.",schemaTitre:"📈 SCHÉMA - SUITES",schemaTexte:"Arithmétique +2, Géométrique x2",exemples:"Exemple : Épargne 1000/mois.",exercices:"Exercice 1 : 2,4,6,8 = ?",correction:"Correction : Arithmétique.",quizQ:"Question : 2,4,8,16=?",quizRep:["A) Arithmétique","B) Géométrique - C'est la bonne réponse","C) Ni l'un","D) Les deux"]},
+{id:15,classe:"Terminale",cat:"ecole",emoji:"✍️",titre:"Terminale - Français - Dissertation - BAC",accroche:"Dissertation 12/20 et plus.",objectif:"Intro, 2 parties, conclusion.",vocabulaire:"Problématique, Thèse.",lecon:"Intro, Partie 1 thèse, Partie 2 antithèse, Conclusion.",schemaTitre:"📝 SCHÉMA - DISSERTATION",schemaTexte:"Intro→Partie1→Partie2→Conclusion",exemples:"Exemple : Science aide ou dangereuse ?",exercices:"Exercice 1 : Fais intro.",correction:"Correction : Sujet, problématique, plan.",quizQ:"Question : Dissertation=?",quizRep:["A) Intro seule","B) Intro+2 parties+Conclusion - C'est la bonne réponse","C) Exemples seuls","D) Conclusion seule"]},
+{id:16,classe:"Terminale",cat:"ecole",emoji:"🌍",titre:"Terminale - Histoire-Géo - Colonisation - BAC",accroche:"Colonisation et décolonisation.",objectif:"Berlin 1885, indépendances.",vocabulaire:"Colonisation, Berlin 1885.",lecon:"1885 Berlin, Congo 1960, Algérie 1962.",schemaTitre:"🗺️ SCHÉMA - COLONISATION",schemaTexte:"1885→1960",exemples:"Exemple : Congo 1960.",exercices:"Exercice 1 : Berlin quelle année ?",correction:"Correction : 1885.",quizQ:"Question : Berlin ?",quizRep:["A) 1960","B) 1885 - C'est la bonne réponse","C) 1945","D) 2000"]},
+{id:17,classe:"Universite",cat:"ecole",emoji:"🎓",titre:"Université - Méthodologie",accroche:"Réussir à l'université.",objectif:"Notes, révision, exposé.",vocabulaire:"Exposé, Partiels.",lecon:"Notes idées principales, 30 min par jour, exposé avec plan.",schemaTitre:"🎓 SCHÉMA - RÉUSSIR",schemaTexte:"Notes→Révision→Exposé",exemples:"Exemple : 30 min par jour.",exercices:"Exercice 1 : Planning.",correction:"Correction : 30 min/jour.",quizQ:"Question : Pour réussir ?",quizRep:["A) Tout la veille","B) 30 min par jour - C'est la bonne réponse","C) Ne jamais demander","D) Pas de notes"]},
+{id:18,cat:"langue",classe:"Universite",emoji:"🇬🇧",titre:"Anglais - Parler en 30 Jours",accroche:"Parler anglais au travail.",objectif:"Se présenter, demander.",vocabulaire:"Hello, My name is.",lecon:"Hello, my name is Christivy. How much is it ?",schemaTitre:"🗣️ SCHÉMA - ANGLAIS",schemaTexte:"Hello→My name is→Thank you",exemples:"Exemple : How much is it ?",exercices:"Exercice 1 : Traduis Je m'appelle.",correction:"Correction : My name is.",quizQ:"Question : How much is it ?=?",quizRep:["A) Comment tu t'appelles ?","B) C'est combien ? - C'est la bonne réponse","C) Où tu vas ?","D) Merci"]},
+{id:19,cat:"langue",classe:"Universite",emoji:"✈️",titre:"Anglais - Voyage et Aéroport",accroche:"Parler à l'aéroport, à l'hôtel.",objectif:"Billet, hôtel, restaurant.",vocabulaire:"Airport, Ticket, Hotel.",lecon:"Where is check-in ? I would like a ticket. I have a reservation.",schemaTitre:"✈️ SCHÉMA - VOYAGE",schemaTexte:"Aéroport→Hôtel→Taxi",exemples:"Exemple : I have a reservation.",exercices:"Exercice 1 : Où est l'aéroport ?",correction:"Correction : Where is the airport ?",quizQ:"Question : I would like a room=?",quizRep:["A) Je veux manger","B) Je voudrais une chambre - C'est la bonne réponse","C) Où est l'aéroport ?","D) Merci"]},
+{id:20,cat:"formation",classe:"Universite",emoji:"💻",titre:"Excel + Word + Canva",accroche:"Pour un travail de bureau.",objectif:"Excel, Word, Canva.",vocabulaire:"Excel, Word, Canva.",lecon:"Excel SOMME, Word CV 1 page, Canva affiche.",schemaTitre:"📊 SCHÉMA - EXCEL",schemaTexte:"Excel=Chiffres, Word=CV",exemples:"Exemple : Facture 2x5000.",exercices:"Exercice 1 : Tableau SOMME.",correction:"Correction : Vérifie SOMME.",quizQ:"Question : Additionner Excel ?",quizRep:["A) =SOMME - C'est la bonne réponse","B) =TEXTE","C) =IMAGE","D) =COULEUR"]},
+{id:21,cat:"formation",classe:"Universite",emoji:"💄",titre:"Coiffure - Tresses + Perruques",accroche:"Tresses propres.",objectif:"Natte propre, perruque.",vocabulaire:"Natte, Perruque.",lecon:"Sections égales, tension régulière.",schemaTitre:"💇‍♀️ SCHÉMA - COIFFURE",schemaTexte:"Démêler→Natter→Poser",exemples:"Exemple : Natte égales.",exercices:"Exercice 1 : 4 nattes égales.",correction:"Correction : Sections égales ?",quizQ:"Question : Natte propre=?",quizRep:["A) Tirer fort","B) Sections égales - C'est la bonne réponse","C) Ne pas démêler","D) Beaucoup de gel"]},
+{id:22,cat:"formation",classe:"Universite",emoji:"🍲",titre:"Cuisine - Saka-Saka, Poulet Braisé",accroche:"Vrais plats.",objectif:"Saka-saka, poulet braisé.",vocabulaire:"Saka-saka, Marinade.",lecon:"Marinade 30 min, feu doux.",schemaTitre:"🍗 SCHÉMA - CUISINE",schemaTexte:"Nettoyer→Mariner→Cuire",exemples:"Exemple : Marinade 30 min.",exercices:"Exercice 1 : Marinade.",correction:"Correction : Ail, citron ?",quizQ:"Question : Mariner poulet ?",quizRep:["A) 1 min","B) 30 min - C'est la bonne réponse","C) 1 sec","D) Pas besoin"]},
+{id:23,cat:"formation",classe:"Universite",emoji:"📱",titre:"Réparation Téléphone - Bases",accroche:"Ne pas casser.",objectif:"Outils, sécurité.",vocabulaire:"Écran, Batterie.",lecon:"Éteins toujours, ouvre doucement.",schemaTitre:"🔧 SCHÉMA - RÉPARATION",schemaTexte:"Éteindre→Ouvrir→Tester",exemples:"Exemple : Ne charge pas : autre chargeur.",exercices:"Exercice 1 : Liste outils.",correction:"Correction : Bons outils ?",quizQ:"Question : Avant de réparer ?",quizRep:["A) Forcer","B) Éteindre - C'est la bonne réponse","C) Mettre dans l'eau","D) Jeter"]}
 ];
 let blog=[
-{
-id:101,
-emoji:"💰",
-titre:"Comment épargner 20% de ton salaire",
-temps:"8 min",
-contenu:"Règle 50/30/20. Mets de côté le jour où tu reçois ton argent."
-},
-{
-id:102,
-emoji:"📄",
-titre:"CV qui décroche un entretien",
-temps:"7 min",
-contenu:"1 page, résultats, pas de fautes."
-},
-{
-id:103,
-emoji:"🤖",
-titre:"7 outils IA gratuits",
-temps:"7 min",
-contenu:"Pour écrire, apprendre, créer. Vérifie toujours."
-},
-{
-id:104,
-emoji:"🚀",
-titre:"5 idées de business avec petit budget",
-temps:"8 min",
-contenu:"Boutique, cuisine, services, formation, contenu."
-},
-{
-id:105,
-emoji:"📸",
-titre:"Pourquoi les gens n'achètent pas chez toi",
-temps:"6 min",
-contenu:"Pas de vraie photo, pas de prix clair, réponse lente."
-}
+{id:101,emoji:"💰",titre:"Comment épargner 20% de ton salaire",temps:"8 min",contenu:"Règle 50/30/20. Mets de côté le jour où tu reçois ton argent."},
+{id:102,emoji:"📄",titre:"CV qui décroche un entretien",temps:"7 min",contenu:"1 page, résultats, pas de fautes."},
+{id:103,emoji:"🤖",titre:"7 outils IA gratuits",temps:"7 min",contenu:"Pour écrire, apprendre, créer. Vérifie toujours."},
+{id:104,emoji:"🚀",titre:"5 idées de business avec petit budget",temps:"8 min",contenu:"Boutique, cuisine, services, formation, contenu."},
+{id:105,emoji:"📸",titre:"Pourquoi les gens n'achètent pas chez toi",temps:"6 min",contenu:"Pas de vraie photo, pas de prix clair, réponse lente."}
 ];
+// ===== IA QUI RÉPOND - FONCTION PRINCIPALE =====
+function reponseIA(q){
+q=q.toLowerCase();
+if(q.includes("équation")||q.includes("equation")||q.includes("2x")){
+return "🧮 <b>Équation - Je t'explique :</b><br>Une équation, c'est une balance. Ex : 2x+3=11.<br>Étape 1 : 2x = 11-3 = 8.<br>Étape 2 : x = 8/2 = 4.<br>Étape 3 : Vérifie : 2x4+3 = 11 ✅.<br><br>👉 Clique sur le cours <b>3ème - Maths - Équations</b> ci-dessous, il est complet avec exercices et quiz.";
+}
+if(q.includes("turquie")||q.includes("turkiye")){
+return "🇹🇷 <b>Bourse Turquie - Türkiye Burslari - Complète :</b><br>Ce qui est couvert : scolarité + logement + billet d'avion + allocation + cours de turc 1 an.<br>Conditions : BAC, moins de 21 ans pour Licence.<br>Documents : CV, lettre, relevés, passeport.<br>Site officiel : <b>turkiyeburslari.gov.tr</b><br>Date : janvier-février.<br>⚠️ Ne paie jamais pour postuler.<br><br>👉 Clique sur la bourse Turquie ci-dessous, elle s'ouvre avec tout.";
+}
+if(q.includes("france")||q.includes("campus")){
+return "🇫🇷 <b>Bourse France - Campus France :</b><br>Niveau : Licence / Master / Doctorat.<br>Site officiel : <b>campusfrance.org</b><br>Documents : CV, lettre, relevés, passeport.<br>Date : décembre-mars.<br>⚠️ Ne paie jamais.<br><br>👉 Clique sur la bourse France ci-dessous.";
+}
+if(q.includes("canada")){
+return "🇨🇦 <b>Bourse Canada :</b><br>Collège / Université, bourse partielle 1 000 à 5 000 CAD.<br>Site officiel : canada.ca + site de l'école.<br>Documents : CV, lettre, relevés, passeport, test de langue.<br>⚠️ Ne paie jamais.";
+}
+if(q.includes("3ème")||q.includes("3eme")||q.includes("bepc")){
+return "📚 <b>Tu es en 3ème - BEPC :</b><br>Voici tes cours :<br>• SVT Génétique - 46 chromosomes, drépanocytose<br>• Maths Fonctions - f(x)=2x+3<br>• Maths Équations - 2x+3=11<br>• SVT Immunologie - Vaccins et SIDA<br><br>👉 Clique sur <b>3ème</b> en haut, tu vois que les cours de 3ème. Et regarde le live Mercredi 18h, c'est pour le collège.";
+}
+if(q.includes("terminale")||q.includes("bac")||q.includes("dissertation")){
+return "✍️ <b>Dissertation - Terminale - BAC :</b><br>Structure : Introduction + Partie 1 + Partie 2 + Conclusion.<br>Intro : sujet, problématique, plan.<br>Partie 1 : Thèse, 2 arguments + 1 exemple.<br>Partie 2 : Antithèse, 2 arguments + 1 exemple.<br>Conclusion : réponse + ouverture.<br><br>👉 Clique sur le cours <b>Terminale - Dissertation</b>, il est complet.";
+}
+if(q.includes("génétique")||q.includes("genetique")||q.includes("drépanocytose")||q.includes("drepanocytose")){
+return "🧬 <b>Génétique :</b><br>46 chromosomes : 23 du père + 23 de la mère.<br>AA = en bonne santé, Aa = porteur sain, aa = malade.<br>Père Aa x Mère Aa = AA, Aa, Aa, aa. Donc 1/4 malade = 25%.<br><br>👉 Clique sur le cours SVT Génétique 3ème.";
+}
+if(q.includes("fonction")||q.includes("f(x)")){
+return "📈 <b>Fonctions :</b><br>f(x)=2x+3.<br>f(0)=3, f(1)=5, f(2)=7, f(5)=13.<br>Quand x augmente de 1, f augmente de 2.<br><br>👉 Clique sur le cours Fonctions 3ème.";
+}
+if(q.includes("ph")||q.includes("citron")||q.includes("acide")){
+return "🧪 <b>pH :</b><br>Citron pH 2 = acide, ça pique.<br>Eau pH 7 = neutre.<br>Savon pH 9 = basique, ça glisse.<br><br>👉 Clique sur le cours pH 3ème.";
+}
+if(q.includes("anglais")||q.includes("english")||q.includes("voyage")){
+return "🇬🇧 <b>Anglais :</b><br>Pour voyager : Where is the airport ? I would like a ticket. I have a reservation. How much is it ?<br>Pour parler : Hello, my name is... I am from Congo. I want... Thank you.<br><br>👉 Clique sur les cours Anglais - Parler en 30 Jours et Anglais Voyage.";
+}
+if(q.includes("excel")||q.includes("word")||q.includes("canva")||q.includes("cv")){
+return "💻 <b>Excel + Word + Canva + CV :</b><br>Excel : =SOMME pour additionner. Ex : =SOMME(A1:A10).<br>Word : CV en 1 page, avec résultats, pas juste des mots.<br>Canva : Affiche en 10 minutes.<br>CV : 1 page, nom, métier, expériences avec résultats, pas de fautes.<br><br>👉 Clique sur le cours Excel + Word + Canva.";
+}
+if(q.includes("épargner")||q.includes("epargner")||q.includes("argent")||q.includes("économiser")){
+return "💰 <b>Épargner :</b><br>Règle 50/30/20 : 50% besoins, 30% envies, 20% épargne.<br>Si tu gagnes 100 000, épargne 20 000.<br>Mets de côté le jour où tu reçois ton argent, pas à la fin du mois.<br><br>👉 Lis l'article Blog : Comment épargner 20%.";
+}
+if(q.includes("bourse")){
+return "🎓 <b>Bourses :</b><br>15 vraies bourses : France, Canada, Turquie, Chine, Maroc, Tunisie, Corée, Russie, Belgique, Suisse, Allemagne, UK, USA, Japon, Afrique du Sud.<br>⚠️ Ne paie JAMAIS pour postuler.<br>Vérifie toujours sur le site officiel.<br><br>👉 Clique sur la bourse qui t'intéresse ci-dessous, elle s'ouvre avec tout : pays, niveau, ce qui est couvert, documents, site officiel.";
+}
+if(q.includes("live")||q.includes("direct")){
+return "🔴 <b>Live en direct :</b><br>Lundi 18h : Primaire - CP à CM2.<br>Mercredi 18h : Collège - 6ème à 3ème.<br>Vendredi 18h : Lycée - Seconde à Terminale.<br>Samedi 16h : Formations.<br><br>Le live est directement dans le site, en haut. Si le live ne marche pas, c'est que je n'ai pas encore lancé le live sur YouTube. En attendant, pose-moi une question ici, je réponds tout de suite.";
+}
+if(q.includes("bonjour")||q.includes("salut")||q.includes("hello")){
+return "Bonjour ! 👋 Je suis Gagne IA. Pose-moi une question sur un cours, une bourse, un live. Ex : “C'est quoi une équation ?”, “Bourse Turquie ?”, “Je suis en 3ème, quels cours ?”";
+}
+if(q.includes("cp")||q.includes("addition")){
+return "🔢 <b>CP - Addition :</b><br>2+3=5. Avec les doigts : 2 doigts + 3 doigts = 5 doigts.<br>2 mangues + 3 mangues = 5 mangues.<br><br>👉 Clique sur le cours CP - Addition.";
+}
+if(q.includes("colonisation")||q.includes("berlin")||q.includes("indépendance")){
+return "🌍 <b>Colonisation :</b><br>Conférence de Berlin : 1885, les Européens se partagent l'Afrique.<br>Congo : indépendance 1960.<br>Algérie : 1962, après guerre.<br>Ghana : 1957.<br><br>👉 Clique sur le cours Terminale - Colonisation.";
+}
+return "🤖 <b>Bonne question !</b><br>Je peux t'aider sur :<br>• Les cours : équation, génétique, fonctions, dissertation, pH, anglais, Excel, etc.<br>• Les bourses : France, Turquie, Canada, Chine, Maroc, etc.<br>• Ta classe : dis-moi “Je suis en 3ème” ou “Je suis en CP”, je te montre tes cours.<br>• Les lives : dis-moi “Live ?”<br><br>Pose-moi une question plus précise. Ex : “C'est quoi une équation ?” ou “Bourse Turquie ?”";
+}
+function ouvrirIA(){
+document.getElementById("aiBox").style.display="block";
+document.getElementById("aiInput").focus();
+}
+function fermerIA(){
+document.getElementById("aiBox").style.display="none";
+}
+function envoyerIA(){
+let inp=document.getElementById("aiInput");
+let q=inp.value.trim();
+if(!q) return;
+let box=document.getElementById("aiMsgs");
+let me=document.createElement("div");
+me.className="ai-msg me";
+me.innerHTML="<b>Toi :</b> "+q;
+box.appendChild(me);
+inp.value="";
+let rep=reponseIA(q);
+setTimeout(()=>{
+let ai=document.createElement("div");
+ai.className="ai-msg ai";
+ai.innerHTML="<b>🤖 Gagne IA :</b> "+rep;
+box.appendChild(ai);
+box.scrollTop=box.scrollHeight;
+},600);
+box.scrollTop=box.scrollHeight;
+}
+function iaQuick(q){
+ouvrirIA();
+document.getElementById("aiInput").value=q;
+envoyerIA();
+}
+function poserIASection(){
+let inp=document.getElementById("iaQuestionSection");
+let q=inp.value.trim();
+if(!q){alert("Écris ta question d'abord.");return;}
+let el=document.getElementById("iaReponseSection");
+el.style.display="block";
+el.innerHTML="<b>🤖 Gagne IA :</b><br>"+reponseIA(q);
+inp.value="";
+el.scrollIntoView({behavior:"smooth"});
+}
+function questionRapideIA(q){
+document.getElementById("iaQuestionSection").value=q;
+poserIASection();
+}
 function filtrerClasse(cl,el){
 classeActuelle=cl;
 document.querySelectorAll("#cours .pill").forEach(p=>{
@@ -1409,15 +905,15 @@ let z=document.getElementById("listeCours");
 z.innerHTML="";
 let r=document.getElementById("recherche").value.toLowerCase();
 let f=cours.filter(c=>((classeActuelle==="tout"||c.classe===classeActuelle)&&(catActuelle==="tout"||c.cat===catActuelle)&&(c.titre+" "+c.accroche).toLowerCase().includes(r)));
-document.getElementById("nbCours").textContent="✅ "+f.length+" cours trouvés pour ta classe / ta matière. Clique sur un cours, il s'ouvre.";
+document.getElementById("nbCours").textContent="✅ "+f.length+" cours trouvés pour ta classe / ta matière.";
 f.forEach(c=>{
 let d=document.createElement("div");
 d.className="cours";
-d.innerHTML="<div class='cours-img'>"+c.emoji+"</div><h3>"+c.titre+"</h3><p>"+c.accroche+"</p><span class='classe-tag'>📚 "+c.classe+" • "+(c.cat==="ecole"?"École":c.cat==="formation"?"Formation":"Langue")+"</span><br><button class='btn btn-small btn-green' onclick='lireCours("+c.id+")' style='margin-top:10px'>📖 Lire le bon cours</button><button class='btn btn-small btn-or' onclick='quizCours("+c.id+")'>❓ Quiz</button>";
+d.innerHTML="<div class='cours-img'>"+c.emoji+"</div><h3>"+c.titre+"</h3><p>"+c.accroche+"</p><span class='classe-tag'>📚 "+c.classe+"</span><br><button class='btn btn-small btn-green' onclick='lireCours("+c.id+")' style='margin-top:10px'>📖 Lire le bon cours</button><button class='btn btn-small btn-or' onclick='quizCours("+c.id+")'>❓ Quiz</button>";
 z.appendChild(d);
 });
 if(f.length===0){
-z.innerHTML="<p style='padding:20px;background:#fff;border-radius:14px'>Aucun cours pour cette classe pour le moment. Choisis 'Toutes les classes' ou demande un cours dans Contact. On ajoute +5 cours chaque semaine.</p>";
+z.innerHTML="<p style='padding:20px;background:#fff;border-radius:14px'>Aucun cours pour cette classe. Choisis 'Toutes les classes' ou demande à l'IA.</p>";
 }
 let zf=document.getElementById("listeFormations");
 zf.innerHTML="";
@@ -1462,9 +958,7 @@ det.scrollIntoView({behavior:"smooth"});
 }
 function quizCours(id){
 lireCours(id);
-setTimeout(()=>{
-document.querySelector(".quiz").scrollIntoView({behavior:"smooth"});
-},200);
+setTimeout(()=>{document.querySelector(".quiz").scrollIntoView({behavior:"smooth"});},200);
 }
 function lireBlog(id){
 let b=blog.find(x=>x.id===id);
@@ -1473,60 +967,53 @@ det.style.display="block";
 det.innerHTML="<h3>"+b.emoji+" "+b.titre+"</h3><p style='white-space:pre-line;margin-top:12px'>"+b.contenu+"</p><button class='btn btn-grey' onclick='document.getElementById(\"detailBlog\").style.display=\"none\"'>Fermer</button>";
 det.scrollIntoView({behavior:"smooth"});
 }
-function mettrePleinEcran(){
-let iframe=document.querySelector(".live-video-wrap iframe");
-if(iframe.requestFullscreen){
-iframe.requestFullscreen();
-}else{
-alert("Clique sur la vidéo, puis sur le bouton plein écran en bas à droite de la vidéo.");
+function testerLive(){
+alert("🔴 Test du live :\n\nSi tu vois une vidéo noire, c'est normal : c'est parce que le ID YouTube est encore le faux ID UC_TON_ID_YOUTUBE_ICI.\n\nPour réparer : remplace-le par TON vrai ID YouTube.\n\nEn attendant, l'IA répond tout de suite. Clique sur 🤖 en bas à droite.");
+document.getElementById("liveFallback").style.display="block";
 }
+function liveErreur(){
+document.getElementById("liveFallback").style.display="block";
 }
 function voirReplayDirect(){
-alert("▶️ Replay : Le dernier live est disponible dans le même lecteur, juste après le live.\n\nSi tu ne vois pas le replay, c'est que je n'ai pas encore lancé le live sur YouTube. Lance le live sur YouTube Studio, il s'affiche automatiquement ici.");
+alert("▶️ Replay : Le dernier live est disponible dans le même lecteur, juste après le live.\n\nEn attendant, pose ta question à l'IA, elle répond tout de suite.");
+ouvrirIA();
 }
 function partagerLive(){
 let url=window.location.href;
-navigator.clipboard.writeText(url).then(()=>{
-alert("✅ Lien du live copié ! Partage-le sur WhatsApp, TikTok, Facebook. Tes amis vont voir le live directement dans le site.");
-});
+navigator.clipboard.writeText(url).then(()=>{alert("✅ Lien du live copié ! Partage-le sur WhatsApp, TikTok, Facebook.");});
 }
 function rappelLive(txt){
 let el=document.getElementById("msgRappel");
 el.style.display="block";
-el.textContent="✅ Rappel activé pour : "+txt+" . On te rappelle avant le live. Inscris-toi aussi à la newsletter.";
+el.textContent="✅ Rappel activé pour : "+txt+" .";
 }
 function envoyerChat(){
 let inp=document.getElementById("chatInput");
 let txt=inp.value.trim();
-if(!txt){
-alert("Écris ta question d'abord.");
-return;
-}
+if(!txt){alert("Écris ta question d'abord.");return;}
 let box=document.getElementById("chatMessages");
 let div=document.createElement("div");
 div.className="chat-msg";
 div.innerHTML="<b>Toi :</b> "+txt;
 box.appendChild(div);
 inp.value="";
-box.scrollTop=box.scrollHeight;
+let rep=reponseIA(txt);
 setTimeout(()=>{
 let div2=document.createElement("div");
-div2.className="chat-msg";
-div2.innerHTML="<b>Gagne Direct :</b> Bonne question ! Je réponds en direct dans le live, reste ici.";
+div2.className="chat-msg ai";
+div2.innerHTML="<b>🤖 Gagne IA :</b> "+rep;
 box.appendChild(div2);
 box.scrollTop=box.scrollHeight;
-},1000);
+},700);
+box.scrollTop=box.scrollHeight;
 }
 function inscrireNewsletter(){
 let prenom=document.getElementById("prenomNews").value.trim();
 let email=document.getElementById("emailNews").value.trim();
-if(!email||!email.includes("@")){
-alert("Mets un email valide.");
-return;
-}
+if(!email||!email.includes("@")){alert("Mets un email valide.");return;}
 let el=document.getElementById("msgNews");
 el.style.display="block";
-el.textContent="Merci "+prenom+" ! Tu es inscrit(e). Tu vas recevoir les lives + les nouveaux cours pour ta classe.";
+el.textContent="Merci "+prenom+" ! Tu es inscrit(e).";
 document.getElementById("prenomNews").value="";
 document.getElementById("emailNews").value="";
 }
@@ -1534,13 +1021,10 @@ function envoyerContact(){
 let nom=document.getElementById("nomContact").value.trim();
 let email=document.getElementById("emailContact").value.trim();
 let msg=document.getElementById("msgContact").value.trim();
-if(!nom||!email||!msg){
-alert("Remplis tout.");
-return;
-}
+if(!nom||!email||!msg){alert("Remplis tout.");return;}
 let el=document.getElementById("msgContactOk");
 el.style.display="block";
-el.textContent="Merci "+nom+" ! Message envoyé. On te répond pour ta classe.";
+el.textContent="Merci "+nom+" ! Message envoyé.";
 document.getElementById("nomContact").value="";
 document.getElementById("emailContact").value="";
 document.getElementById("msgContact").value="";
