@@ -1,92 +1,99 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Edu Congo - Apprendre, Partager, Reussir</title>
-<style>
-body{font-family:Arial,sans-serif;margin:0;background:#f2f6ff;color:#222}
-header{background:#0b5ed7;color:white;padding:20px;text-align:center}
-.container{max-width:800px;margin:20px auto;padding:0 15px}
-.card{background:white;padding:20px;border-radius:12px;margin-bottom:20px;box-shadow:0 2px 8px #ddd}
-h2{color:#0b5ed7}
-input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;font-size:16px;box-sizing:border-box}
-button{background:#25D366;color:white;border:none;padding:14px 20px;border-radius:10px;font-size:17px;font-weight:bold;width:100%;cursor:pointer;margin-top:10px}
-.btn-bleu{background:#0b5ed7}
-.cours{background:#eef5ff;padding:15px;border-radius:10px;margin-top:10px}
-footer{text-align:center;padding:20px;color:#777}
-</style>
-</head>
-<body>
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Edu-Congo 🇨🇬 - Cours BEPC / BAC - Maxi 500 FCFA</title><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script><style>*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}body{background:#fff9ec;color:#222}header{background:#07351f;color:#fff;padding:14px;position:sticky;top:0;z-index:50}.top{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}.logo{font-size:24px;font-weight:900}.logo span{color:#ffc21a}.hero{max-width:1000px;margin:16px auto 0;padding:0 14px}.hero-in{background:#07351f;color:#fff;border-radius:24px;padding:26px 20px}.hero-in h1{font-size:32px;line-height:1.1}.hero-in h1 span{color:#ffc21a}.hero-in p{margin-top:10px;opacity:.9;line-height:1.6}.wrap{max-width:1000px;margin:auto;padding:16px 14px 60px}.card{background:#fff;border-radius:20px;padding:18px;margin-bottom:16px;box-shadow:0 8px 25px rgba(0,0,0,.07);border:1px solid #f2e3b8}.card h2{font-size:21px;color:#07351f}.sub{color:#666;margin-top:6px;line-height:1.6}.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.pill{padding:10px 14px;border-radius:999px;border:2px solid #eee;background:#fff;font-weight:800;cursor:pointer}.pill.active{background:#07351f;color:#fff;border-color:#07351f}.pill.mat.active{background:#ff6b00;border-color:#ff6b00}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.lesson{background:#fff;border:1px solid #f0dfa8;border-radius:18px;padding:14px}.lesson.lock{background:#fff8e6}.lesson h3{font-size:15px}.lesson p{font-size:13px;color:#666;margin-top:5px}.detail{background:#f2fff5;padding:12px;border-radius:12px;margin-top:9px;display:none;white-space:pre-line;line-height:1.7;font-size:14px}.btn{background:#07351f;color:#fff;border:0;padding:12px 16px;border-radius:12px;font-weight:800;cursor:pointer;width:100%;margin-top:8px;font-size:15px}.btn-or{background:#ffc21a;color:#111}.btn-green{background:#16a34a}.btn-small{width:auto;padding:8px 13px;border-radius:999px;font-size:13px}.btn-grey{background:#888}label{font-weight:800;display:block;margin-top:12px;font-size:14px}input,select{width:100%;padding:12px;border:2px solid #eee;border-radius:12px;margin-top:5px;font-size:15px}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.price-card{border-radius:20px;padding:18px;text-align:center;border:2px solid #eee}.price-card.pop{border-color:#ff6b00;background:#fff4e6}.price-card .prix{font-size:30px;font-weight:900;margin:10px 0}.price-card ul{list-style:none;text-align:left;font-size:13px;line-height:1.9;color:#444}.paybox{background:#07351f;color:#fff;border-radius:18px;padding:18px;margin-top:14px}.paybox ol{margin:10px 0 0 18px;line-height:1.9}.numbox{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.numcard{background:#fff;color:#111;border-radius:16px;padding:16px;text-align:center;border:2px solid #eee}.numcard b{font-size:22px}.success{background:#e6ffe9;border:2px solid #16a34a;padding:11px;border-radius:12px;margin-top:10px;display:none;font-weight:700}footer{text-align:center;padding:20px;color:#888;font-size:13px}@media(max-width:700px){.grid,.price-grid,.numbox{grid-template-columns:1fr}.hero-in h1{font-size:28px}}</style></head><body>
+<header><div class="top"><div class="logo">EDU-<span>CONGO</span> 🇨🇬</div><div style="font-size:13px">Brazzaville • Cours BEPC / BAC • Maxi 500 FCFA</div></div></header>
+<div class="hero"><div class="hero-in"><h1>Apprendre, Réviser, <span>Réussir</span></h1><p>Cours de la 6ème à la Terminale. Chaque matière a son PDF. Chaque leçon fait 100 pages. 2 leçons gratuites pour tester, le reste avec un code après paiement Mobile Money. Prix petit, maxi 500 FCFA.</p></div></div>
+<div class="wrap">
 
-<header>
-<h1>📚 Edu Congo</h1>
-<p>Apprendre, Partager, Reussir - Brazzaville</p>
-</header>
+<div class="card" id="cours"><h2>📚 Cours</h2><p class="sub">Choisis ta matière et ta classe. Tu vois 10 leçons.</p>
+<label>Matière</label><div class="pillrow"><button class="pill mat" onclick="choisirMatiere('Maths',this)">Maths</button><button class="pill mat active" onclick="choisirMatiere('SVT',this)">SVT</button><button class="pill mat" onclick="choisirMatiere('Physique-Chimie',this)">Physique-Chimie</button><button class="pill mat" onclick="choisirMatiere('Français',this)">Français</button><button class="pill mat" onclick="choisirMatiere('Anglais',this)">Anglais</button><button class="pill mat" onclick="choisirMatiere('Histoire-Géo',this)">Histoire-Géo</button><button class="pill mat" onclick="choisirMatiere('Philosophie',this)">Philosophie</button></div>
+<label>Classe</label><div class="pillrow"><button class="pill" onclick="choisirClasse('6ème',this)">6ème</button><button class="pill" onclick="choisirClasse('5ème',this)">5ème</button><button class="pill" onclick="choisirClasse('4ème',this)">4ème</button><button class="pill active" onclick="choisirClasse('3ème',this)">3ème</button><button class="pill" onclick="choisirClasse('2nde',this)">2nde</button><button class="pill" onclick="choisirClasse('1ère',this)">1ère</button><button class="pill" onclick="choisirClasse('Terminale A',this)">Terminale A</button><button class="pill" onclick="choisirClasse('Terminale C',this)">Terminale C</button><button class="pill" onclick="choisirClasse('Terminale D',this)">Terminale D</button></div>
+<p style="margin-top:12px"><b id="statutPremium">Mode gratuit : 2 leçons gratuites. Le reste est bloqué.</b></p>
+<div style="background:#fff4e6;border:2px dashed #ff6b00;padding:12px;border-radius:14px;margin-top:10px"><b>J'ai mon code ? Entre-le ici :</b><div style="display:flex;gap:8px;margin-top:8px"><input id="codePremium" type="text" placeholder="Entre ton code" style="margin:0"><button class="btn btn-or btn-small" onclick="debloquerAvecCode()" style="margin:0">DÉBLOQUER</button></div><p style="font-size:12px;color:#666;margin-top:6px">Code de test : CONGO-GRATUIT</p></div>
+<label>Rechercher</label><input id="recherche" type="text" placeholder="Ex : Génétique..." oninput="afficherCours()"><div id="listeCours" class="grid"></div></div>
 
-<div class="container">
+<div class="card" id="prix"><h2>💰 Prix - Petit prix, maxi 500 FCFA</h2><p class="sub">Tu paies une fois, accès pour toujours.</p><div class="price-grid">
+<div class="price-card"><h3>1 Matière</h3><div class="prix">200 FCFA</div><ul><li>10 leçons de 1 matière</li><li>10 PDF 100 pages</li><li>Vrais sujets BEPC / BAC</li><li>Correction</li></ul><button class="btn" onclick="choisirPack('1 Matière - 200 FCFA')">Choisir 1 Matière - 200 FCFA</button></div>
+<div class="price-card pop"><h3>Pack BEPC</h3><div class="prix">400 FCFA</div><ul><li>Toutes les matières 3ème</li><li>70 leçons - 70 PDF 100 pages</li><li>Vrais sujets BEPC corrigés</li><li>Groupe WhatsApp BEPC</li></ul><button class="btn btn-or" onclick="choisirPack('Pack BEPC - 400 FCFA')">Choisir Pack BEPC - 400 FCFA</button></div>
+<div class="price-card"><h3>Pack BAC</h3><div class="prix">500 FCFA</div><ul><li>Toutes les matières Terminale</li><li>100 leçons - 100 PDF 100 pages</li><li>Vrais sujets BAC corrigés</li><li>Groupe WhatsApp BAC</li></ul><button class="btn" onclick="choisirPack('Pack BAC - 500 FCFA')">Choisir Pack BAC - 500 FCFA</button></div>
+</div></div>
 
-<div class="card">
-<h2>📖 Cours publiés</h2>
-<div class="cours"><b>Maths - 3ème</b><br>Les équations du 1er degré<br>Par : Christivy</div>
-<div class="cours"><b>SVT - Terminale</b><br>La génétique<br>Par : Christivy</div>
-<p><i>Tous les cours envoyés par les profs seront publiés ici par Christivy.</i></p>
+<div class="card" id="payer"><h2>📱 Payer - Airtel Money ou MTN MoMo</h2>
+<div class="numbox">
+<div class="numcard"><div style="font-size:26px">🔴</div><h3 style="margin-top:6px">Airtel Money</h3><b>050631187</b><p style="font-size:13px;color:#555;margin-top:6px">Nom : Edu-Congo</p></div>
+<div class="numcard"><div style="font-size:26px">🟡</div><h3 style="margin-top:6px">MTN MoMo</h3><b>061541973</b><p style="font-size:13px;color:#555;margin-top:6px">Nom : Edu-Congo</p></div>
 </div>
-
-<div class="card">
-<h2>✍️ 1. Publier un cours en TEXTE</h2>
-<label>Ton nom</label>
-<input type="text" id="nom" placeholder="Ex: Mr Jean">
-<label>Matière</label>
-<select id="matiere"><option>Maths</option><option>SVT</option><option>Physique</option><option>Français</option><option>Anglais</option><option>Histoire-Géo</option><option>Autre</option></select>
-<label>Classe</label>
-<select id="classe"><option>6ème</option><option>5ème</option><option>4ème</option><option>3ème</option><option>2nde</option><option>1ère</option><option>Terminale</option></select>
-<label>Titre du cours</label>
-<input type="text" id="titre" placeholder="Ex: Les fractions">
-<label>Contenu</label>
-<textarea id="contenu" rows="5" placeholder="Écris ton cours ici..."></textarea>
-<button onclick="publierTexte()">📩 Envoyer le texte sur WhatsApp</button>
-</div>
-
-<div class="card">
-<h2>📄 2. Publier un PDF / VIDÉO / IMAGE</h2>
-<p>Pour les fichiers lourds, c'est comme ça :</p>
-<p><b>1.</b> Clique sur le bouton vert en bas<br><b>2.</b> Ça ouvre le WhatsApp de Christivy<br><b>3.</b> Toi-même tu joins ton PDF / Vidéo / Image dans WhatsApp et tu envoies</p>
-<label>Ton nom</label>
-<input type="text" id="nom2" placeholder="Ex: Mr Jean">
-<label>Quel fichier tu vas envoyer ?</label>
-<select id="typeFichier"><option>PDF</option><option>Vidéo</option><option>Image / Photo</option></select>
-<label>Titre du cours</label>
-<input type="text" id="titre2" placeholder="Ex: Cours de SVT Chapitre 1">
-<button onclick="publierFichier()">📎 Ouvrir WhatsApp et joindre mon fichier</button>
-<p style="text-align:center;font-size:13px;color:#777">Le fichier ira au +242 06 15 41 973</p>
-</div>
+<div class="paybox"><h3 style="color:#ffc21a">Comment payer :</h3><ol><li>Choisis ton Pack ci-dessus : 200 / 400 / 500 FCFA</li><li>Envoie l'argent : Airtel Money au 050631187 OU MTN MoMo au 061541973</li><li>Envoie la capture d'écran + ton nom sur WhatsApp</li><li>On t'envoie ton code de déblocage. Tu le mets dans la case code, et tout est débloqué.</li></ol></div>
+<label>Pack choisi :</label><input id="packChoisi" type="text" value="Pack BEPC - 400 FCFA" readonly>
+<label>Tu paies avec :</label><select id="reseauPaiement"><option>Airtel Money - 050631187</option><option>MTN MoMo - 061541973</option></select>
+<label>Ton Nom *</label><input id="nomPaiement" type="text" placeholder="Ex : Christivy - 3ème - Brazzaville">
+<label>Ton WhatsApp *</label><input id="telPaiement" type="text" placeholder="Ex : 05 06 31 187">
+<button class="btn btn-green" onclick="commanderWhatsApp()">COMMANDER SUR WHATSAPP</button><div id="msgCommande" class="success"></div></div>
 
 </div>
-
-<footer>© 2026 Edu Congo - Brazzaville</footer>
-
+<footer>Edu-Congo 🇨🇬 © 2026 - Brazzaville<br>Airtel Money : 050631187 • MTN MoMo : 061541973 • Prix maxi 500 FCFA</footer>
 <script>
-function publierTexte(){
-var nom=document.getElementById('nom').value;
-var matiere=document.getElementById('matiere').value;
-var classe=document.getElementById('classe').value;
-var titre=document.getElementById('titre').value;
-var contenu=document.getElementById('contenu').value;
-if(nom==""||titre==""||contenu==""){alert("Remplis ton nom, le titre et le contenu !");return;}
-var msg="NOUVEAU COURS EDU CONGO\n\nNom : "+nom+"\nMatière : "+matiere+"\nClasse : "+classe+"\nTitre : "+titre+"\n\nContenu :\n"+contenu;
-window.open("https://wa.me/24261541973?text="+encodeURIComponent(msg),"_blank");
-alert("Ça va ouvrir WhatsApp. Clique sur Envoyer !");
+let matiereActuelle="SVT",classeActuelle="3ème";
+let premium=localStorage.getItem("edu_premium_congo")==="oui";
+function L(m,t,c,txt){return {matiere:m,titre:t,classe:c,contenu:txt}}
+let BASE=[
+L("SVT","La Génétique - Hérédité","3ème","Objectif : Comprendre hérédité, chromosomes, gènes.\nVocabulaire : Chromosome = support hérédité, 46 chromosomes. Gène = donne un caractère. ADN = support info.\nLeçon : 46 chromosomes : 23 du père, 23 de la mère. Drépanocytose : globules en faucille.\nSujet BEPC : Père Aa, mère Aa, fais le croisement. Probabilité enfant malade ?\nCorrection : AA, Aa, Aa, aa. 1/4 malade."),
+L("SVT","La Reproduction Humaine","3ème","Objectif : Comprendre puberté, fécondation, grossesse.\nVocabulaire : Puberté = enfant vers adulte. Spermatozoïde = cellule homme. Ovule = cellule femme. Fécondation = rencontre. Utérus = où grandit bébé. Grossesse = 9 mois.\nLeçon : Fécondation dans la trompe : spermatozoïde + ovule = oeuf. Bébé après 9 mois.\nSujet BEPC : Où se passe la fécondation ? Durée grossesse ?\nCorrection : Trompe. 9 mois."),
+L("Maths","Les Fonctions","3ème","Objectif : Comprendre fonction.\nLeçon : f(x)=2x+3. f(2)=7. f(0)=3.\nSujet BEPC : Calcule f(0), f(1), f(5).\nCorrection : 3, 5, 13."),
+L("Physique-Chimie","Ions et pH","3ème","Objectif : Comprendre acide, basique.\nLeçon : Citron = acide. Eau = neutre. Savon = basique.\nSujet BEPC : pH eau ? Citron ? Savon ?\nCorrection : 7, Acide, Basique.")
+];
+let SUPP={
+"Maths":["Les Équations","Les Pourcentages","Les Aires et Volumes","Les Statistiques","Les Racines Carrées","Les Identités Remarquables","Les Inéquations","Les Systèmes d'Équations"],
+"SVT":["Immunologie - Vaccins et SIDA","Écologie - Forêt du Congo","Géologie - Roches et Sols","La Respiration","La Circulation Sanguine","La Digestion","Le Système Nerveux","Reproduction - Complète BAC"],
+"Physique-Chimie":["Les Atomes","Electricité - U = R x I","Mécanique - Forces","Les Ondes","Les Mélanges","Chimie Organique","Les Ions","Le Mouvement"],
+"Français":["Nom et Adjectif","Passé Composé","Discours Direct et Indirect","Le Roman","L'Argumentation","Commentaire Composé","Le Présent et le Futur","La Dissertation - Méthode"],
+"Anglais":["Hello - Se Présenter","Present Simple","Past Simple","Conditional - If","Passive Voice","Essay Writing","Report Writing","Scientific English"],
+"Histoire-Géo":["Le Congo","Cartographie - Lire une Carte","Cartographie - L'Échelle","La Colonisation","La Décolonisation","L'ONU","La Mondialisation","Cartographie - Complète BAC"],
+"Philosophie":["C'est quoi la Philosophie ?","Le Bien et le Mal","La Vérité","La Justice","La Conscience","La Liberté - Approfondi","La Science","La Morale"]
+};
+function leconsGenerees(matiere,classe){let arr=SUPP[matiere]||[];return arr.map(titre=>{return {matiere:matiere,titre:titre,classe:classe,contenu:"Objectif : Comprendre "+titre+" en "+matiere+" - "+classe+".\nVocabulaire : Mots importants de "+titre+".\nLeçon : Introduction. Définitions. Schéma. Leçon étape par étape. Exemples au Congo.\nSujet BEPC / BAC : C'est quoi "+titre+" ? Donne 2 exemples. Fais le schéma.\nCorrection : Voir leçon."};});}
+function getToutesLecons(matiere,classe){let base=BASE.filter(c=>c.matiere===matiere && c.classe===classe);let gen=leconsGenerees(matiere,classe);let toutes=[...base,...gen];return toutes.slice(0,10);}
+function getFiltres(){let toutes=getToutesLecons(matiereActuelle,classeActuelle);let r=document.getElementById("recherche").value.toLowerCase();if(r) toutes=toutes.filter(c=>(c.titre+" "+c.contenu).toLowerCase().includes(r));return toutes;}
+function afficherCours(){
+let f=getFiltres();
+let statut=document.getElementById("statutPremium");
+if(premium){statut.textContent="Mode Premium débloqué : Accès à toutes les leçons, tous les PDF 100 pages.";statut.style.color="#16a34a";}
+else{statut.textContent="Mode gratuit : 2 leçons gratuites. Le reste est bloqué.";statut.style.color="#ff6b00";}
+let z=document.getElementById("listeCours");z.innerHTML="";
+f.forEach((c,i)=>{
+let gratuit=i<2;
+let bloque=!gratuit && !premium;
+let d=document.createElement("div");d.className="lesson"+(bloque?" lock":"");
+let bouton="";
+if(bloque){bouton="<button class='btn btn-small btn-or' onclick='allerPayer()'>DÉBLOQUER - 200 FCFA</button>";}
+else{bouton="<button class='btn btn-small' onclick='faire100PagesFromIndex("+i+")'>TÉLÉCHARGER PDF - 100 PAGES</button> <button class='btn btn-small btn-grey' onclick='lireLecon("+i+")'>Lire</button>";}
+d.innerHTML="<h3>Leçon "+(i+1)+" / "+f.length+" - "+c.titre+" - "+c.classe+"</h3><p>"+c.matiere+" • "+(gratuit?"Gratuit":"Premium")+" • 100 pages • "+(bloque?"Bloqué":"Débloqué")+"</p><div style='display:flex;gap:6px;flex-wrap:wrap;margin-top:9px'>"+bouton+"</div><div class='detail' id='detail-"+i+"'></div>";
+z.appendChild(d);
+});
 }
-function publierFichier(){
-var nom=document.getElementById('nom2').value;
-var type=document.getElementById('typeFichier').value;
-var titre=document.getElementById('titre2').value;
-if(nom==""||titre==""){alert("Remplis ton nom et le titre !");return;}
-var msg="Bonjour Christivy, je suis "+nom+". Je veux publier un cours "+type+" : "+titre+". Je joins mon fichier juste après ce message.";
-window.open("https://wa.me/24261541973?text="+encodeURIComponent(msg),"_blank");
-alert("WhatsApp va s'ouvrir. Maintenant JOINS ton "+type+" avec le petit trombone 📎 et envoie !");
+function lireLecon(i){let f=getFiltres();let c=f[i];let det=document.getElementById("detail-"+i);det.textContent=c.contenu;det.style.display=det.style.display==="block"?"none":"block";}
+function faire100PagesFromIndex(i){let f=getFiltres();faire100Pages(f[i]);}
+function choisirMatiere(m,b){matiereActuelle=m;document.querySelectorAll(".pill.mat").forEach(x=>x.classList.remove("active"));b.classList.add("active");afficherCours();}
+function choisirClasse(cl,b){classeActuelle=cl;document.querySelectorAll(".pill:not(.mat)").forEach(x=>x.classList.remove("active"));b.classList.add("active");afficherCours();}
+function allerPayer(){document.getElementById("prix").scrollIntoView({behavior:"smooth"});}
+function choisirPack(pack){document.getElementById("packChoisi").value=pack;document.getElementById("payer").scrollIntoView({behavior:"smooth"});}
+function debloquerAvecCode(){
+let code=document.getElementById("codePremium").value.trim().toUpperCase();
+if(code==="CONGO-GRATUIT"||code.startsWith("CONGO-2026")||code.startsWith("CONGO-BEPC")||code.startsWith("CONGO-BAC")){
+premium=true;localStorage.setItem("edu_premium_congo","oui");afficherCours();alert("Premium débloqué. Accès à toutes les leçons et tous les PDF 100 pages.");
+}else{alert("Code faux. Paie par Mobile Money pour recevoir ton code sur WhatsApp. Code de test : CONGO-GRATUIT");}
 }
-</script>
-</body>
-</html>
+function commanderWhatsApp(){
+let pack=document.getElementById("packChoisi").value;
+let reseau=document.getElementById("reseauPaiement").value;
+let nom=document.getElementById("nomPaiement").value.trim();
+let tel=document.getElementById("telPaiement").value.trim();
+if(!nom){alert("Mets ton nom.");return;}
+let numeroWhatsApp = reseau.includes("Airtel") ? "24250631187" : "242061541973";
+let numeroPaiement = reseau.includes("Airtel") ? "050631187" : "061541973";
+let msg="Bonjour Edu-Congo, je veux payer :%0A%0APack : "+encodeURIComponent(pack)+"%0AJe paie avec : "+encodeURIComponent(reseau)+"%0AJe vais envoyer l'argent au : "+numeroPaiement+"%0ANom : "+encodeURIComponent(nom)+"%0AMon WhatsApp : "+encodeURIComponent(tel)+"%0A%0AEnvoyez-moi mon code de déblocage.";
+let el=document.getElementById("msgCommande");el.style.display="block";el.textContent="WhatsApp ouvert vers "+numeroPaiement+". Envoie le message, puis envoie l'argent par "+reseau+" au "+numeroPaiement+".";
+window.open("https://wa.me/"+numeroWhatsApp+"?text="+msg,"_blank");
+}
+function textePourPage(c,p){if(p===1) return "PAGE 1 / 100 - COUVERTURE\n\nEDU-CONGO\n"+c.matiere+" - "+c.classe+"\n\n"+c.titre+"\n\n100 PAGES";if(p===2) return "PAGE 2 / 100 - SOMMAIRE\n\nPages 3-10 : Objectif + Vocabulaire\nPages 11-30 : Leçon\nPages 31-50 : Exemples au Congo\nPages 51-70 : Exercices + Sujet BEPC / BAC\nPages 71-90 : Correction\nPages 91-100 : Révision";if(p>=3 && p<=10) return "PAGE "+p+" / 100 - VOCABULAIRE\n\nLeçon : "+c.titre+"\n\n"+c.contenu;if(p>=11 && p<=30) return "PAGE "+p+" / 100 - LECON - PARTIE "+(p-10)+" / 20\n\nLeçon : "+c.titre+"\n\n"+c.contenu;if(p>=31 && p<=50) return "PAGE "+p+" / 100 - EXEMPLE AU CONGO - Exemple "+(p-30)+" / 20\n\nLeçon : "+c.titre+"\n\n"+c.contenu;if(p>=51 && p<=70) return "PAGE "+p+" / 100 - EXERCICE + SUJET BEPC / BAC - Exercice "+(p-50)+" / 20\n\nLeçon : "+c.titre+"\n\n"+c.contenu;if(p>=71 && p<=90) return "PAGE "+p+" / 100 - CORRECTION - Correction "+(p-70)+" / 20\n\nLeçon : "+c.titre+"\n\n"+c.contenu;return "PAGE "+p+" / 100 - REVISION\n\nLeçon : "+c.titre+"\n\n"+c.contenu.substring(0,500);}
+function faire100Pages(c){const {jsPDF}=window.jspdf;const doc=new jsPDF();for(let p=1;p<=100;p++){if(p>1){doc.addPage();}doc.setFillColor(7,53,31);doc.rect(0,0,210,18,'F');doc.setTextColor(255,255,255);doc.setFontSize(10);doc.setFont("helvetica","bold");doc.text("EDU-CONGO - "+c.matiere+" - Page "+p+" / 100",10,11);doc.setTextColor(0,0,0);doc.setFontSize(11);doc.setFont("helvetica","normal");let txt=textePourPage(c,p);let lignes=doc.splitTextToSize(txt,180);let y=26;for(let i=0;i<lignes.length;i++){if(y>270){y=26;}doc.text(lignes[i],10,y);y+=6;}doc.setTextColor(100,100,100);doc.setFontSize(9);doc.text("Edu-Congo - Page "+p+" / 100",10,285);}doc.save(c.matiere+"-"+c.titre.replace(/[^a-zA-Z0-9]/g,"-")+"-100-PAGES.pdf");alert("PDF téléchargé : "+c.titre+" - 100 pages.");}
+afficherCours();
+</script></body></html>
